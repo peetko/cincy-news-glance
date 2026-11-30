@@ -455,7 +455,8 @@ convicted conviction sentence sentenced sentencing guilty plea plead pleaded ind
 judge court prison jail probation learn officer rescue rescued rescuing
 accused accuse accusing alleged allegedly
 sexual sexually
-gunshot wound""".split())
+gunshot wound
+serious seriously""".split())
 # Nov 6: "missing" and "sheriff" chained a missing Lockland girl, a missing Texas teen and a change
 # to Sheriff patrols in Whitewater Township into one story.
 # Nov 11: court words ("convicted… learn sentences") joined Adams County corrections officers with a
@@ -466,6 +467,8 @@ gunshot wound""".split())
 # Nov 13: "sexually assaulting" joined a Colerain Township man's case to that same CUF juvenile case.
 # Nov 20: "gunshot wound(s)" joined a Nov 18 Fairfield shooting to the Westwood 4-year-old's death, which
 # then showed Fairfield as its place and lost its City Hall label.
+# Nov 30: "left seriously" (hurt/injured) joined WCPO's Walnut Hills shooting on McMillan Avenue with its
+# Middletown two-vehicle crash: "Person left seriously hurt after shooting" / "Two left seriously injured after crash".
 # ("assaulted" and "sex" stay distinctive: "officers assaulted" and "sex offender" name one story.)
 
 # Same idea for road and traffic coverage (Nov 11: "traffic", "drivers", "detour", "work" joined the
@@ -577,6 +580,38 @@ def stock_phrases():
             out |= set(zip(seq, seq[1:]))
         _STOCK_PHRASES = out
     return _STOCK_PHRASES
+
+
+_CITY_ROLES = None
+_OFFICIAL_WORDS = None
+
+
+def _load_roles():
+    global _CITY_ROLES, _OFFICIAL_WORDS
+    try:
+        cfg = json.loads(CONFIG_PATH.read_text())
+    except Exception:
+        cfg = {}
+    # City roles: the City-relevance groups, minus Police/Fire (whose words are in every crime report)
+    # and state/federal legislation.
+    _CITY_ROLES = [(g["label"], [term_regex(t) for t in g.get("terms", [])]) for g in cfg.get("city_relevance", [])
+                   if not g.get("incident_rule") and g.get("kind") != "legislation"]
+    terms = [t for g in cfg.get("city_relevance", []) for t in g.get("terms", [])] + cfg.get("cincinnati_anchors", [])
+    _OFFICIAL_WORDS = set().union(*(tokens(t) for t in terms), set())
+
+
+def _city_roles(title):
+    """Which City roles a headline names ("police chief" -> City staff, "council member" -> Council)."""
+    if _CITY_ROLES is None:
+        _load_roles()
+    return {label for label, rxs in _CITY_ROLES if first_hit(rxs, title)}
+
+
+def official_words():
+    """Words from City officials' names and City terms (pureval, long, kearney…): in many stories every day."""
+    if _OFFICIAL_WORDS is None:
+        _load_roles()
+    return _OFFICIAL_WORDS
 
 
 TITLE_CASE_SHARE = 0.6     # "Two Cincinnati Police Officers Assaulted…" — capitals mean nothing in such headlines
@@ -706,7 +741,7 @@ def _profile(it):
     text = f"{it['title']} {(it.get('summary') or '')[:240]} {_slug_text(it.get('link'))}"
     seq = _content_words(it["title"]) + ["|"] + _content_words(_slug_text(it.get("link")))
     return {"rich": tokens(text), "proper": _proper_words(it["title"]), "streets": _streets(it),
-            "highways": _highways(it),
+            "highways": _highways(it), "roles": _city_roles(it["title"]),
             "headline": tokens(f"{it['title']} {_slug_text(it.get('link'))}"),
             "bigrams": {(a, b) for a, b in zip(seq, seq[1:])
                         if "|" not in (a, b) and a != b
@@ -809,6 +844,17 @@ def _merge_related(clusters, window_hours=18):
             gx, gy = _named_places(x), _named_places(y)
             if not (gx and gy and not gx & gy):
                 return True
+        # The same person in the same City role, on the same day (Nov 30: the Enquirer's "Ex-Police Chief Theetge and
+        # city meeting behind closed doors today" and WLWT's "Appeal hearing expected to begin Monday for fired
+        # Cincinnati police chief" showed as the City Hall lead and #2; WLWT names Theetge only in its summary and web
+        # address). The name must be capitalized in one headline, named somewhere in both articles, rare today (in at
+        # most 3 of today's first-pass groups), and not a City official's own name (Pureval, Long… are in many
+        # different stories a day); both headlines must name the same City role ("police chief", "council").
+        if px["roles"] & py["roles"]:
+            person = {t for t in distinctive((px["proper"] | py["proper"]) & shared) - GENERIC_NAMES - official_words()
+                      if df.get(t, 0) <= 3}
+            if person:
+                return True
         names = distinctive(px["proper"] & py["proper"] & shared)     # "Walnut Hills" alone isn't a shared name
         if names <= SCHOOL_WORDS and not (shared & place_words()):   # "Middle School" alone isn't either
             names = set()
@@ -884,6 +930,9 @@ OUTLET_NAMES = re.compile(r"Cincinnati Enquirer|WCPO 9 Cincinnati|WCPO Cincinnat
                           r"Cincinnati Public Radio|Signal Cincinnati|Cincinnati Business Courier|CityBeat", re.I)
 
 
+AMBIGUOUS_LOCAL = {"downtown"}
+
+
 class Rules:
     """Everything from config.json that scoring needs, compiled once."""
 
@@ -931,6 +980,11 @@ class Rules:
         # Places outside the Tri-State (Cleveland, North Royalton...): used to spot a local station's
         # pickup of a faraway story, which isn't local just because the station ran it.
         self.far_i = [re.compile(term_regex(t).pattern, re.I) for t in cfg.get("far_places", [])]
+        # Local words every city has ("Downtown"): they don't make a faraway story local (Nov 30: FOX19's
+        # "Downtown to see additional police presence after shooting" was about Cleveland's Public Square).
+        self.local_terms_far = [term_regex(t) for t in list(cfg["local_terms"]) + list(cfg.get("other_municipalities", []))
+                                + list(cfg.get("cincinnati_anchors", [])) + list(cfg.get("local_teams", []))
+                                if t.lower() not in AMBIGUOUS_LOCAL]
 
 
 # TV stations start most summaries with "CINCINNATI (WKRC) —" even for suburban stories.
@@ -1083,7 +1137,7 @@ def score_clusters(clusters, rules, now, memory=None):
         # Exception: a story whose place is far away (FOX19's pickups of Cleveland-area news, Nov 9)
         # and that names nowhere local isn't local just because a local station ran it.
         far_away = place == "other" and bool(place_hint) and bool(first_hit(rules.far_i, place_hint))
-        is_local = bool(first_hit(rules.local_terms, text)) or (not far_away and any(
+        is_local = bool(first_hit(rules.local_terms_far if far_away else rules.local_terms, text)) or (not far_away and any(
             i["outlet"] in rules.local_outlets and (not i.get("_google") or i.get("_official")) for i in its))
         is_ohio = bool(first_hit(rules.ohio_terms, text))
         city_score, reasons, why = city_relevance(its, rules, is_local, is_ohio, place)
