@@ -890,6 +890,51 @@
     "label": "Water & Sewers",
     "place": "yes"
    }
+  },
+  {
+   "note": "Dec 1: six outlets' stories on the Cincinnati Zoo's celebration of life for Fiona the hippo were all dropped as obituaries ('celebration of life'); a newsroom's own story is news",
+   "group": [
+    {
+     "title": "Fiona the hippo's celebration of life scheduled",
+     "outlet": "Enquirer",
+     "google": true,
+     "narrow": true,
+     "link": "https://example.com/enquirer-fiona"
+    },
+    {
+     "title": "Cincinnati Zoo to hold a celebration of life for Fiona the hippo",
+     "outlet": "WCPO",
+     "link": "https://example.com/wcpo-fiona"
+    },
+    {
+     "title": "Celebration of life for Fiona the hippo announced",
+     "outlet": "WLWT",
+     "link": "https://example.com/wlwt-fiona"
+    },
+    {
+     "title": "'Opportunity for gathering and healing': Celebration of life announced for Fiona",
+     "outlet": "Local 12",
+     "link": "https://example.com/local12-fiona"
+    },
+    {
+     "title": "Cincinnati Zoo shares Fiona's celebration of life details",
+     "outlet": "WVXU",
+     "link": "https://example.com/wvxu-fiona"
+    }
+   ],
+   "expect": {
+    "junk": false,
+    "kept": true
+   }
+  },
+  {
+   "note": "Guard for the Dec 1 change: a paid obituary from a broad Google search ('celebration of life' for a private person) is still dropped",
+   "title": "Mary Ellen Smith celebration of life set for Saturday",
+   "outlet": "Enquirer",
+   "google": true,
+   "expect": {
+    "junk": true
+   }
   }
  ],
  "same_story": [
