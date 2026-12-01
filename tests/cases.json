@@ -845,6 +845,51 @@
     "kept": false,
     "city": false
    }
+  },
+  {
+   "note": "Dec 1: an Adams County (Sprigg Township) data center fight showed as City Hall; a Local 12 web address ending in 'cincinnati' placed it in the City, and 'city leaders' (Wilmington's) and 'zoning' did the rest",
+   "group": [
+    {
+     "title": "Adams County data center moratorium hits trustee roadblock during raucus meeting",
+     "summary": "Sprigg Township residents voted to grant the town zoning power Nov. 3, and they called on Township Trustees to use that power on a data center moratorium Monday. Trustees declined after heated comment.",
+     "link": "https://www.wcpo.com/news/local-news/adams-county-data-center-moratorium-hits-trustee-roadblock-during-raucus-meeting",
+     "outlet": "WCPO"
+    },
+    {
+     "title": "'We don’t want to live here anymore': Wilmington family says Amazon data center is costing their forever home",
+     "summary": "Neighbors say city leaders knew about the hyperscale project for nearly a year before the public did. Now, with a plan approved and appeals pending, Ohio has become ground zero for data center fights.",
+     "link": "https://www.wcpo.com/news/local-news/i-team/we-dont-want-to-live-here-anymore-wilmington-family-says-amazon-data-center-is-costing-their-forever-home",
+     "outlet": "WCPO"
+    },
+    {
+     "title": "Spriggs Twp. adjourns meeting amid push for data center moratorium",
+     "summary": "Residents are urging the board to pass a one-year moratorium on an Amazon data center",
+     "link": "https://www.fox19.com/2026/12/01/spriggs-twp-adjourns-meeting-amid-push-data-center-moratorium/",
+     "outlet": "FOX19"
+    },
+    {
+     "title": "Tri-State township meeting ends abruptly as residents push to pause Amazon data center",
+     "summary": "The fight over a planned Amazon data center in Sprigg Township escalated during a township trustee meeting that ended abruptly as residents tried to speak during public comment.",
+     "link": "https://local12.com/news/local/sprigg-township-meeting-ends-abruptly-residents-push-pause-amazon-data-center-adams-county-tech-technology-development-construction-issues-concerns-moratorium-voters-voting-public-comment-cincinnati",
+     "outlet": "Local 12"
+    }
+   ],
+   "expect": {
+    "city": false,
+    "place": "other"
+   }
+  },
+  {
+   "note": "Dec 1: WVXU's water rate story had no City label; 'Water Works' and 'water rates' were only in the summary",
+   "title": "Answering your questions about the proposed Cincinnati water utility rate increase",
+   "summary": "On Cincinnati Edition, we discuss Greater Cincinnati Water Works' proposal to raise water rates.",
+   "link": "https://www.wvxu.org/show/cincinnati-edition/2026-12-01/answering-questions-about-proposed-cincinnati-water-utility-rate-increase",
+   "outlet": "WVXU",
+   "expect": {
+    "city": true,
+    "label": "Water & Sewers",
+    "place": "yes"
+   }
   }
  ],
  "same_story": [
