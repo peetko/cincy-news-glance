@@ -178,6 +178,12 @@ def is_junk(item, cfg):
     low = (title + " " + item.get("summary", "")).lower()
     if any(t.lower() in low for t in ex.get("title_terms", [])):
         return True
+    # "Celebration of life", "passed away"…: a paid obituary when it comes from a broad Google search,
+    # but news when a newsroom wrote it (Dec 1: six outlets' "Celebration of life for Fiona the hippo"
+    # were all dropped). Newsroom feeds and newsroom-only searches don't carry paid obituaries.
+    if (item.get("_google") and not item.get("_narrow") and not item.get("_official")
+            and any(t.lower() in low for t in ex.get("memorial_terms", []))):
+        return True
     site = item.get("_source_site", "").lower()
     if any(t.lower() in link or t.lower() in site for t in ex.get("url_terms", [])):
         return True
