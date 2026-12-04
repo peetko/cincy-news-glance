@@ -178,6 +178,12 @@ def is_junk(item, cfg):
     low = (title + " " + item.get("summary", "")).lower()
     if any(t.lower() in low for t in ex.get("title_terms", [])):
         return True
+    # "Celebration of life", "passed away"…: a paid obituary when it comes from a broad Google search,
+    # but news when a newsroom wrote it (Dec 1: six outlets' "Celebration of life for Fiona the hippo"
+    # were all dropped). Newsroom feeds and newsroom-only searches don't carry paid obituaries.
+    if (item.get("_google") and not item.get("_narrow") and not item.get("_official")
+            and any(t.lower() in low for t in ex.get("memorial_terms", []))):
+        return True
     site = item.get("_source_site", "").lower()
     if any(t.lower() in link or t.lower() in site for t in ex.get("url_terms", [])):
         return True
@@ -538,7 +544,10 @@ def _slug_text(url):
     """Words from an article's web address ("/officers-assaulted-short-vine-halloween/") — often the clearest summary."""
     if not url or "news.google.com" in url:
         return ""
-    return " ".join(p for p in re.split(r"[/_.\-]+", urlparse(url).path.lower())
+    path = urlparse(url).path.lower()
+    for tag in SLUG_TAGS:
+        path = re.sub(r"(?<![a-z0-9])" + re.escape(tag) + r"(?![a-z0-9])", "-", path)
+    return " ".join(p for p in re.split(r"[/_.\-]+", path)
                     if p.isalpha() and len(p) > 2 and p not in SLUG_JUNK)
 
 
@@ -553,6 +562,10 @@ def _content_words(text):
 
 SLUG_JUNK = {"article", "articles", "news", "local", "story", "stories", "amp", "html", "htm", "index", "politics",
              "wcpo", "wlwt", "fox", "wkrc", "wvxu", "enquirer", "cincinnati", "region", "metro", "community"}
+# Topic tags a newsroom appends to many unrelated web addresses. They say nothing about the story
+# (Nov 26: Local 12 ended a Whitewater Township house fire's, an I-275 crash's and an I-75 crash's
+# addresses with "...-emergency-rapid-response-...", and that shared phrase joined all three as one entry).
+SLUG_TAGS = ("emergency-rapid-response",)
 # Words too common in local news to make a two-word phrase distinctive ("year-old boy", "man killed").
 PHRASE_GENERIC = {"year", "old", "man", "woman", "boy", "girl", "people", "person", "teen", "child", "says", "said",
                   "report", "new", "day", "night", "week", "month", "first", "election", "vote", "voter"}

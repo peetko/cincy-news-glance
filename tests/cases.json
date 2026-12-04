@@ -865,6 +865,96 @@
    "expect": {
     "kept": true
    }
+  },
+  {
+   "note": "Dec 1: an Adams County (Sprigg Township) data center fight showed as City Hall; a Local 12 web address ending in 'cincinnati' placed it in the City, and 'city leaders' (Wilmington's) and 'zoning' did the rest",
+   "group": [
+    {
+     "title": "Adams County data center moratorium hits trustee roadblock during raucus meeting",
+     "summary": "Sprigg Township residents voted to grant the town zoning power Nov. 3, and they called on Township Trustees to use that power on a data center moratorium Monday. Trustees declined after heated comment.",
+     "link": "https://www.wcpo.com/news/local-news/adams-county-data-center-moratorium-hits-trustee-roadblock-during-raucus-meeting",
+     "outlet": "WCPO"
+    },
+    {
+     "title": "'We don’t want to live here anymore': Wilmington family says Amazon data center is costing their forever home",
+     "summary": "Neighbors say city leaders knew about the hyperscale project for nearly a year before the public did. Now, with a plan approved and appeals pending, Ohio has become ground zero for data center fights.",
+     "link": "https://www.wcpo.com/news/local-news/i-team/we-dont-want-to-live-here-anymore-wilmington-family-says-amazon-data-center-is-costing-their-forever-home",
+     "outlet": "WCPO"
+    },
+    {
+     "title": "Spriggs Twp. adjourns meeting amid push for data center moratorium",
+     "summary": "Residents are urging the board to pass a one-year moratorium on an Amazon data center",
+     "link": "https://www.fox19.com/2026/12/01/spriggs-twp-adjourns-meeting-amid-push-data-center-moratorium/",
+     "outlet": "FOX19"
+    },
+    {
+     "title": "Tri-State township meeting ends abruptly as residents push to pause Amazon data center",
+     "summary": "The fight over a planned Amazon data center in Sprigg Township escalated during a township trustee meeting that ended abruptly as residents tried to speak during public comment.",
+     "link": "https://local12.com/news/local/sprigg-township-meeting-ends-abruptly-residents-push-pause-amazon-data-center-adams-county-tech-technology-development-construction-issues-concerns-moratorium-voters-voting-public-comment-cincinnati",
+     "outlet": "Local 12"
+    }
+   ],
+   "expect": {
+    "city": false,
+    "place": "other"
+   }
+  },
+  {
+   "note": "Dec 1: WVXU's water rate story had no City label; 'Water Works' and 'water rates' were only in the summary",
+   "title": "Answering your questions about the proposed Cincinnati water utility rate increase",
+   "summary": "On Cincinnati Edition, we discuss Greater Cincinnati Water Works' proposal to raise water rates.",
+   "link": "https://www.wvxu.org/show/cincinnati-edition/2026-12-01/answering-questions-about-proposed-cincinnati-water-utility-rate-increase",
+   "outlet": "WVXU",
+   "expect": {
+    "city": true,
+    "label": "Water & Sewers",
+    "place": "yes"
+   }
+  },
+  {
+   "note": "Dec 1: six outlets' stories on the Cincinnati Zoo's celebration of life for Fiona the hippo were all dropped as obituaries ('celebration of life'); a newsroom's own story is news",
+   "group": [
+    {
+     "title": "Fiona the hippo's celebration of life scheduled",
+     "outlet": "Enquirer",
+     "google": true,
+     "narrow": true,
+     "link": "https://example.com/enquirer-fiona"
+    },
+    {
+     "title": "Cincinnati Zoo to hold a celebration of life for Fiona the hippo",
+     "outlet": "WCPO",
+     "link": "https://example.com/wcpo-fiona"
+    },
+    {
+     "title": "Celebration of life for Fiona the hippo announced",
+     "outlet": "WLWT",
+     "link": "https://example.com/wlwt-fiona"
+    },
+    {
+     "title": "'Opportunity for gathering and healing': Celebration of life announced for Fiona",
+     "outlet": "Local 12",
+     "link": "https://example.com/local12-fiona"
+    },
+    {
+     "title": "Cincinnati Zoo shares Fiona's celebration of life details",
+     "outlet": "WVXU",
+     "link": "https://example.com/wvxu-fiona"
+    }
+   ],
+   "expect": {
+    "junk": false,
+    "kept": true
+   }
+  },
+  {
+   "note": "Guard for the Dec 1 change: a paid obituary from a broad Google search ('celebration of life' for a private person) is still dropped",
+   "title": "Mary Ellen Smith celebration of life set for Saturday",
+   "outlet": "Enquirer",
+   "google": true,
+   "expect": {
+    "junk": true
+   }
   }
  ],
  "same_story": [
@@ -921,6 +1011,67 @@
   }
  ],
  "grouping": [
+  {
+   "note": "Nov 26, 2026: a Whitewater Township house fire, an I-275 crash in Forest Park and an I-75 head-on crash showed as one entry. Local 12 had added the same tag 'emergency-rapid-response' to all three web addresses, and that shared phrase joined them. Three different events: they stay apart; the two reports of the one fire stay together.",
+   "items": [
+    {
+     "title": "I-275 EB re-opens after crash",
+     "summary": "It happened around 3 a.m. on I-275 eastbound beyond US-127/Hamilton Avenue in Forest Park.",
+     "link": "https://local12.com/news/local/i-275-eb-closes-due-to-crash-emergency-rapid-response-us27-hamilton-avenue-forest-park-cincinnati",
+     "outlet": "Local 12",
+     "first_seen": "2026-11-26T08:29:21+00:00"
+    },
+    {
+     "title": "Home catches fire in Whitewater Township",
+     "summary": "It happened around 1:25 a.m. at a residence on Buena Vista Drive in Whitewater Township",
+     "link": "https://local12.com/news/local/home-catches-fire-in-whitewater-township-buena-vista-drive-cincinnati-emergency-rapid-response-official-word",
+     "outlet": "Local 12",
+     "first_seen": "2026-11-26T09:34:15+00:00"
+    },
+    {
+     "title": "I-75 SB, ramp closes after apparent head-on crash",
+     "summary": "I-75 SB, ramp closes after apparent head-on crash",
+     "link": "https://local12.com/news/local/i-75-sb-ramp-closes-due-to-crash-cincinnati-united-state-52-eastbound-emergency-rapid-response-timer",
+     "outlet": "Local 12",
+     "first_seen": "2026-11-26T10:15:49+00:00"
+    },
+    {
+     "title": "Crews battle Whitewater Twp house fire",
+     "summary": "Flames broke out about 1:30 a.m. on Buena Vista Drive",
+     "link": "https://www.fox19.com/2026/11/26/crews-battle-whitewater-twp-house-fire/",
+     "outlet": "FOX19",
+     "first_seen": "2026-11-26T10:46:44+00:00"
+    }
+   ],
+   "apart": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     0,
+     3
+    ]
+   ],
+   "together": [
+    [
+     1,
+     3
+    ]
+   ]
+  },
   {
    "note": "Nov 24, 2026: WVXU's holiday-travel show and Local 12's Christkindlmarkt story showed as one entry, joined only on the stock phrase 'here's what you can expect' plus 'holiday'. Different stories: they stay apart.",
    "items": [
