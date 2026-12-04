@@ -847,6 +847,26 @@
    }
   },
   {
+   "note": "Nov 30: FOX19 ran Cleveland's Public Square shooting as 'Downtown to see additional police presence…' and it showed in Biggest; 'Downtown' doesn't make a Cleveland story local",
+   "title": "Downtown to see additional police presence after shooting",
+   "summary": "Cleveland police shared an update Sunday on a shooting in Public Square that left two teens injured around 10:30 p.m. Saturday.",
+   "link": "https://www.fox19.com/2026/11/29/2-teens-injured-during-shooting-clevelands-public-square-hours-after-winterland-kickoff/",
+   "outlet": "FOX19",
+   "expect": {
+    "kept": false
+   }
+  },
+  {
+   "note": "Guard for the Nov 30 'Downtown' fix: a FOX19 story about Cincinnati's downtown still counts as local",
+   "title": "Downtown to see additional police presence after shooting",
+   "summary": "Cincinnati police will add officers downtown after a shooting near Fountain Square on Saturday night.",
+   "link": "https://www.fox19.com/2026/11/29/downtown-additional-police-presence-after-shooting/",
+   "outlet": "FOX19",
+   "expect": {
+    "kept": true
+   }
+  },
+  {
    "note": "Dec 1: an Adams County (Sprigg Township) data center fight showed as City Hall; a Local 12 web address ending in 'cincinnati' placed it in the City, and 'city leaders' (Wilmington's) and 'zoning' did the rest",
    "group": [
     {
@@ -2754,6 +2774,99 @@
    ]
   ]
  },
+  {
+   "note": "Nov 30, 2026: one story (fired police chief Theetge's appeal hearing) showed as the City Hall lead and #2. The Enquirer names Theetge in its headline; WLWT only in its summary and web address. Both say 'police chief'. They're one story. The Walnut Hills shooting and the Middletown crash WCPO both worded 'left seriously hurt/injured' are two stories.",
+   "items": [
+    {
+     "title": "Ex-Police Chief Theetge and city meeting behind closed doors today",
+     "summary": "",
+     "link": "https://news.google.com/rss/articles/test-theetge-enq",
+     "outlet": "Enquirer",
+     "first_seen": "2026-11-30T13:34:00+00:00"
+    },
+    {
+     "title": "Appeal hearing expected to begin Monday for fired Cincinnati police chief",
+     "summary": "An appeal hearing for former Cincinnati police chief Terri Theetge is expected to begin Monday.",
+     "link": "https://www.wlwt.com/article/cincinnati-terri-theetge-police-chief-fired-appeal-hearing/74562706",
+     "outlet": "WLWT",
+     "first_seen": "2026-11-30T11:59:00+00:00"
+    },
+    {
+     "title": "Former Cincinnati police chief to appeal firing at hearing Monday",
+     "summary": "Teresa Theetge's lawyer has accused city leaders of using her as a 'political scapegoat'",
+     "link": "https://www.fox19.com/2026/11/30/former-cincinnati-police-chief-appeal-firing-hearing-monday/",
+     "outlet": "FOX19",
+     "first_seen": "2026-11-30T09:31:00+00:00"
+    },
+    {
+     "title": "Cincinnati police: Person left seriously hurt after shooting on McMillan Avenue",
+     "summary": "A person was left seriously injured following a shooting Sunday evening, according to Cincinnati police.",
+     "link": "https://www.wcpo.com/news/local-news/cincinnati-police-person-left-seriously-hurt-after-shooting-on-mcmillan-avenue",
+     "outlet": "WCPO",
+     "first_seen": "2026-11-30T02:38:48+00:00"
+    },
+    {
+     "title": "Police: Two left seriously injured after two-vehicle crash in Middletown",
+     "summary": "Two people were seriously injured after a two-vehicle crash in Middletown early Sunday morning, according to Middletown police.",
+     "link": "https://www.wcpo.com/news/local-news/butler-county/middletown/police-two-left-seriously-injured-after-two-vehicle-crash-in-middletown",
+     "outlet": "WCPO",
+     "first_seen": "2026-11-29T22:05:25+00:00"
+    }
+   ],
+   "together": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "apart": [
+    [
+     3,
+     4
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ]
+   ]
+  },
+  {
+   "note": "Guard for the Nov 30 same-person rule: two different stories the same day about Mayor Pureval (a City official's own name, in many stories a day) stay apart. Made-up headlines.",
+   "items": [
+    {
+     "title": "Mayor Pureval signs streetcar funding ordinance",
+     "summary": "The mayor signed the ordinance Monday.",
+     "link": "https://www.wlwt.com/article/pureval-signs-streetcar-ordinance/1",
+     "outlet": "WLWT",
+     "first_seen": "2026-11-30T12:00:00+00:00"
+    },
+    {
+     "title": "Council critics push back on Mayor Pureval over snow plan",
+     "summary": "Two council members said the plan leaves side streets out.",
+     "link": "https://www.wcpo.com/news/government/council-critics-pureval-snow-plan",
+     "outlet": "WCPO",
+     "first_seen": "2026-11-30T13:00:00+00:00"
+    }
+   ],
+   "apart": [
+    [
+     0,
+     1
+    ]
+   ]
+  },
  {
   "note": "Dec 3, 2026: two pairs of different Ohio bills showed as one entry each. WLWT's 'Charlie Kirk American Heritage Act moves forward in Ohio' joined Local 12's guardianship bill 'named after local man' (both 'move forward'), and Ohio Capital Journal's anti-abortion video bill joined its indecent-exposure bill (both 'heading to Gov. DeWine's desk'). Bill-progress words never prove one story; they stay apart. Guards: the four Larry Henderson Act reports and the Ten Commandments reports stay together.",
   "items": [
