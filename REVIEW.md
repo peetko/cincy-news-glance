@@ -38,6 +38,20 @@ repo is public, so never add non-public City information.
 1. **Set up.** The repo is `peetko/cincy-news-glance`. If it isn't in the working directory, attach it
    with push access (the add_repo tool) and clone it. `git pull`. For GitHub API calls use
    `env -u GH_TOKEN gh …` (the plain `GH_TOKEN` in the environment is stale) or `curl` to api.github.com.
+1b. **Keep your open pull requests mergeable** (Peter's call, Dec 4). List the open PRs from `review/…`
+   branches (`gh api 'repos/peetko/cincy-news-glance/pulls?state=open'`); leave `rule/issue-*` PRs and
+   anyone else's alone. For each whose `mergeable_state` is `dirty` (it can read `unknown` for a minute;
+   ask again):
+   - Check out the branch and `git merge origin/main`. Never rebase or force-push.
+   - Fix a conflict yourself only when both sides just **added** separate entries in the same place,
+     such as new tests at the end of a list in `tests/cases.json`: keep every entry from both sides,
+     change nothing else, and make sure the file is still valid JSON. If the conflict is in code
+     (`scripts/`, `site/`) or the two sides disagree, don't guess: `git merge --abort` and report it.
+   - `python3 scripts/check.py` must pass in full.
+   - Run `git branch -f main origin/main` first (a stale local `main` makes the comparison show other
+     merged PRs' changes), then `python3 scripts/replay.py --fetch --compare main`. Its summary must
+     still match what the PR description says. If it shows anything new, abort and report it.
+   - Push to the same branch (one push per PR) and say so in the report.
 2. **Get the latest run.**
    `git fetch origin data && git show origin/data:news.json > /tmp/news.json && git show origin/data:items.json > /tmp/items.json`.
    If `generated_at` is more than 45 minutes old on a weekday after 7 AM Eastern, the outside timer
@@ -119,6 +133,8 @@ requests so you don't fix it twice.
 Finish with a short summary as the final message of the session, written for Peter:
 - **Applied:** each small fix in one line, with the headline that prompted it and the commit link.
 - **Proposed:** the pull request link and one line on what it changes.
+- **Kept mergeable:** any older PR you brought up to date (step 1b), with its link, or the conflict you
+  couldn't safely fix.
 - **Noticed, not changed:** anything worth Peter's judgment.
 - If nothing needed changing: one line saying so, plus the two leads.
 Keep it brief. Peter reads it on his phone.
