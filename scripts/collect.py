@@ -498,6 +498,15 @@ democratic republican gop defeat beat seat vote voted voter ballot district cong
 concede lead narrow projected project call poll levy pass passe fail flip incumbent candidate general midterm
 issue amendment measure office map county state did across""".split())
 
+# Same idea for Statehouse coverage: every bill "moves forward" and ends up "heading to Gov. DeWine's desk";
+# only its name or subject says which bill. Dec 3: "Charlie Kirk American Heritage Act moves forward in Ohio"
+# joined a guardianship bill "named after local man" that also "moves forward", and an anti-abortion video bill
+# "heading to Gov. DeWine's desk" joined an indecent-exposure bill also "heading to Gov. DeWine's desk".
+# Only those phrase words: "bill", "lawmakers" and "DeWine" still count, because outlets covering one bill
+# often share little else ("Charlie Kirk bill advances…" / "…Ten Commandments bill honoring Charlie Kirk";
+# "DeWine signs bill lifting restrictions on short-barrel guns, suppressors" / "DeWine signs SB 214…").
+LEGISLATION_STOCK = set("""move forward heading desk gov""".split())
+
 # Words in a large share of this run's headlines (set in cluster()): on a big event day they're
 # everywhere, so sharing one proves nothing. A single big story stays well below this share.
 COMMON_SHARE = 0.12
@@ -520,7 +529,8 @@ def place_words():
 
 def distinctive(shared):
     """Shared words that actually point at one story: not crime vocabulary, not a neighborhood name."""
-    return shared - CRIME_STOCK - ELECTION_STOCK - TRAFFIC_STOCK - EXPLAINER_STOCK - COMMON_TODAY - place_words()
+    return (shared - CRIME_STOCK - ELECTION_STOCK - TRAFFIC_STOCK - EXPLAINER_STOCK - LEGISLATION_STOCK - COMMON_TODAY
+            - place_words())
 
 
 def same_story(a_tokens, b_tokens):
@@ -723,7 +733,8 @@ def _profile(it):
             "headline": tokens(f"{it['title']} {_slug_text(it.get('link'))}"),
             "bigrams": {(a, b) for a, b in zip(seq, seq[1:])
                         if "|" not in (a, b) and a != b
-                        and not ({a, b} & (PHRASE_GENERIC | CRIME_STOCK | ELECTION_STOCK | TRAFFIC_STOCK | EXPLAINER_STOCK))}}
+                        and not ({a, b} & (PHRASE_GENERIC | CRIME_STOCK | ELECTION_STOCK | TRAFFIC_STOCK | EXPLAINER_STOCK
+                                           | LEGISLATION_STOCK))}}
 
 
 def _merge_related(clusters, window_hours=18):
