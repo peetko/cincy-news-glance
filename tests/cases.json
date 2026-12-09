@@ -955,6 +955,27 @@
    "expect": {
     "junk": true
    }
+  },
+  {
+   "note": "Dec 9, 2026: sewage leak at MSD's Little Miami Wastewater Treatment Plant (MSD is run by the City) had no City Hall label: only Local 12's summary named a City word, so the two-outlet story counted for nothing",
+   "group": [
+    {
+     "title": "Hamilton County Public Health warns to avoid Ohio River water after sewage leaks",
+     "outlet": "FOX19",
+     "summary": "There is a sewage leak at the Little Miami Wastewater Treatment Plant.",
+     "link": "https://www.fox19.com/2026/12/09/health-officials-warn-avoid-ohio-river-water-after-sewage-leaks/"
+    },
+    {
+     "title": "Public health advisory urges residents to avoid Ohio River amid sewage leak",
+     "outlet": "Local 12",
+     "summary": "Cincinnati officials warn residents and pets to avoid the Ohio River as crews fix a sewage leak at the Little Miami Wastewater Treatment Plant. Combined sewer overflows possible; repairs expected by Dec. 9.",
+     "link": "https://local12.com/news/local/public-health-advisory-urges-residents-to-avoid-ohio-river-amid-sewage-leak"
+    }
+   ],
+   "expect": {
+    "city": true,
+    "place": "yes"
+   }
   }
  ],
  "same_story": [
