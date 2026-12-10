@@ -976,6 +976,18 @@
     "city": true,
     "place": "yes"
    }
+  },
+  {
+   "note": "Dec 10, 2026: \"councilman\" didn't count as Council (only \"council\", \"councilmember\" and \"council member\" did), so WCPO's story on former Cincinnati Councilman Jeff Pastor had no City Hall label",
+   "title": "Judge denies ex-councilman Jeff Pastor's bid to end supervised release early after prison time",
+   "summary": "Former Cincinnati City Councilman Jeff Pastor suffered a second setback this week when a judge refused to cut short three years of supervised release following his prison term for public corruption.",
+   "link": "https://www.wcpo.com/news/local-news/i-team/judge-denies-ex-councilman-jeff-pastors-bid-to-end-supervised-release-early-after-prison-time",
+   "outlet": "WCPO",
+   "expect": {
+    "city": true,
+    "label": "Council",
+    "place": "yes"
+   }
   }
  ],
  "same_story": [
