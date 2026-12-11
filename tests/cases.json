@@ -988,6 +988,16 @@
     "label": "Council",
     "place": "yes"
    }
+  },
+  {
+   "note": "Dec 11, 2026: WLWT's Defiance County (northwest Ohio) murder-suicide showed in Biggest; Defiance County isn't the Tri-State",
+   "title": "Sheriff: Couple found dead in apparent murder-suicide at Ohio home",
+   "summary": "A couple was found dead at a home in Defiance County, Ohio in what officials are calling an apparent murder-suicide.",
+   "link": "https://www.wlwt.com/article/husband-wife-couple-found-dead-apparent-murder-suicide-defiance/74674813",
+   "outlet": "WLWT",
+   "expect": {
+    "kept": false
+   }
   }
  ],
  "same_story": [
