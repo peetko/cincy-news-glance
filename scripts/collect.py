@@ -577,8 +577,11 @@ SLUG_JUNK = {"article", "articles", "news", "local", "story", "stories", "amp", 
 # addresses with "...-emergency-rapid-response-...", and that shared phrase joined all three as one entry).
 SLUG_TAGS = ("emergency-rapid-response",)
 # Words too common in local news to make a two-word phrase distinctive ("year-old boy", "man killed").
+# Also feel-good stock wording (Dec 11: FOX19's "Community rallies to help riders after 11 horses killed in fire"
+# and WLWT's "Hamilton community rallies around widowed dad…" showed as one entry, joined by "community rallies").
 PHRASE_GENERIC = {"year", "old", "man", "woman", "boy", "girl", "people", "person", "teen", "child", "says", "said",
-                  "report", "new", "day", "night", "week", "month", "first", "election", "vote", "voter"}
+                  "report", "new", "day", "night", "week", "month", "first", "election", "vote", "voter",
+                  "community", "rally"}
 _STOCK_PHRASES = None
 
 

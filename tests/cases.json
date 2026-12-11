@@ -3012,7 +3012,81 @@
     9
    ]
   ]
- }
+ },
+  {
+   "note": "Dec 11, 2026: FOX19's 'Community rallies to help riders after 11 horses killed in fire' (a Burlington barn fire) and WLWT's 'Hamilton community rallies around widowed dad, 8-year-old son with stage 4 cancer' showed as one entry in Biggest, joined only by the stock phrase 'community rallies'. Feel-good stock wording never proves one story; they stay apart. Guards: the two Paige Johnson reports and the three Duke Energy rate reports stay together.",
+   "items": [
+    {
+     "title": "Community rallies to help riders after 11 horses killed in fire",
+     "summary": "Windridge Farm in Burlington lost 11 horses Monday, and a GoFundMe for the owner has raised more than $84,000",
+     "link": "https://www.fox19.com/2026/12/10/community-rallies-help-riders-after-11-horses-killed-fire/",
+     "outlet": "FOX19",
+     "first_seen": "2026-12-10T21:35:04+00:00"
+    },
+    {
+     "title": "Hamilton community rallies around widowed dad, 8-year-old son with stage 4 cancer",
+     "summary": "Dave Martin has been raising two children since his wife, Krystle, died in 2019. Now his 8-year-old son, Sebastian, is being treated for stage 4 cancer, and families Martin knows through youth football are putting on a benefit to help with medical bills.",
+     "link": "https://www.wlwt.com/article/hamilton-winter-wonderland-dave-sebastian-martin-cancer/74658106",
+     "outlet": "WLWT",
+     "first_seen": "2026-12-11T11:05:00+00:00"
+    },
+    {
+     "title": "Paige Johnson’s family upset over early release of man convicted of hiding her body",
+     "summary": "Jacob Bumpass is set to be released Dec. 28 after receiving a four-year sentence for abuse of a corpse and tampering with evidence.",
+     "link": "https://www.fox19.com/2026/12/10/family-shocked-man-convicted-hiding-paige-johnsons-body-set-early-release/",
+     "outlet": "FOX19",
+     "first_seen": "2026-12-10T22:00:40+00:00"
+    },
+    {
+     "title": "Paige Johnson's family shocked by early release of man convicted in case",
+     "summary": "",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMkdPMlZEVU1YY3AxX1BoRlo3eFBDX1RULWtPVEVZRWtuNGlOMUt5RDhwamVRVXgwd183Uk5rc2lST1lWbWU3UUpPT1E1bzh0VkpKSVdtZFpQZ0hrNHpCMTRpT0toOVVnNFkyN1ozMmtPY3VzSTA1T1BZSE1BZFJ1TGpFcjl5VkhfbHp3UkxqUjJLOGFYQTNGU1hPR3RjdXp2RFlTSXY3Y2xVMXdmLUxWdTdBZkZHbEY5UHNFVFlraFhJbTZ0b2FRU1NPZHA?oc=5",
+     "outlet": "Enquirer",
+     "first_seen": "2026-12-11T13:27:00+00:00"
+    },
+    {
+     "title": "Duke Energy eyes a rate increase, PUCO says it is too much",
+     "summary": "Duke Energy wants to implement a ~$8.30/month increase, while the PUCO says ~$5.17 is more appropriate.",
+     "link": "https://www.wcpo.com/news/local-news/duke-energy-eyes-a-rate-increase-puco-says-it-is-too-much",
+     "outlet": "WCPO",
+     "first_seen": "2026-12-10T11:47:27+00:00"
+    },
+    {
+     "title": "Duke Energy customers worry proposed rate hike will stretch household budgets",
+     "summary": "Residents raised concerns about higher utility bills during a public hearing on Duke Energy Ohio’s proposed rate increase.",
+     "link": "https://www.fox19.com/2026/12/10/duke-energy-customers-speak-out-against-proposed-rate-increase-public-hearing/",
+     "outlet": "FOX19",
+     "first_seen": "2026-12-10T21:08:50+00:00"
+    },
+    {
+     "title": "Public hearings to be held as Duke Energy asks Ohio regulators to raise rates",
+     "summary": "Duke Energy is asking Ohio regulators to raise rates, and there are several opportunities for you to weigh in.",
+     "link": "https://www.wlwt.com/article/duke-energy-raise-rates-request-public-hearings-utility-commission/74662682",
+     "outlet": "WLWT",
+     "first_seen": "2026-12-10T23:29:00+00:00"
+    }
+   ],
+   "apart": [
+    [
+     0,
+     1
+    ]
+   ],
+   "together": [
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     4,
+     6
+    ]
+   ]
+  }
  ],
  "misdated": [
   {
