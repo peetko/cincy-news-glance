@@ -149,6 +149,23 @@ def main():
         else:
             print(f"ok    {name}")
 
+    # Which headline titles a group: never one that's out of date next to the group's newer headlines.
+    for case in cases.get("titles", []):
+        items = [{"title": collect.clean_headline(x["title"]), "summary": x.get("summary", ""), "link": x.get("link", ""),
+                  "outlet": x["outlet"], "_google": x.get("google", False), "_official": False, "_narrow": False,
+                  "published": datetime.fromisoformat(x["published"])} for x in case["items"]]
+        for i in items:
+            i["_tok"] = collect.tokens(i["title"])
+        clusters = [{"items": items, "_tok": set().union(*(i["_tok"] for i in items))}]
+        stories = collect.score_clusters(clusters, rules, datetime.fromisoformat(case["now"]))
+        got = stories[0]["title"] if stories else None
+        name = f"title: {case.get('note', '')[:60]}…"
+        if got is None or got == case.get("title_not") or ("title" in case and got != case["title"]):
+            failures += 1
+            print(f"FAIL  {name}\n      got title {got!r}")
+        else:
+            print(f"ok    {name}")
+
     # The lead shouldn't flip-flop on a near tie.
     a = {"_tok": ["council", "budget", "committee"], "city_rank": 10.0}
     b = {"_tok": ["vice", "mayor", "housing", "ordinance"], "city_rank": 11.0}
@@ -159,7 +176,7 @@ def main():
     else:
         print("ok    lead stays put on a near tie")
 
-    total = len(cases["headlines"]) + len(cases.get("same_story", [])) + len(cases.get("grouping", [])) + len(cases.get("misdated", [])) + len(cases.get("own_copies", [])) + 1
+    total = len(cases["headlines"]) + len(cases.get("same_story", [])) + len(cases.get("grouping", [])) + len(cases.get("misdated", [])) + len(cases.get("own_copies", [])) + len(cases.get("titles", [])) + 1
     print(f"\n{total - failures}/{total} checks passed")
     return 1 if failures else 0
 

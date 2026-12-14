@@ -3257,5 +3257,52 @@
     2
    ]
   }
+ ],
+ "titles": [
+  {
+   "note": "Dec 14, 2026: Signal's Dec 10 headline 'Ohio gun, abortion and school religion bills await Gov. DeWine action' titled the Biggest lead on Monday, after DeWine had already vetoed the gun bill and signed the abortion bills. It won only because Signal was the one local outlet in the group. A headline more than a day older than the group's newest shouldn't title it.",
+   "now": "2026-12-14T13:45:00+00:00",
+   "items": [
+    {
+     "outlet": "Signal",
+     "title": "Ohio gun, abortion and school religion bills await Gov. DeWine action",
+     "summary": "Bills on the governor’s desk would let 18-year-olds carry concealed guns and allow teachers to display the Ten Commandments in classrooms. News and insights from the State Signals newsletter. The post Ohio gun, abortion and school religion bills await Gov. DeWine action appeared ",
+     "published": "2026-12-10T17:23:00+00:00"
+    },
+    {
+     "outlet": "Ohio Capital Journal",
+     "title": "Ohio Gov. Mike DeWine signs bills to further regulate abortion",
+     "summary": "Ohio Gov. Mike DeWine signed two bills into law Friday that will add regulations to abortion care, with abortion rights advocates already promising to take the laws to court. DeWine signed Ohio House Bill 347 and H.B. 324 as part of a group of bills signed and vetoed Friday after",
+     "published": "2026-12-14T09:00:11+00:00"
+    },
+    {
+     "outlet": "Ohio Capital Journal",
+     "title": "DeWine vetoes gun bill allowing 18-year-olds to carry concealed weapons",
+     "summary": "Gov. Mike DeWine vetoed a bill Friday that would have allowed some Ohioans under 21 to carry concealed weapons without training and loosened restrictions on transporting a loaded weapon. In his veto message, the governor stressed his support for the Second Amendment but said the ",
+     "published": "2026-12-14T08:55:19+00:00"
+    },
+    {
+     "outlet": "Cleveland.com",
+     "title": "DeWine vetoes major gun rights expansion: Capitol Letter",
+     "published": "2026-12-14T13:00:00+00:00"
+    },
+    {
+     "outlet": "Ideastream",
+     "title": "Ohio advocates blast DeWine's actions on bills related to abortion, gun rights",
+     "published": "2026-12-14T11:30:00+00:00"
+    },
+    {
+     "outlet": "Ohio Capital Journal",
+     "title": "DeWine vetoes gun bill allowing 18-year-olds to carry concealed weapons",
+     "published": "2026-12-14T08:58:16+00:00"
+    },
+    {
+     "outlet": "WOWK 13 News",
+     "title": "Gov. Mike DeWine vetoes gun rights expansion bill",
+     "published": "2026-12-12T15:11:03+00:00"
+    }
+   ],
+   "title_not": "Ohio gun, abortion and school religion bills await Gov. DeWine action"
+  }
  ]
 }
