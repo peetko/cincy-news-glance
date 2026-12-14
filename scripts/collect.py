@@ -607,10 +607,13 @@ def stock_phrases():
 
 _CITY_ROLES = None
 _OFFICIAL_WORDS = None
+_NAME_WORDS = None
+# City roles held by people who are in many different stories a day: sharing one proves nothing about the story.
+OFFICE_ROLES = {"City Manager", "City staff", "Mayor", "Council", "City Hall"}
 
 
 def _load_roles():
-    global _CITY_ROLES, _OFFICIAL_WORDS
+    global _CITY_ROLES, _OFFICIAL_WORDS, _NAME_WORDS
     try:
         cfg = json.loads(CONFIG_PATH.read_text())
     except Exception:
@@ -621,6 +624,10 @@ def _load_roles():
                    if not g.get("incident_rule") and g.get("kind") != "legislation"]
     terms = [t for g in cfg.get("city_relevance", []) for t in g.get("terms", [])] + cfg.get("cincinnati_anchors", [])
     _OFFICIAL_WORDS = set().union(*(tokens(t) for t in terms), set())
+    # Words from the names of City departments and offices ("Water Works", "Cincinnati Health Department"): two
+    # headlines that both name the department share these whatever the story is.
+    _NAME_WORDS = set().union(*(tokens(t) for g in cfg.get("city_relevance", []) for t in g.get("terms", [])
+                                if any(ch.isupper() for ch in t)), set())
 
 
 def _city_roles(title):
@@ -628,6 +635,16 @@ def _city_roles(title):
     if _CITY_ROLES is None:
         _load_roles()
     return {label for label, rxs in _CITY_ROLES if first_hit(rxs, title)}
+
+
+def department_name_words():
+    """Words from capitalized City terms, the names of departments and people (water, work, health, department…)."""
+    if _NAME_WORDS is None:
+        _load_roles()
+    return _NAME_WORDS
+
+
+OPINION = re.compile(r"\|\s*(?:Opinion|Letters?|Editorial|Commentary)\s*$", re.I)
 
 
 def official_words():
@@ -878,6 +895,24 @@ def _merge_related(clusters, window_hours=18):
             person = {t for t in distinctive((px["proper"] | py["proper"]) & shared) - GENERIC_NAMES - official_words()
                       if df.get(t, 0) <= 3}
             if person:
+                return True
+        # The same City department's business in both headlines, sharing two specific words (headline or web address), same day
+        # (Dec 8: the Budget Committee's water rate vote showed as four City Hall entries: "City Council budget
+        # committee advances proposed water rate hike", "Cincinnati water rate increase to replace aging pipes moving
+        # forward", "Cincinnati residents face potential 50%+ water bill hike as rate plan moves forward" and Axios's
+        # "Cincinnati's water rate vote could cost you more at the tap" share only "water" and "rate"). Only department
+        # roles count (Water & Sewers, Transportation, Zoning…), not Council, the Mayor or the City Manager, who are in
+        # many different stories a day. At least one shared word must be about the story, not the department's name
+        # ("Cincinnati Health Department" in two headlines is not one story); opinion pieces stay apart from the news
+        # (Nov 18: "Cincinnati should approve water rate hikes one year at a time | Opinion" would otherwise have
+        # titled the news story); and two reports that name different neighborhoods or towns stay apart (two water
+        # main breaks the same morning are two breaks).
+        dept = (px["roles"] & py["roles"]) - OFFICE_ROLES
+        topic = distinctive(px["headline"] & py["headline"]) - GENERIC_NAMES
+        if (dept and len(topic) >= 2 and topic - department_name_words()
+                and not OPINION.search(x["title"]) and not OPINION.search(y["title"])):
+            gx, gy = _named_places(x), _named_places(y)
+            if not (gx and gy and not gx & gy):
                 return True
         names = distinctive(px["proper"] & py["proper"] & shared)     # "Walnut Hills" alone isn't a shared name
         if names <= SCHOOL_WORDS and not (shared & place_words()):   # "Middle School" alone isn't either
