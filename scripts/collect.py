@@ -984,6 +984,8 @@ class Rules:
         self.down_terms = [term_regex(t) for t in cfg.get("downweight_terms", [])]
         self.breaking_terms = [term_regex(t) for t in cfg.get("breaking_terms", [])]
         self.local_outlets = {s["name"] for s in cfg["sources"] if not s.get("sweep") and not s.get("statewide")}
+        # Every newsroom with its own feed here (local and statewide), not the Google sweeps' pickups.
+        self.newsroom_outlets = {s["name"] for s in cfg["sources"] if not s.get("sweep")}
         # Newsrooms that can trigger the breaking-news alert (not the City's own press releases).
         self.alert_outlets = {s["name"] for s in cfg["sources"]
                               if not s.get("sweep") and not s.get("statewide") and not s.get("official")}
@@ -1197,6 +1199,22 @@ def score_clusters(clusters, rules, now, memory=None):
         links = {id(i): sum(1 for j in its if j is not i and same_story(i["_tok"], j["_tok"])) for i in its}
         top = max(links.values()) if links else 0
         typical = [i for i in its if links[id(i)] >= top / 2] or its
+        # A headline written more than a day before the newest one from a newsroom we follow is likely
+        # out of date ("bills await Gov. DeWine action" after he had signed and vetoed them), so it only
+        # titles the group when it's no more than a day older than that. If every typical headline is
+        # that stale, the title comes from our newsrooms' fresh headlines (the best-connected of them).
+        # Only our own newsrooms count as fresher, so a late aggregator rewrite (Wisevoter) can't take
+        # the title from the original.
+        ours = [i for i in its if i["outlet"] in rules.newsroom_outlets]
+        if ours:
+            newest = max(i["published"] for i in ours)
+            fresh = lambda i: newest - i["published"] <= timedelta(hours=24)  # noqa: E731
+            current = [i for i in typical if fresh(i)]
+            if not current:
+                current = [i for i in ours if fresh(i)]
+                best = max(links[id(i)] for i in current)
+                current = [i for i in current if links[id(i)] >= best / 2]
+            typical = current
         city_items = {id(it) for it in typical if is_city and item_matches(it, rules)}
         lead = sorted(typical, key=lambda i: (id(i) not in city_items, i["outlet"] not in rules.local_outlets,
                                               -i["published"].timestamp()))[0]
