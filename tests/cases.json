@@ -3014,6 +3014,106 @@
   ]
  },
   {
+   "note": "Dec 8, 2026: the Budget Committee's water rate vote showed as four City Hall entries (4 of the 5 City Hall arrows): WLWT/Enquirer, FOX19's 'water rate increase to replace aging pipes moving forward', Local 12's '50%+ water bill hike as rate plan moves forward' and Axios's 'water rate vote could cost you more at the tap' share only 'water' and 'rate'. Headlines naming the same City department's business (Water & Sewers) with two shared words, one of them not part of the department's name, on the same day, are one story. Guard: the Enquirer's railroad-money opinion piece stays apart.",
+   "items": [
+    {
+     "title": "City Council endorses 9.5% annual increases in water rates",
+     "summary": "",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWWo1Uy1RVWd0MXdiaWw3Z0s0U3lqejBMSkhGSGVuUTJzbTZLV2R6Ry1RVEkyVV9ab2ZJdG5IYXFYcjF5amdkSHNlUV9NYURCcmlDQTlBczA0Y2dEUzczWTJXdE92VVR6RlNoWTNHTHJoVHA4R1Q5OXFraUFaWGJuc2h0LUZ0cnUwaS05NUtYUHhucGZoYlpaSjdDb2dmVVpwVkEtRU1ndmpHel9PYndXZTh3MVFEY2JVREZLZ1N5Yw?oc=5",
+     "outlet": "Enquirer",
+     "first_seen": "2026-12-07T20:25:00+00:00"
+    },
+    {
+     "title": "Cincinnati City Council budget committee advances proposed water rate hike",
+     "summary": "Cincinnati City Council is moving forward with a plan to increase what you pay for water service.",
+     "link": "https://www.wlwt.com/article/cincinnati-city-council-budget-committee-water-hike-proposal/74638875",
+     "outlet": "WLWT",
+     "first_seen": "2026-12-08T12:26:00+00:00"
+    },
+    {
+     "title": "Cincinnati water rate increase to replace aging pipes moving forward",
+     "summary": "The increase calls for a 9.5% yearly rise in water rates next year, or about $4 more a month",
+     "link": "https://www.fox19.com/2026/12/07/cincinnati-committee-approves-water-rate-increase-replace-aging-pipes/",
+     "outlet": "FOX19",
+     "first_seen": "2026-12-07T22:10:18+00:00"
+    },
+    {
+     "title": "Cincinnati residents face potential 50%+ water bill hike as rate plan moves forward",
+     "summary": "Cincinnati residents could see their water bills rise by more than 50% over the next several years after City Council\u2019s Budget Committee voted to advance a proposed rate increase to the full council.",
+     "link": "https://local12.com/news/local/cincinnati-residents-face-potential-water-bill-hike-rate-plan-moves-forward-bills-payment-cost-price-amendment-budget-discussion-city-council",
+     "outlet": "Local 12",
+     "first_seen": "2026-12-08T01:10:06+00:00"
+    },
+    {
+     "title": "Cincinnati's water rate vote could cost you more at the tap",
+     "summary": "",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWWpQemJ0WUVxV2ZkTWlFQTZZSzZDY0pUbktTbkNpZ1hLSXZKOUt3NEhPUm0yNWtYUmVkb3RXS3VCM0p6Vkt5b1NZOTcyRXNhNGl3dE41bXVBOEVZaFdlX1czcXRYNmpsSmN4MmZvdzF2elRSeGlRMkZPNmFTV3NIWFdB?oc=5",
+     "outlet": "Axios",
+     "first_seen": "2026-12-08T11:53:08+00:00"
+    },
+    {
+     "title": "Cincinnati's railroad money shouldn't subsidize regional water | Opinion",
+     "summary": "",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVWtoc0tsdmFKdWNjMENUS0RMTTlxR2dXZl83WHBITkYtTkxUaFFUdUFYTUk4Qk5SeGZjUi1jZ21Ydm9NNXBIRXdnUkItdF9sTWxGTkRzZUEtdm5DMExWemM0ODc4SWRwS0VqYlR1emVaNHU4Vlo4ZHRrT28zZkY1OHFqV2dPMkdOTHJyVUR5VDkwUG1QS0Fza1dsX3ZCT05XUVdnbWpXN2JTN21RZkJVbGtsU0FobjRUMlFYUHZLMzFMUVpBZjlqMzFha29mRGhXWDJr?oc=5",
+     "outlet": "Enquirer",
+     "first_seen": "2026-12-08T05:01:00+00:00"
+    }
+   ],
+   "together": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ]
+   ],
+   "apart": [
+    [
+     0,
+     5
+    ],
+    [
+     4,
+     5
+    ]
+   ]
+  },
+  {
+   "note": "Guard for the Dec 8 water-rate rule: an opinion piece is not the news story it argues about. Nov 18, 2026: Axios's 'Proposed Cincinnati water rate hike hits Council snag' and the Enquirer's 'Cincinnati should approve water rate hikes one year at a time | Opinion' stay two entries, so the opinion headline never titles the news.",
+   "items": [
+    {
+     "title": "Proposed Cincinnati water rate hike hits Council snag",
+     "summary": "",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMGQwdkV0V2tiMloxYlZUcDZYUGpJMUViTk1xYUZPMy1ubnQ2LTZndEc0bi1YRktoTW5nLUJOTm5WLVg3RXN5R0JscU9aZmRIVDBwc0VlVGZnUk1hWTUzNEZuWUU2RHpscndnSDRNN0FOVUVjSVNqOVZvdVJoNEsxVEQwS21IYU9yMEZtOUNBOFM1NEllVDVZV09WN2VMUQ?oc=5",
+     "outlet": "Axios",
+     "first_seen": "2026-11-18T11:22:44+00:00"
+    },
+    {
+     "title": "Cincinnati should approve water rate hikes one year at a time | Opinion",
+     "summary": "",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWjYwRkQyQ3VodGptQ1hMYmMyMzZuSXEtR2pIZElIbGN2OWZMSzh0d2xnaGZtdTdocFBISVBqMkFwb3JVS3BOM19rWllhWDBKd0hrZHhmRHdsaUQxQzd1TnV4WHh4Q3AyREd2M29WR0ZIa1licW11QlF6aHZBOFdDWE94dlcyaDdOVmVCbEhpU0VwdlJuM2NCX3NtWlBabVdyZFNxNjNhNTQzUERrWFNHb1F3eVRWTFN2S2VaTndrUlZQQ2JVSUhla0dQQ1VzMGtFemhfMzFUbw?oc=5",
+     "outlet": "Enquirer",
+     "first_seen": "2026-11-18T11:36:00+00:00"
+    }
+   ],
+   "apart": [
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
    "note": "Dec 11, 2026: FOX19's 'Community rallies to help riders after 11 horses killed in fire' (a Burlington barn fire) and WLWT's 'Hamilton community rallies around widowed dad, 8-year-old son with stage 4 cancer' showed as one entry in Biggest, joined only by the stock phrase 'community rallies'. Feel-good stock wording never proves one story; they stay apart. Guards: the two Paige Johnson reports and the three Duke Energy rate reports stay together.",
    "items": [
     {
@@ -3230,6 +3330,53 @@
     1,
     2
    ]
+  }
+ ],
+ "titles": [
+  {
+   "note": "Dec 14, 2026: Signal's Dec 10 headline 'Ohio gun, abortion and school religion bills await Gov. DeWine action' titled the Biggest lead on Monday, after DeWine had already vetoed the gun bill and signed the abortion bills. It won only because Signal was the one local outlet in the group. A headline more than a day older than the group's newest shouldn't title it.",
+   "now": "2026-12-14T13:45:00+00:00",
+   "items": [
+    {
+     "outlet": "Signal",
+     "title": "Ohio gun, abortion and school religion bills await Gov. DeWine action",
+     "summary": "Bills on the governor’s desk would let 18-year-olds carry concealed guns and allow teachers to display the Ten Commandments in classrooms. News and insights from the State Signals newsletter. The post Ohio gun, abortion and school religion bills await Gov. DeWine action appeared ",
+     "published": "2026-12-10T17:23:00+00:00"
+    },
+    {
+     "outlet": "Ohio Capital Journal",
+     "title": "Ohio Gov. Mike DeWine signs bills to further regulate abortion",
+     "summary": "Ohio Gov. Mike DeWine signed two bills into law Friday that will add regulations to abortion care, with abortion rights advocates already promising to take the laws to court. DeWine signed Ohio House Bill 347 and H.B. 324 as part of a group of bills signed and vetoed Friday after",
+     "published": "2026-12-14T09:00:11+00:00"
+    },
+    {
+     "outlet": "Ohio Capital Journal",
+     "title": "DeWine vetoes gun bill allowing 18-year-olds to carry concealed weapons",
+     "summary": "Gov. Mike DeWine vetoed a bill Friday that would have allowed some Ohioans under 21 to carry concealed weapons without training and loosened restrictions on transporting a loaded weapon. In his veto message, the governor stressed his support for the Second Amendment but said the ",
+     "published": "2026-12-14T08:55:19+00:00"
+    },
+    {
+     "outlet": "Cleveland.com",
+     "title": "DeWine vetoes major gun rights expansion: Capitol Letter",
+     "published": "2026-12-14T13:00:00+00:00"
+    },
+    {
+     "outlet": "Ideastream",
+     "title": "Ohio advocates blast DeWine's actions on bills related to abortion, gun rights",
+     "published": "2026-12-14T11:30:00+00:00"
+    },
+    {
+     "outlet": "Ohio Capital Journal",
+     "title": "DeWine vetoes gun bill allowing 18-year-olds to carry concealed weapons",
+     "published": "2026-12-14T08:58:16+00:00"
+    },
+    {
+     "outlet": "WOWK 13 News",
+     "title": "Gov. Mike DeWine vetoes gun rights expansion bill",
+     "published": "2026-12-12T15:11:03+00:00"
+    }
+   ],
+   "title_not": "Ohio gun, abortion and school religion bills await Gov. DeWine action"
   }
  ]
 }
