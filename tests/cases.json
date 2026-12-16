@@ -998,6 +998,42 @@
    "expect": {
     "kept": false
    }
+  },
+  {
+   "note": "Dec 16, 2026: the Enquirer's newsroom-only search failed and its broad backup brought in ticket listings from cincinnati.com; this one showed on the screen. Listings write 'Mens'/'Womens' with no apostrophe; newsroom headlines never do.",
+   "title": "Cincinnati Bearcats Mens Basketball vs. Arizona State Sun Devils Men's Basketball",
+   "outlet": "Enquirer",
+   "google": true,
+   "expect": {
+    "junk": true
+   }
+  },
+  {
+   "note": "Dec 16, 2026: another ticket listing from the Enquirer's broad backup search that showed on the screen",
+   "title": "IU Indy Jaguars at Northern Kentucky Norse Womens Basketball",
+   "outlet": "Enquirer",
+   "google": true,
+   "expect": {
+    "junk": true
+   }
+  },
+  {
+   "note": "Guard for the Dec 16 listing rule: a real headline that says women's basketball (with the apostrophe) is still news",
+   "title": "Photos from UC Clermont vs. IU Columbus women's basketball game",
+   "outlet": "Enquirer",
+   "google": true,
+   "expect": {
+    "junk": false
+   }
+  },
+  {
+   "note": "Guard for the Dec 16 listing rule: a real headline that says men's basketball (with the apostrophe) is still news",
+   "title": "College basketball rankings: Illinois leads USA TODAY Sports men's basketball poll",
+   "outlet": "Enquirer",
+   "google": true,
+   "expect": {
+    "junk": false
+   }
   }
  ],
  "same_story": [

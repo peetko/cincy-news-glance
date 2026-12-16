@@ -156,7 +156,7 @@
 
   "_exclude_readme": "Headlines dropped entirely: obituaries, death notices, and headlines that are only a person's name.",
   "exclude": {
-    "title_terms": ["obituary", "obituaries", "death notice", "death notices", "legacy.com", "promo code", "referral code", "sign-up bonus", "bonus code", "welcome offer", "betting promo"],
+    "title_terms": ["obituary", "obituaries", "death notice", "death notices", "legacy.com", "promo code", "referral code", "sign-up bonus", "bonus code", "welcome offer", "betting promo", "mens basketball", "womens basketball"],
     "_memorial_terms_readme": "Words that mark a paid obituary in a Google search result. A newsroom's own article that uses them (from its own feed, or the Enquirer's newsroom-only search) is news, not an obituary: the Cincinnati Zoo's celebration of life for Fiona the hippo was dropped from six outlets (Dec 1).",
     "memorial_terms": ["passed away", "celebration of life", "in memoriam", "funeral home"],
     "url_terms": ["/login", "insights.cincinnati-oh.gov", "/obituaries", "obituaries.", "legacy.com", "/obits/", "/press-release/", "vehiclesforsale", "/shop-vehicles"],
