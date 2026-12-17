@@ -3340,5 +3340,39 @@
    ],
    "title_not": "Ohio gun, abortion and school religion bills await Gov. DeWine action"
   }
+ ],
+ "feed_titles": [
+  {
+   "note": "Dec 17, 2026: Google's ' - Springfield News-Sun' stayed in the headline (the outlet's name has a hyphen), so two unrelated Springfield News-Sun headlines shared words and were joined into the data center story",
+   "title": "Ohio lawmakers approve new tool to track tax revenues, expenditures for 6K governing bodies - Springfield News-Sun",
+   "source": "Springfield News-Sun",
+   "source_url": "https://www.springfieldnewssun.com",
+   "expect_title": "Ohio lawmakers approve new tool to track tax revenues, expenditures for 6K governing bodies",
+   "expect_outlet": "Springfield News-Sun"
+  },
+  {
+   "note": "Dec 17, 2026: the other Springfield News-Sun headline in the same group",
+   "title": "Ohio lawmakers approve state’s first data center regulations - Springfield News-Sun",
+   "source": "Springfield News-Sun",
+   "source_url": "https://www.springfieldnewssun.com",
+   "expect_title": "Ohio lawmakers approve state’s first data center regulations",
+   "expect_outlet": "Springfield News-Sun"
+  },
+  {
+   "note": "Guard: an outlet without a hyphen is still split off and mapped to its short name, as before",
+   "title": "Woman indicted on multiple charges for murder of man in Cincinnati - WKRC",
+   "source": "WKRC",
+   "source_url": "https://local12.com",
+   "expect_title": "Woman indicted on multiple charges for murder of man in Cincinnati",
+   "expect_outlet": "Local 12"
+  },
+  {
+   "note": "Dec 2026 archive: Journal-News (Hamilton) has the same problem; its two Duke Energy headlines kept ' - Journal-News.com'",
+   "title": "Duke Energy wants to increase rates; PUCO will have public meetings in Middletown, Hamilton and Cincy - Journal-News.com",
+   "source": "Journal-News.com",
+   "source_url": "https://www.journal-news.com",
+   "expect_title": "Duke Energy wants to increase rates; PUCO will have public meetings in Middletown, Hamilton and Cincy",
+   "expect_outlet": "Journal-News.com"
+  }
  ]
 }
