@@ -1087,6 +1087,11 @@
    "a": "19-year-old found with multiple gunshot wounds in vehicle in Fairfield",
    "b": "Police: 4-year-old boy dies from gunshot wound, 2 arrested in connection",
    "expect": false
+  },
+  {
+   "a": "2026 Beacon Journal All-Greater Akron High School Football Defensive Team",
+   "b": "Former NFL quarterback hired to coach high school football team in Frankfort",
+   "expect": false
   }
  ],
  "grouping": [
@@ -3146,6 +3151,46 @@
     [
      0,
      1
+    ]
+   ]
+  },
+  {
+   "note": "Dec 18, 2026: an Akron paper's all-star list (via the Enquirer's newsroom search), a former NFL quarterback hired to coach in Frankfort, and a Williamsburg coach's award showed as one entry, 5th in Biggest, titled by the Akron list. They share only 'high school football team' and 'coach'; three stories, three entries.",
+   "items": [
+    {
+     "title": "2026 Beacon Journal All-Greater Akron High School Football Defensive Team",
+     "summary": "",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQR2VYemRfMU54akF2ZV9SSWgwd2RTMW1VaWxONVIwcjFSQ1pPcGJleFRIT3AtTkl5Q2pZSmUzc1lSbzJxclFQcnEwR05KdW1pWDhtb3I2ZFgyMXUzVHBTRFYyeHdkMWlGRnptU3pTMFVGT1gwT3B2T3Vpa0FabGlJZlhUREdrS25ZajMxQ2l3SHNKSEJGcUFQTjlTalBmOVgtUjlzaGRwTjVkWVZzZ01WOFdHUE5IaDZfRnhxSzliTmladlk3WTVXNmVhWlJ0WjJFSWlFeg?oc=5",
+     "outlet": "Enquirer",
+     "first_seen": "2026-12-18T11:17:00+00:00"
+    },
+    {
+     "title": "Former NFL quarterback hired to coach high school football team in Frankfort",
+     "summary": "A former NFL quarterback is heading back to his hometown to lead a high school football team in Frankfort.",
+     "link": "https://www.fox19.com/2026/12/17/former-nfl-quarterback-hired-coach-high-school-football-team-frankfort/",
+     "outlet": "FOX19",
+     "first_seen": "2026-12-17T11:19:06+00:00"
+    },
+    {
+     "title": "Williamsburg's Nick Ayers earns Paul Brown Excellence in Coaching Award",
+     "summary": "Williamsburg football coach Nick Ayers was named Wednesday as the 2026 winner of the Paul Brown Excellence in Coaching Award by the Cincinnati Bengals.",
+     "link": "https://www.wcpo.com/sports/high-school-sports/williamsburgs-nick-ayers-named-recipient-of-paul-brown-excellence-in-coaching-award",
+     "outlet": "WCPO",
+     "first_seen": "2026-12-16T19:32:58+00:00"
+    }
+   ],
+   "apart": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
     ]
    ]
   }
