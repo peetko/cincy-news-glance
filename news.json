@@ -1,0 +1,3617 @@
+{
+ "generated_at": "2026-12-19T00:45:19.555974+00:00",
+ "site_version": "1a55e43c89e0",
+ "weather": {
+  "ok": true,
+  "date": "2026-12-18",
+  "high": 38,
+  "low": 26,
+  "climate": {
+   "ok": true,
+   "date": "2026-12-18",
+   "normal_high": 42,
+   "normal_low": 28,
+   "record_high": 67,
+   "record_high_years": [
+    "1877"
+   ],
+   "record_low": -3,
+   "record_low_years": [
+    "1989"
+   ],
+   "since": "1872"
+  },
+  "as_of": "2026-12-19T00:45:19.555974+00:00",
+  "temp": 34,
+  "short": "Mostly Cloudy",
+  "is_day": false,
+  "change": {
+   "text": "Freezing by 10 PM",
+   "level": "notable",
+   "kind": "temp",
+   "at": "2026-12-18T22:00:00-05:00",
+   "details": [
+    "Patchy fog after 3am.",
+    "Cloudy, with a low around 26."
+   ]
+  },
+  "alerts": []
+ },
+ "meetings": {
+  "ok": false,
+  "day": null,
+  "is_today": null,
+  "meetings": null
+ },
+ "games": [
+  {
+   "team": "Bengals",
+   "stadium": "paycor",
+   "colors": [
+    "#FB4F14",
+    "#000000"
+   ],
+   "home": false,
+   "opponent": "Panthers",
+   "start": "2026-12-20T18:00Z",
+   "state": "pre",
+   "detail": "12/20 - 1:00 PM EST",
+   "score": null,
+   "result": null,
+   "odds": {
+    "provider": "Draft Kings",
+    "details": "CIN -3.5",
+    "spread": 3.5,
+    "over_under": 55.5,
+    "favorite": "us",
+    "moneyline": [
+     -190,
+     159
+    ]
+   }
+  }
+ ],
+ "timer_token_expires": "2027-03-31",
+ "pending_cases": 0,
+ "developing": null,
+ "lead": {
+  "city": "cincinnati-used-public-money-to-boost-neighborhood-brewery",
+  "general": "duke-energy-scales-back-proposed-rate-hike-for-ohio-customer",
+  "why": {
+   "city": "same lead as last run",
+   "general": "kept previous lead (challenger 9.25 < 1.25\u00d7 7.48)"
+  }
+ },
+ "counts": {
+  "stories": 31,
+  "city": 2,
+  "city_national": 0
+ },
+ "stories": [
+  {
+   "id": "two-forced-to-jump-from-window-as-family-escapes-house-fire",
+   "title": "Two forced to jump from window as family escapes house fire in Covington",
+   "link": "https://www.wlwt.com/article/covington-warren-street-overnight-house-fire-response/74741050",
+   "outlet": "WLWT",
+   "summary": "Four people, including a 4-month-old, were able to escape an overnight house fire in Covington Friday morning.",
+   "outlets": [
+    "FOX19",
+    "Local 12",
+    "WCPO",
+    "WLWT"
+   ],
+   "links": {
+    "FOX19": "https://www.fox19.com/2026/12/18/family-with-4-month-old-baby-escapes-covington-house-fire/",
+    "Local 12": "https://local12.com/news/local/family-escapes-safely-after-early-morning-covington-house-fire",
+    "WCPO": "https://www.wcpo.com/news/local-news/early-morning-fire-forces-family-from-covington-home",
+    "WLWT": "https://www.wlwt.com/article/covington-warren-street-overnight-house-fire-response/74741050"
+   },
+   "outlet_count": 4,
+   "first_seen": "2026-12-18T10:43:42+00:00",
+   "updated": "2026-12-18T23:43:00+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "other",
+   "is_big": true,
+   "is_new": false,
+   "developing": false,
+   "score": 9.251,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "other",
+    "place_evidence": "Covington",
+    "local": true,
+    "ohio": false,
+    "breaking_word": "fire",
+    "newsrooms_for_alert": [
+     "FOX19",
+     "Local 12",
+     "WCPO",
+     "WLWT"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "FOX19",
+      "Family with 4-month-old baby escapes Covington house fire"
+     ],
+     [
+      "Local 12",
+      "Family escapes safely after Covington house fire"
+     ],
+     [
+      "WLWT",
+      "Two forced to jump from window as family escapes house fire in Covington"
+     ],
+     [
+      "WCPO",
+      "Early morning fire forces family from Covington home"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "duke-energy-scales-back-proposed-rate-hike-for-ohio-customer",
+   "title": "Duke Energy scales back proposed rate hike for Ohio customers. Here's the new ask",
+   "link": "https://www.wcpo.com/news/state/state-ohio/duke-energy-scales-back-proposed-rate-hike-for-ohio-customers-heres-the-new-ask",
+   "outlet": "WCPO",
+   "summary": "The North Carolina-based company wants the Public Utilities Commission of Ohio (PUCO) to sign off on a $6.16 average monthly increase. It amounts to an average bill increase of nearly $74 a year.",
+   "outlets": [
+    "FOX19",
+    "Local 12",
+    "WCPO",
+    "WLWT"
+   ],
+   "links": {
+    "FOX19": "https://www.fox19.com/2026/12/18/duke-energy-reduces-proposed-rate-hike-ohio-indiana-governor-rips-13-proposed-increase-hoosiers/",
+    "Local 12": "https://local12.com/news/local/duke-energy-reaches-deal-for-smaller-rate-increase-in-ohio",
+    "WCPO": "https://www.wcpo.com/news/state/state-ohio/duke-energy-scales-back-proposed-rate-hike-for-ohio-customers-heres-the-new-ask",
+    "WLWT": "https://www.wlwt.com/article/ohio-duke-energy-rate-hike-proposal-lower-2-dollars/74740710"
+   },
+   "outlet_count": 4,
+   "first_seen": "2026-12-18T10:21:31+00:00",
+   "updated": "2026-12-18T22:26:25+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "maybe",
+   "is_big": true,
+   "is_new": false,
+   "developing": false,
+   "score": 7.479,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "maybe",
+    "place_evidence": null,
+    "local": true,
+    "ohio": true,
+    "breaking_word": null,
+    "newsrooms_for_alert": [
+     "FOX19",
+     "Local 12",
+     "WCPO",
+     "WLWT"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "FOX19",
+      "Duke Energy reduces proposed rate hike in Ohio, Indiana governor rips 13% proposed increase for Hoosiers"
+     ],
+     [
+      "Local 12",
+      "Duke Energy reaches deal for smaller rate increase in Ohio"
+     ],
+     [
+      "WLWT",
+      "Duke Energy lowers rate hike proposal by nearly $2"
+     ],
+     [
+      "WCPO",
+      "Duke Energy scales back proposed rate hike for Ohio customers. Here's the new ask"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "cincinnati-man-accused-of-breaking-into-stranger-s-home-rapi",
+   "title": "Cincinnati man accused of breaking into stranger\u2019s home, raping child faces additional charges",
+   "link": "https://www.fox19.com/2026/12/18/cincinnati-man-accused-breaking-into-strangers-home-raping-child-faces-additional-charges/",
+   "outlet": "FOX19",
+   "summary": "The charges stem from three separate alleged incidents that happened under the same roof, to the same girl.",
+   "outlets": [
+    "FOX19",
+    "Local 12",
+    "WKEF"
+   ],
+   "links": {
+    "FOX19": "https://www.fox19.com/2026/12/18/cincinnati-man-accused-breaking-into-strangers-home-raping-child-faces-additional-charges/",
+    "Local 12": "https://local12.com/news/local/northern-kentucky-man-accused-of-raping-a-child",
+    "WKEF": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSFV0eUdySHRNOUhsd1FYSnlMTUFVOU1HUF9ydHpGc3BObC1GeDNtRWgzdDU2OTBFMGdYdUlCYlNYMTAtV2l3UFFwVDVDWU5RMGtMZTRabVQ5X2ttNkJZM3R0TGMwaFUxcmtOVUZjZkNkVXo0UUtIZjVuNFJMZjdDXzNHUUMxMW9oS0NR?oc=5"
+   },
+   "outlet_count": 3,
+   "first_seen": "2026-12-18T15:22:58+00:00",
+   "updated": "2026-12-18T23:23:01+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "yes",
+   "is_big": true,
+   "is_new": false,
+   "developing": false,
+   "score": 6.763,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "yes",
+    "place_evidence": "Cincinnati",
+    "local": true,
+    "ohio": false,
+    "breaking_word": "breaking",
+    "newsrooms_for_alert": [
+     "FOX19",
+     "Local 12"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "Local 12",
+      "Northern Kentucky man accused of raping a child"
+     ],
+     [
+      "FOX19",
+      "Cincinnati man accused of breaking into stranger\u2019s home, raping child faces additional charges"
+     ],
+     [
+      "WKEF",
+      "Northern Kentucky man accused of raping a child"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "death-row-inmate-granted-new-trial-in-1991-killing-of-10-yea",
+   "title": "Death row inmate granted new trial in 1991 killing of 10-year-old girl",
+   "link": "https://local12.com/news/local/death-row-inmate-granted-new-trial-in-case-of-killing-of-10-year-old-girl-from-1991-jeffrey-wogenstahl",
+   "outlet": "Local 12",
+   "summary": "A Hamilton County judge has overturned the conviction of Jeffrey Wogenstahl, granting him a new trial in the 1991 killing of 10-year-old Amber Garrett.",
+   "outlets": [
+    "FOX19",
+    "Local 12",
+    "WCPO",
+    "WLWT"
+   ],
+   "links": {
+    "FOX19": "https://www.fox19.com/2026/12/18/death-row-inmate-convicted-1991-murder-10-year-old-harrison-girl-gets-new-trial/",
+    "Local 12": "https://local12.com/news/local/death-row-inmate-granted-new-trial-in-case-of-killing-of-10-year-old-girl-from-1991-jeffrey-wogenstahl",
+    "WCPO": "https://www.wcpo.com/news/crime/hamilton-county-judge-grants-new-trial-to-man-convicted-in-1991-murder-of-10-year-old",
+    "WLWT": "https://www.wlwt.com/article/jeffrey-wogenstahl-new-trial-death-row-inmate/74746307"
+   },
+   "outlet_count": 4,
+   "first_seen": "2026-12-18T19:44:44+00:00",
+   "updated": "2026-12-18T20:35:04+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "other",
+   "is_big": true,
+   "is_new": false,
+   "developing": false,
+   "score": 5.489,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "other",
+    "place_evidence": "Harrison",
+    "local": true,
+    "ohio": true,
+    "breaking_word": null,
+    "newsrooms_for_alert": [
+     "FOX19",
+     "Local 12",
+     "WCPO",
+     "WLWT"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "WCPO",
+      "Hamilton County judge grants new trial to man convicted in 1991 murder of 10-year-old"
+     ],
+     [
+      "FOX19",
+      "Death row inmate convicted in 1991 murder of 10-year-old Harrison girl gets new trial"
+     ],
+     [
+      "Local 12",
+      "Death row inmate granted new trial in 1991 killing of 10-year-old girl"
+     ],
+     [
+      "WLWT",
+      "Judge grants Ohio death row inmate's bid for new trial"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "cincinnati-used-public-money-to-boost-neighborhood-brewery",
+   "title": "Cincinnati used public money to boost neighborhood brewery",
+   "link": "https://local12.com/news/local/cincinnati-used-public-money-boost-neighborhood-brewery-brink-college-hill",
+   "outlet": "Local 12",
+   "summary": "Cincinnati City Council approved hundreds of thousands of public funds to enable a community development corporation to purchase a building, a move that will financially aid a local brewer.",
+   "outlets": [
+    "Local 12",
+    "The Business Journals"
+   ],
+   "links": {
+    "Local 12": "https://local12.com/news/local/cincinnati-used-public-money-boost-neighborhood-brewery-brink-college-hill",
+    "The Business Journals": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcGRySDgxYzNqYlkzXzdSSUx0QWtBblg1aktpMVcyUGNUUHF1eGdzR1d2NmhlZm1nc0I2elBsTGVLUDdCdEM3WW1ubVRvck5DaEZwREg4ZVhaYUM4MzZySVZhZUlGRkhZZ25FUU1kSktpSEVveGJRNktOaHdmbHZaeFV4NzVTQV9wV2ZXZF9aaUxXeGRfNVFlejRBcGU5azRPZHZVal84XzZYbjRqeEJJ?oc=5"
+   },
+   "outlet_count": 2,
+   "first_seen": "2026-12-18T16:53:00+00:00",
+   "updated": "2026-12-19T00:11:49+00:00",
+   "is_city": true,
+   "national": false,
+   "city_reasons": [
+    "Council",
+    "City Hall"
+   ],
+   "city_score": 8.0,
+   "place": "yes",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 5.467,
+   "city_rank": 13.849,
+   "why": {
+    "matches": [
+     {
+      "group": "Council",
+      "term": "Council",
+      "where": "summary",
+      "outlet": "Local 12",
+      "points": 4.0
+     },
+     {
+      "group": "City Hall",
+      "term": "City of Cincinnati",
+      "where": "headline",
+      "outlet": "The Business Journals",
+      "points": 4.0
+     }
+    ],
+    "place": "yes",
+    "place_evidence": "Cincinnati",
+    "local": true,
+    "ohio": false,
+    "breaking_word": null,
+    "newsrooms_for_alert": [
+     "Local 12"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "Local 12",
+      "Cincinnati used public money to boost neighborhood brewery"
+     ],
+     [
+      "The Business Journals",
+      "City of Cincinnati used public funds to allow developer to buy property"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "during-heated-meeting-north-college-hill-city-council-discus",
+   "title": "During heated meeting, North College Hill City Council discusses police chief role",
+   "link": "https://signalcincinnati.org/2026/12/18/during-heated-meeting-north-college-hill-city-council-discusses-police-chief-role/",
+   "outlet": "Signal",
+   "summary": "The council approved the budget for 2027 The post During heated meeting, North College Hill City Council discusses police chief role appeared first on Signal Cincinnati .",
+   "outlets": [
+    "Signal",
+    "rocketcitynow.com"
+   ],
+   "links": {
+    "Signal": "https://signalcincinnati.org/2026/12/18/during-heated-meeting-north-college-hill-city-council-discusses-police-chief-role/",
+    "rocketcitynow.com": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOS2x1MGliNXd4dkFuRE9YZGNPc0JiRTJ4NjFLRDJIc2R4anZOUW5wYlpWSFlWODRZSlFlMmIxYkZreFM1c2FXM2xYWHQ3VV9QdWZOYl9ockpIMFVsUC12VndpSFFMMnk0U2Fkc1hsYWRPTWlfX3ZNcl83SUF1WW5uNlVjeGRYMTVkZExWb2ZncXg5aE94ZXZtTVljYUkxTVNOSjViNll4OU9yQ1hYTTZyTE56d3gwOXBSTksxZlRweXY2LXYtVXJtVkp6alpqcEJyVVlUZmpScnVCcFdPYnlMNXRtcDhidV9rWC11dUJxblZtSHJ5cHdMenVfTXMwaVlFVGFtVlFqb3VZZw?oc=5"
+   },
+   "outlet_count": 2,
+   "first_seen": "2026-12-18T18:54:03+00:00",
+   "updated": "2026-12-19T00:02:22+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "other",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 5.325,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "other",
+    "place_evidence": "North College Hill",
+    "local": true,
+    "ohio": false,
+    "breaking_word": null,
+    "newsrooms_for_alert": [
+     "Signal"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "Signal",
+      "During heated meeting, North College Hill City Council discusses police chief role"
+     ],
+     [
+      "rocketcitynow.com",
+      "Tensions flare in fiery city council session as Huntsville names new police chief"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "as-dewine-prepares-to-leave-office-he-weighs-in-on-data-cent",
+   "title": "As DeWine prepares to leave office, he weighs in on data centers and Acton",
+   "link": "https://local12.com/news/local/mike-dewine-ohio-legacy-data-centers-advice-amy-acton-interview",
+   "outlet": "Local 12",
+   "summary": "In an interview with James Pilcher, DeWine said he does not spend much time thinking about his legacy. Instead, he said, he has tried to make choices during his two terms that will matter to Ohio in the long run.",
+   "outlets": [
+    "Local 12",
+    "WLWT"
+   ],
+   "links": {
+    "Local 12": "https://local12.com/news/local/mike-dewine-ohio-legacy-data-centers-advice-amy-acton-interview",
+    "WLWT": "https://www.wlwt.com/article/ohio-governor-mike-dewine-interview-leaving-office/74747171"
+   },
+   "outlet_count": 2,
+   "first_seen": "2026-12-18T23:11:00+00:00",
+   "updated": "2026-12-18T23:21:53+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "maybe",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 4.759,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "maybe",
+    "place_evidence": null,
+    "local": true,
+    "ohio": true,
+    "breaking_word": null,
+    "newsrooms_for_alert": [
+     "Local 12",
+     "WLWT"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "WLWT",
+      "Ohio Gov. Mike DeWine talks time in office, nearly 50 years of public service"
+     ],
+     [
+      "Local 12",
+      "As DeWine prepares to leave office, he weighs in on data centers and Acton"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "richard-allen-s-delphi-murder-convictions-overturned-appeals",
+   "title": "Richard Allen's Delphi murder convictions overturned: appeals court orders new trial",
+   "link": "https://www.wlwt.com/article/richard-allen-delphi-indiana-murders-convictions-overturned/74743412",
+   "outlet": "WLWT",
+   "summary": "Richard Allen, the man convicted of killing two Indiana girls, has had his convictions overturned.",
+   "outlets": [
+    "FOX19",
+    "WLWT"
+   ],
+   "links": {
+    "FOX19": "https://www.fox19.com/2026/12/18/appeals-court-overturns-richard-allens-conviction-delphi-murders-case/",
+    "WLWT": "https://www.wlwt.com/article/richard-allen-delphi-indiana-murders-convictions-overturned/74743412"
+   },
+   "outlet_count": 2,
+   "first_seen": "2026-12-18T14:55:38+00:00",
+   "updated": "2026-12-18T22:03:00+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "maybe",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 3.822,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "maybe",
+    "place_evidence": null,
+    "local": true,
+    "ohio": false,
+    "breaking_word": null,
+    "newsrooms_for_alert": [
+     "FOX19",
+     "WLWT"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "FOX19",
+      "Appeals court overturns Richard Allen\u2019s conviction in Delphi murders case"
+     ],
+     [
+      "WLWT",
+      "Richard Allen's Delphi murder convictions overturned: appeals court orders new trial"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "this-incredible-fairfield-christmas-display-is-honoring-fion",
+   "title": "This incredible Fairfield Christmas display is honoring Fiona",
+   "link": "https://www.wlwt.com/article/fairfield-ohio-christmas-display-fiona-linwood-avenue/74747917",
+   "outlet": "WLWT",
+   "summary": "A Greater Cincinnati holiday display is honoring the Cincinnati Zoo's beloved Fiona!",
+   "outlets": [
+    "WLWT"
+   ],
+   "links": {
+    "WLWT": "https://www.wlwt.com/article/fairfield-ohio-christmas-display-fiona-linwood-avenue/74747917"
+   },
+   "outlet_count": 1,
+   "first_seen": "2026-12-18T21:42:00+00:00",
+   "updated": "2026-12-19T00:30:00+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "other",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 3.354,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "other",
+    "place_evidence": "Hamilton",
+    "local": true,
+    "ohio": false,
+    "breaking_word": null,
+    "newsrooms_for_alert": [
+     "WLWT"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "WLWT",
+      "This Hamilton house has cartoon characters in the spirit of Christmas"
+     ],
+     [
+      "WLWT",
+      "This Hamilton Christmas display features massive inflatables"
+     ],
+     [
+      "WLWT",
+      "This incredible Fairfield Christmas display is honoring Fiona"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "gov-dewine-looks-back-on-political-career-ahead-of-final-day",
+   "title": "Gov. DeWine looks back on political career ahead of final day as governor",
+   "link": "https://www.fox19.com/2026/12/19/gov-dewine-looks-back-political-career-ahead-final-day-governor/",
+   "outlet": "FOX19",
+   "summary": "Gov. DeWine's term ends Jan. 10, when Governor-elect Amy Acton takes office.",
+   "outlets": [
+    "FOX19"
+   ],
+   "links": {
+    "FOX19": "https://www.fox19.com/2026/12/19/gov-dewine-looks-back-political-career-ahead-final-day-governor/"
+   },
+   "outlet_count": 1,
+   "first_seen": "2026-12-19T00:17:27+00:00",
+   "updated": "2026-12-19T00:17:27+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "maybe",
+   "is_big": false,
+   "is_new": true,
+   "developing": false,
+   "score": 3.239,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "maybe",
+    "place_evidence": null,
+    "local": true,
+    "ohio": true,
+    "breaking_word": null,
+    "newsrooms_for_alert": [
+     "FOX19"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "FOX19",
+      "Gov. DeWine looks back on political career ahead of final day as governor"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "prosecutors-disabled-man-68-was-neglected-before-dying-in-si",
+   "title": "Prosecutors: Disabled man, 68, was neglected before dying in sister's home",
+   "link": "https://local12.com/news/local/prosecutors-disabled-man-68-was-neglected-before-dying-in-sisters-home",
+   "outlet": "Local 12",
+   "summary": "Hamilton County woman charged with murder after her disabled brother was found dead at her Cincinnati home, weighing 56 lbs. Prosecutors say he went 18 months without care; coroner ruled homicide by starvation/neglect.",
+   "outlets": [
+    "Local 12"
+   ],
+   "links": {
+    "Local 12": "https://local12.com/news/local/prosecutors-disabled-man-68-was-neglected-before-dying-in-sisters-home"
+   },
+   "outlet_count": 1,
+   "first_seen": "2026-12-19T00:05:12+00:00",
+   "updated": "2026-12-19T00:05:12+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "yes",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 3.131,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "yes",
+    "place_evidence": "Cincinnati",
+    "local": true,
+    "ohio": false,
+    "breaking_word": null,
+    "newsrooms_for_alert": [
+     "Local 12"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "Local 12",
+      "Prosecutors: Disabled man, 68, was neglected before dying in sister's home"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "hamilton-county-commits-5-million-to-potential-women-s-socce",
+   "title": "Hamilton County commits $5 million to potential women's soccer training facility",
+   "link": "https://www.wlwt.com/article/hamilton-county-womens-soccer-training-facility-funding/74747818",
+   "outlet": "WLWT",
+   "summary": "Hamilton County commissioners approved their 2027 budget this week, including a one-time $5 million investment toward the development of a training facility for a potential National Women's Soccer League franchise.",
+   "outlets": [
+    "WLWT"
+   ],
+   "links": {
+    "WLWT": "https://www.wlwt.com/article/hamilton-county-womens-soccer-training-facility-funding/74747818"
+   },
+   "outlet_count": 1,
+   "first_seen": "2026-12-18T23:45:00+00:00",
+   "updated": "2026-12-18T23:45:00+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "maybe",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 2.96,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "maybe",
+    "place_evidence": null,
+    "local": true,
+    "ohio": false,
+    "breaking_word": null,
+    "newsrooms_for_alert": [
+     "WLWT"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "WLWT",
+      "Hamilton County commits $5 million to potential women's soccer training facility"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "russell-throws-4-td-passes-in-no-13-alabama-s-gasparilla-bow",
+   "title": "Russell throws 4 TD passes in No. 13 Alabama's Gasparilla Bowl win over Cincinnati",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZXh5VG1TRjVkdElDTUQtMmZlRGdvWEtFb2NCSjNVOUNmODRFVWtGRGQ0R19TeVFnYlFqdmJteUU2VHhING9MS0hySVRmNGQ0ZlJHWXVFREVqM3NCZWdkNkpMYTNzb2czWnhpM19XQkdOZUpSdjJkVVlGRTVyQllPeDdsVWJ1TndHeWZlV2RXeGNkX1Y0YzJsNzl6Sk1qeWlnUlp5dTFoWGhsb1ROb0xLaE1yTUlSdm5QTGlyVVVkUEh5bFJuTjJiaU13?oc=5",
+   "outlet": "ClickOnDetroit | WDIV Local 4",
+   "summary": "",
+   "outlets": [
+    "ClickOnDetroit | WDIV Local 4"
+   ],
+   "links": {
+    "ClickOnDetroit | WDIV Local 4": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZXh5VG1TRjVkdElDTUQtMmZlRGdvWEtFb2NCSjNVOUNmODRFVWtGRGQ0R19TeVFnYlFqdmJteUU2VHhING9MS0hySVRmNGQ0ZlJHWXVFREVqM3NCZWdkNkpMYTNzb2czWnhpM19XQkdOZUpSdjJkVVlGRTVyQllPeDdsVWJ1TndHeWZlV2RXeGNkX1Y0YzJsNzl6Sk1qeWlnUlp5dTFoWGhsb1ROb0xLaE1yTUlSdm5QTGlyVVVkUEh5bFJuTjJiaU13?oc=5"
+   },
+   "outlet_count": 1,
+   "first_seen": "2026-12-18T23:29:55+00:00",
+   "updated": "2026-12-18T23:29:55+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "yes",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 2.839,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "yes",
+    "place_evidence": "Cincinnati",
+    "local": true,
+    "ohio": false,
+    "breaking_word": null,
+    "newsrooms_for_alert": [],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "ClickOnDetroit | WDIV Local 4",
+      "Russell throws 4 TD passes in No. 13 Alabama's Gasparilla Bowl win over Cincinnati"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "kings-island-s-winterfest-ranks-among-nation-s-best-holiday",
+   "title": "Kings Island's WinterFest ranks among nation's best holiday events",
+   "link": "https://www.wcpo.com/news/local-news/kings-islands-winterfest-ranks-among-nations-best-holiday-events",
+   "outlet": "WCPO",
+   "summary": "Kings Island's WinterFest ranked fourth in USA TODAY's 2026 Best Theme Park Holiday Event awards. Here's a look behind the scenes, what's new this year and the remaining dates and hours.",
+   "outlets": [
+    "WCPO"
+   ],
+   "links": {
+    "WCPO": "https://www.wcpo.com/news/local-news/kings-islands-winterfest-ranks-among-nations-best-holiday-events"
+   },
+   "outlet_count": 1,
+   "first_seen": "2026-12-18T23:01:10+00:00",
+   "updated": "2026-12-18T23:01:10+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "maybe",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 2.621,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "maybe",
+    "place_evidence": null,
+    "local": true,
+    "ohio": false,
+    "breaking_word": null,
+    "newsrooms_for_alert": [
+     "WCPO"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "WCPO",
+      "Kings Island's WinterFest ranks among nation's best holiday events"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "police-arrest-man-suspected-of-stealing-donation-box-for-fal",
+   "title": "Police arrest man suspected of stealing donation box for fallen police officer",
+   "link": "https://www.fox19.com/2026/12/14/police-seek-man-suspected-stealing-donation-box-fallen-police-officer/",
+   "outlet": "FOX19",
+   "summary": "Police are looking for a suspect that stole a donation box benefitting a fallen Clay Township police officer.",
+   "outlets": [
+    "FOX19"
+   ],
+   "links": {
+    "FOX19": "https://www.fox19.com/2026/12/14/police-seek-man-suspected-stealing-donation-box-fallen-police-officer/"
+   },
+   "outlet_count": 1,
+   "first_seen": "2026-12-18T22:52:49+00:00",
+   "updated": "2026-12-18T22:52:49+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "maybe",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 2.561,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "maybe",
+    "place_evidence": null,
+    "local": true,
+    "ohio": false,
+    "breaking_word": null,
+    "newsrooms_for_alert": [
+     "FOX19"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "FOX19",
+      "Police arrest man suspected of stealing donation box for fallen police officer"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "three-inmates-help-rescue-children-woman-from-burning-kentuc",
+   "title": "Three inmates help rescue children, woman from burning Kentucky home",
+   "link": "https://www.wlwt.com/article/inmates-rescue-children-woman-from-burning-kentucky-home/74737883",
+   "outlet": "WLWT",
+   "summary": "Three inmates helped rescue two young children and an older woman from a burning home in Russellville, Kentucky, officials said.",
+   "outlets": [
+    "WLWT"
+   ],
+   "links": {
+    "WLWT": "https://www.wlwt.com/article/inmates-rescue-children-woman-from-burning-kentucky-home/74737883"
+   },
+   "outlet_count": 1,
+   "first_seen": "2026-12-18T01:17:00+00:00",
+   "updated": "2026-12-18T22:44:00+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "maybe",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 2.499,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "maybe",
+    "place_evidence": null,
+    "local": true,
+    "ohio": false,
+    "breaking_word": null,
+    "newsrooms_for_alert": [
+     "WLWT"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "WLWT",
+      "Three inmates help rescue children, woman from burning Kentucky home"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "cincinnati-families-look-for-answers-as-measles-cases-rise-b",
+   "title": "Cincinnati families look for answers as measles cases rise before Christmas",
+   "link": "https://www.wlwt.com/article/cincinnati-families-measles-holidays-illness/74747094",
+   "outlet": "WLWT",
+   "summary": "The resurgence of measles has many families in Greater Cincinnati asking questions about the disease that has claimed four lives in Ohio and Indiana.",
+   "outlets": [
+    "WLWT"
+   ],
+   "links": {
+    "WLWT": "https://www.wlwt.com/article/cincinnati-families-measles-holidays-illness/74747094"
+   },
+   "outlet_count": 1,
+   "first_seen": "2026-12-18T22:36:00+00:00",
+   "updated": "2026-12-18T22:36:00+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "yes",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 2.444,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "yes",
+    "place_evidence": "Cincinnati",
+    "local": true,
+    "ohio": true,
+    "breaking_word": null,
+    "newsrooms_for_alert": [
+     "WLWT"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "WLWT",
+      "Cincinnati families look for answers as measles cases rise before Christmas"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "beyond-disturbing-prosecutors-said-man-was-found-in-bed-wit",
+   "title": "\u2018Beyond disturbing\u2019: Prosecutors said man was found in bed with bugs, feces",
+   "link": "https://www.fox19.com/2026/12/18/beyond-disturbing-prosecutors-said-man-was-found-bed-with-bugs-feces/",
+   "outlet": "FOX19",
+   "summary": "$1 million bond set for sister charged in his murder",
+   "outlets": [
+    "FOX19"
+   ],
+   "links": {
+    "FOX19": "https://www.fox19.com/2026/12/18/beyond-disturbing-prosecutors-said-man-was-found-bed-with-bugs-feces/"
+   },
+   "outlet_count": 1,
+   "first_seen": "2026-12-18T22:06:15+00:00",
+   "updated": "2026-12-18T22:06:15+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "maybe",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 2.25,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "maybe",
+    "place_evidence": null,
+    "local": true,
+    "ohio": false,
+    "breaking_word": null,
+    "newsrooms_for_alert": [
+     "FOX19"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "FOX19",
+      "\u2018Beyond disturbing\u2019: Prosecutors said man was found in bed with bugs, feces"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "cross-country-storm-could-bring-rain-snow-chances-christmas",
+   "title": "Cross-country storm could bring rain, snow chances Christmas week",
+   "link": "https://www.wlwt.com/article/will-it-snow-on-christmas-storm-rain-snow-cincinnati/74745033",
+   "outlet": "WLWT",
+   "summary": "A warm-up starting this weekend will bring much warmer temperatures. But the bigger weather story next week will be a strong cold front moving across the country.",
+   "outlets": [
+    "WLWT"
+   ],
+   "links": {
+    "WLWT": "https://www.wlwt.com/article/will-it-snow-on-christmas-storm-rain-snow-cincinnati/74745033"
+   },
+   "outlet_count": 1,
+   "first_seen": "2026-12-17T21:56:00+00:00",
+   "updated": "2026-12-18T22:05:00+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "yes",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 2.242,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "yes",
+    "place_evidence": "cincinnati",
+    "local": true,
+    "ohio": false,
+    "breaking_word": null,
+    "newsrooms_for_alert": [
+     "WLWT"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "WLWT",
+      "Cross-country storm could bring rain, snow chances Christmas week"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "south-avondale-one-of-7-schools-chosen-to-pilot-program-comb",
+   "title": "South Avondale one of 7 schools chosen to pilot program combatting absenteeism",
+   "link": "https://signalcincinnati.org/2026/12/18/south-avondale-one-of-7-schools-chosen-to-pilot-program-combatting-absenteeism/",
+   "outlet": "Signal",
+   "summary": "Cincinnati Public Schools secured a more than $1 million grant for the program The post South Avondale one of 7 schools chosen to pilot program combatting absenteeism appeared first on Signal Cincinnati .",
+   "outlets": [
+    "Signal"
+   ],
+   "links": {
+    "Signal": "https://signalcincinnati.org/2026/12/18/south-avondale-one-of-7-schools-chosen-to-pilot-program-combatting-absenteeism/"
+   },
+   "outlet_count": 1,
+   "first_seen": "2026-12-18T22:02:13+00:00",
+   "updated": "2026-12-18T22:02:13+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "yes",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 2.225,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "yes",
+    "place_evidence": "Avondale",
+    "local": true,
+    "ohio": false,
+    "breaking_word": null,
+    "newsrooms_for_alert": [
+     "Signal"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "Signal",
+      "South Avondale one of 7 schools chosen to pilot program combatting absenteeism"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "kroger-celebrates-grand-opening-of-cold-spring-kroger-market",
+   "title": "Kroger celebrates grand opening of Cold Spring Kroger Marketplace",
+   "link": "https://www.wlwt.com/article/kroger-opening-cold-spring-marketplace-martha-lane-collins/74746700",
+   "outlet": "WLWT",
+   "summary": "A Kroger Marketplace officially opened in Cold Spring, complete with a pharmacy, a Starbucks and a fuel center coming next year.",
+   "outlets": [
+    "WLWT"
+   ],
+   "links": {
+    "WLWT": "https://www.wlwt.com/article/kroger-opening-cold-spring-marketplace-martha-lane-collins/74746700"
+   },
+   "outlet_count": 1,
+   "first_seen": "2026-12-18T21:04:00+00:00",
+   "updated": "2026-12-18T21:50:00+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "other",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 2.151,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "other",
+    "place_evidence": "Cold Spring",
+    "local": true,
+    "ohio": false,
+    "breaking_word": null,
+    "newsrooms_for_alert": [
+     "WLWT"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "WLWT",
+      "Kroger celebrates grand opening of Cold Spring Kroger Marketplace"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "hyde-park-neighbors-voice-concerns-about-farmers-market-l-ai",
+   "title": "Hyde Park neighbors voice concerns about farmers market, L\u2019aise Building renovation",
+   "link": "https://signalcincinnati.org/2026/12/18/hyde-park-neighbors-voice-concerns-about-farmers-market-laise-building-renovation/",
+   "outlet": "Signal",
+   "summary": "Residents' concerns include sewer problems and on-street public parking The post Hyde Park neighbors voice concerns about farmers market, L\u2019aise Building renovation appeared first on Signal Cincinnati .",
+   "outlets": [
+    "Signal"
+   ],
+   "links": {
+    "Signal": "https://signalcincinnati.org/2026/12/18/hyde-park-neighbors-voice-concerns-about-farmers-market-laise-building-renovation/"
+   },
+   "outlet_count": 1,
+   "first_seen": "2026-12-18T21:46:25+00:00",
+   "updated": "2026-12-18T21:46:25+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "yes",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 2.129,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "yes",
+    "place_evidence": "Hyde Park",
+    "local": true,
+    "ohio": false,
+    "breaking_word": null,
+    "newsrooms_for_alert": [
+     "Signal"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "Signal",
+      "Hyde Park neighbors voice concerns about farmers market, L\u2019aise Building renovation"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rolls-royce-crashes-into-ohio-police-station-injuring-pregna",
+   "title": "Rolls-Royce crashes into Ohio police station, injuring pregnant officer",
+   "link": "https://www.wlwt.com/article/rolls-royce-sagamore-hills-police-station-pregnant-officer/74743249",
+   "outlet": "WLWT",
+   "summary": "A Rolls-Royce crashed into an Ohio police station this week, hitting and injuring a pregnant officer.",
+   "outlets": [
+    "WLWT"
+   ],
+   "links": {
+    "WLWT": "https://www.wlwt.com/article/rolls-royce-sagamore-hills-police-station-pregnant-officer/74743249"
+   },
+   "outlet_count": 1,
+   "first_seen": "2026-12-17T15:23:38+00:00",
+   "updated": "2026-12-18T21:41:00+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "maybe",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 2.098,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "maybe",
+    "place_evidence": null,
+    "local": true,
+    "ohio": true,
+    "breaking_word": null,
+    "newsrooms_for_alert": [
+     "WLWT"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "WLWT",
+      "Rolls-Royce crashes into Ohio police station, injuring pregnant officer"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "cincinnati-author-shares-book-ways-to-make-reading-a-traditi",
+   "title": "Cincinnati author shares book, ways to make reading a tradition",
+   "link": "https://www.wlwt.com/article/cincinnati-author-laura-hays-hoover-reading-book/74746168",
+   "outlet": "WLWT",
+   "summary": "With Christmas just a week away, families across the Queen City are busy decking the halls and filling their calendars with festive outings.",
+   "outlets": [
+    "WLWT"
+   ],
+   "links": {
+    "WLWT": "https://www.wlwt.com/article/cincinnati-author-laura-hays-hoover-reading-book/74746168"
+   },
+   "outlet_count": 1,
+   "first_seen": "2026-12-18T21:25:00+00:00",
+   "updated": "2026-12-18T21:25:00+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "yes",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 2.006,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "yes",
+    "place_evidence": "Cincinnati",
+    "local": true,
+    "ohio": false,
+    "breaking_word": null,
+    "newsrooms_for_alert": [
+     "WLWT"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "WLWT",
+      "Cincinnati author shares book, ways to make reading a tradition"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "firefighters-dog-chewing-on-cell-phone-suspected-to-have-spa",
+   "title": "Firefighters: Dog chewing on cell phone suspected to have sparked Carroll County house fire",
+   "link": "https://www.fox19.com/2026/12/18/firefighters-dog-chewing-cell-phone-suspected-have-sparked-carroll-county-house-fire/",
+   "outlet": "FOX19",
+   "summary": "A dog chewing on a cell phone sparked a house fire in Carrollton Friday, killing two pets and shutting down part of Antigua Road Southwest.",
+   "outlets": [
+    "FOX19"
+   ],
+   "links": {
+    "FOX19": "https://www.fox19.com/2026/12/18/firefighters-dog-chewing-cell-phone-suspected-have-sparked-carroll-county-house-fire/"
+   },
+   "outlet_count": 1,
+   "first_seen": "2026-12-18T21:22:25+00:00",
+   "updated": "2026-12-18T21:22:25+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "maybe",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 1.992,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "maybe",
+    "place_evidence": null,
+    "local": true,
+    "ohio": false,
+    "breaking_word": "fire",
+    "newsrooms_for_alert": [
+     "FOX19"
+    ],
+    "remembered": false,
+    "downweighted": false,
+    "versions": [
+     [
+      "FOX19",
+      "Firefighters: Dog chewing on cell phone suspected to have sparked Carroll County house fire"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "brighton-center-aims-to-provide-holiday-toys-to-more-than-2",
+   "title": "Brighton Center aims to provide holiday toys to more than 2,000 families after WCPO's Toy Team 9",
+   "link": "https://www.wcpo.com/news/northern-kentucky/brighton-center-aims-to-provide-holiday-toys-to-more-than-2-000-families-after-wcpos-toy-team-9",
+   "outlet": "WCPO",
+   "summary": "The nonprofit's annual holiday toy distribution helps parents facing financial hardship give their children gifts while easing the burden of other bills.",
+   "outlets": [
+    "WCPO"
+   ],
+   "links": {
+    "WCPO": "https://www.wcpo.com/news/northern-kentucky/brighton-center-aims-to-provide-holiday-toys-to-more-than-2-000-families-after-wcpos-toy-team-9"
+   },
+   "outlet_count": 1,
+   "first_seen": "2026-12-17T22:58:01+00:00",
+   "updated": "2026-12-18T21:17:06+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "maybe",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 1.963,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "maybe",
+    "place_evidence": null,
+    "local": true,
+    "ohio": false,
+    "breaking_word": null,
+    "newsrooms_for_alert": [
+     "WCPO"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "WCPO",
+      "Santa Maria Community Services spreads holiday cheer with help from WCPO's Toy Team 9"
+     ],
+     [
+      "WCPO",
+      "Brighton Center aims to provide holiday toys to more than 2,000 families after WCPO's Toy Team 9"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "we-want-to-put-a-smile-on-faces-jungle-jim-s-adds-fiona-sta",
+   "title": "'We want to put a smile on faces.' Jungle Jim's adds Fiona statue to Fairfield store",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRGFSNGMwM044X2tlTnhnWXhQX2Y1VzBRMjd0T25RTmR0b1VMRE44clA1ajdpYkNPLW9BakNPMF9rZ0FDSl9qMWFqNmtVbDVXenMxUTBBekZUWkhYakNVYWpzWkNpdGhjRXJCa2lVcDZidGRaemdJZUo0blR0T29vQVRUckVJZmpwS053VWc4NFpuSUtDZVhQZ1ByaDVTLTBKcml4ZlF5Wm5wV29iZnlBVWcyRUZ1U3h5Qkt3X1paVlJTaDVWSkZucW10LW01SmZwaFpiYzB3?oc=5",
+   "outlet": "Enquirer",
+   "summary": "",
+   "outlets": [
+    "Enquirer"
+   ],
+   "links": {
+    "Enquirer": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRGFSNGMwM044X2tlTnhnWXhQX2Y1VzBRMjd0T25RTmR0b1VMRE44clA1ajdpYkNPLW9BakNPMF9rZ0FDSl9qMWFqNmtVbDVXenMxUTBBekZUWkhYakNVYWpzWkNpdGhjRXJCa2lVcDZidGRaemdJZUo0blR0T29vQVRUckVJZmpwS053VWc4NFpuSUtDZVhQZ1ByaDVTLTBKcml4ZlF5Wm5wV29iZnlBVWcyRUZ1U3h5Qkt3X1paVlJTaDVWSkZucW10LW01SmZwaFpiYzB3?oc=5"
+   },
+   "outlet_count": 1,
+   "first_seen": "2026-12-18T21:14:00+00:00",
+   "updated": "2026-12-18T21:14:00+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "other",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 1.946,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "other",
+    "place_evidence": "Fairfield",
+    "local": true,
+    "ohio": false,
+    "breaking_word": null,
+    "newsrooms_for_alert": [
+     "Enquirer"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "Enquirer",
+      "'We want to put a smile on faces.' Jungle Jim's adds Fiona statue to Fairfield store"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "ohio-attorney-general-asks-for-help-identifying-john-doe-fou",
+   "title": "Ohio attorney general asks for help identifying John Doe found in car",
+   "link": "https://www.fox19.com/2026/12/18/ohio-attorney-general-asks-help-identifying-john-doe-found-car/",
+   "outlet": "FOX19",
+   "summary": "The Ohio attorney general is asking for help identifying a John Doe found in a car in August.",
+   "outlets": [
+    "FOX19"
+   ],
+   "links": {
+    "FOX19": "https://www.fox19.com/2026/12/18/ohio-attorney-general-asks-help-identifying-john-doe-found-car/"
+   },
+   "outlet_count": 1,
+   "first_seen": "2026-12-18T21:13:55+00:00",
+   "updated": "2026-12-18T21:13:55+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "maybe",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 1.945,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "maybe",
+    "place_evidence": null,
+    "local": true,
+    "ohio": true,
+    "breaking_word": null,
+    "newsrooms_for_alert": [
+     "FOX19"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "FOX19",
+      "Ohio attorney general asks for help identifying John Doe found in car"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "teller-accused-of-stealing-thousands-of-dollars-from-cincinn",
+   "title": "Teller accused of stealing thousands of dollars from Cincinnati bank",
+   "link": "https://www.wlwt.com/article/bank-teller-theft-charges-cincinnati-jennifer-hamblin/74746382",
+   "outlet": "WLWT",
+   "summary": "A woman was arrested after allegedly stealing hundreds of thousands of dollars while she worked at a Cincinnati bank.",
+   "outlets": [
+    "WLWT"
+   ],
+   "links": {
+    "WLWT": "https://www.wlwt.com/article/bank-teller-theft-charges-cincinnati-jennifer-hamblin/74746382"
+   },
+   "outlet_count": 1,
+   "first_seen": "2026-12-18T20:20:00+00:00",
+   "updated": "2026-12-18T21:09:00+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "yes",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 1.919,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "yes",
+    "place_evidence": "Cincinnati",
+    "local": true,
+    "ohio": false,
+    "breaking_word": null,
+    "newsrooms_for_alert": [
+     "WLWT"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "WLWT",
+      "Teller accused of stealing thousands of dollars from Cincinnati bank"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "suspected-pink-cocaine-seized-for-first-time-by-nky-drug-str",
+   "title": "Suspected \u2018pink cocaine\u2019 seized for first time by NKY drug strike force",
+   "link": "https://www.fox19.com/2026/12/18/suspected-pink-cocaine-seized-first-time-by-nky-drug-strike-force/",
+   "outlet": "FOX19",
+   "summary": "The Northern Kentucky Drug Strike Force says it seized suspected \u201cpink cocaine\u201d for the first time during a search Wednesday at a Covington apartment.",
+   "outlets": [
+    "FOX19"
+   ],
+   "links": {
+    "FOX19": "https://www.fox19.com/2026/12/18/suspected-pink-cocaine-seized-first-time-by-nky-drug-strike-force/"
+   },
+   "outlet_count": 1,
+   "first_seen": "2026-12-18T20:16:24+00:00",
+   "updated": "2026-12-18T20:16:24+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "other",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 1.658,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "other",
+    "place_evidence": "Covington",
+    "local": true,
+    "ohio": false,
+    "breaking_word": null,
+    "newsrooms_for_alert": [
+     "FOX19"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "FOX19",
+      "Suspected \u2018pink cocaine\u2019 seized for first time by NKY drug strike force"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "clifton-community-council-working-on-making-ludlow-safe-and",
+   "title": "Clifton community council working on \u201cMaking Ludlow Safe and Appealing\u201d",
+   "link": "https://signalcincinnati.org/2026/12/18/clifton-community-council-working-on-making-ludlow-safe-and-appealing/",
+   "outlet": "Signal",
+   "summary": "The plan addresses quality-of-life and safety concerns The post Clifton community council working on \u201cMaking Ludlow Safe and Appealing\u201d appeared first on Signal Cincinnati .",
+   "outlets": [
+    "Signal"
+   ],
+   "links": {
+    "Signal": "https://signalcincinnati.org/2026/12/18/clifton-community-council-working-on-making-ludlow-safe-and-appealing/"
+   },
+   "outlet_count": 1,
+   "first_seen": "2026-12-18T19:04:13+00:00",
+   "updated": "2026-12-18T19:04:13+00:00",
+   "is_city": true,
+   "national": false,
+   "city_reasons": [
+    "Council"
+   ],
+   "city_score": 5.0,
+   "place": "yes",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 1.357,
+   "city_rank": 3.567,
+   "why": {
+    "matches": [
+     {
+      "group": "Council",
+      "term": "council",
+      "where": "headline",
+      "outlet": "Signal",
+      "points": 5.0
+     }
+    ],
+    "place": "yes",
+    "place_evidence": "Clifton",
+    "local": true,
+    "ohio": false,
+    "breaking_word": null,
+    "newsrooms_for_alert": [
+     "Signal"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "Signal",
+      "Clifton community council working on \u201cMaking Ludlow Safe and Appealing\u201d"
+     ],
+     [
+      "Signal",
+      "Clifton community council working on \"Making Ludlow Safe and Appealing\""
+     ]
+    ]
+   }
+  }
+ ],
+ "sources_status": [
+  {
+   "source": "Enquirer",
+   "ok": true,
+   "items": 55,
+   "junk_dropped": 2,
+   "junk_examples": [
+    "Polymarket Sign-Up Bonus Code SBWIRE | Get $25 for NFL, College Bowls, Politics",
+    ""
+   ],
+   "used": "https://news.google.com/rss/search?q=site:cincinnati.com/story+when:1d&hl=en-US&gl=US&ceid=US:en",
+   "used_fallback": false,
+   "errors": [],
+   "fail_streak": 0
+  },
+  {
+   "source": "WCPO",
+   "ok": true,
+   "items": 30,
+   "junk_dropped": 0,
+   "junk_examples": [],
+   "used": "https://www.wcpo.com/news/local-news.rss",
+   "used_fallback": false,
+   "errors": [],
+   "fail_streak": 0
+  },
+  {
+   "source": "WLWT",
+   "ok": true,
+   "items": 20,
+   "junk_dropped": 0,
+   "junk_examples": [],
+   "used": "https://www.wlwt.com/local-news-rss",
+   "used_fallback": false,
+   "errors": [],
+   "fail_streak": 0
+  },
+  {
+   "source": "FOX19",
+   "ok": true,
+   "items": 20,
+   "junk_dropped": 0,
+   "junk_examples": [],
+   "used": "https://www.fox19.com/arc/outboundfeeds/rss/category/news/?outputType=xml",
+   "used_fallback": false,
+   "errors": [],
+   "fail_streak": 0
+  },
+  {
+   "source": "Local 12",
+   "ok": true,
+   "items": 46,
+   "junk_dropped": 0,
+   "junk_examples": [],
+   "used": "https://local12.com/news/local.rss",
+   "used_fallback": false,
+   "errors": [],
+   "fail_streak": 0
+  },
+  {
+   "source": "WVXU",
+   "ok": true,
+   "items": 10,
+   "junk_dropped": 0,
+   "junk_examples": [],
+   "used": "https://www.wvxu.org/local-news.rss",
+   "used_fallback": false,
+   "errors": [],
+   "fail_streak": 0
+  },
+  {
+   "source": "Signal",
+   "ok": true,
+   "items": 10,
+   "junk_dropped": 0,
+   "junk_examples": [],
+   "used": "https://signalcincinnati.org/feed/",
+   "used_fallback": false,
+   "errors": [],
+   "fail_streak": 0
+  },
+  {
+   "source": "City Hall sweep",
+   "ok": true,
+   "items": 15,
+   "junk_dropped": 1,
+   "junk_examples": [
+    "Medicaid changes delay 'welcome news,' won't fix Cincinnati Health Department budget (old WVXU story Google dated as new)"
+   ],
+   "used": "https://news.google.com/rss/search?q=Cincinnati+(%22city+council%22+OR+%22city+hall%22+OR+%22city+manager%22+OR+mayor)+when:1d&hl=en-US&gl=US&ceid=US:en",
+   "used_fallback": false,
+   "errors": [],
+   "fail_streak": 0
+  },
+  {
+   "source": "City of Cincinnati",
+   "ok": true,
+   "items": 0,
+   "junk_dropped": 0,
+   "junk_examples": [],
+   "used": null,
+   "used_fallback": false,
+   "errors": [
+    "empty: https://news.google.com/rss/search?q=site:cincinnati-oh.gov/cityofcincinnati/news+when:3d&hl=en-US&gl=US&ceid=US:en"
+   ],
+   "fail_streak": 0
+  },
+  {
+   "source": "Ohio Capital Journal",
+   "ok": true,
+   "items": 15,
+   "junk_dropped": 0,
+   "junk_examples": [],
+   "used": "https://ohiocapitaljournal.com/feed/",
+   "used_fallback": false,
+   "errors": [],
+   "fail_streak": 0
+  },
+  {
+   "source": "Ohio legislation sweep",
+   "ok": true,
+   "items": 14,
+   "junk_dropped": 5,
+   "junk_examples": [
+    "In Rare Move, Ohio Legislature Fails to Override Gov. DeWine\u2019s Vetoes",
+    "Rep. King Votes to Regulate Data Centers",
+    "Ohio House Falls One Vote Short of Overriding DeWine\u2019s Freedom to Carry Act Veto",
+    "In Rare Move, Ohio Legislature Fails to Override Gov. DeWine\u2019s Vetoes",
+    "Akron leaders call on Ohio Gov. Mike DeWine for House Bill 689 line-item veto (old WVXU story Google dated as new)"
+   ],
+   "used": "https://news.google.com/rss/search?q=Ohio+(lawmakers+OR+Statehouse+OR+%22House+Bill%22+OR+%22Senate+Bill%22)+(cities+OR+%22local+governments%22+OR+municipalities+OR+%22home+rule%22)+when:2d&hl=en-US&gl=US&ceid=US:en",
+   "used_fallback": false,
+   "errors": [],
+   "fail_streak": 0
+  },
+  {
+   "source": "Federal local-gov sweep",
+   "ok": true,
+   "items": 9,
+   "junk_dropped": 3,
+   "junk_examples": [
+    "What\u2019s Driving Mexico\u2019s \u2018Operation Swarm\u2019?",
+    "Hinojosa Vows To Limit Texas\u2019 Cooperation With ICE",
+    "Trump\u2019s Own Agency Undercuts His Excuse for Revenge on Minnesota"
+   ],
+   "used": "https://news.google.com/rss/search?q=(%22U.S.+Congress%22+OR+%22federal+funding%22+OR+%22federal+grants%22+OR+HUD+OR+FEMA+OR+%22Trump+administration%22)+(%22local+governments%22+OR+%22U.S.+cities%22+OR+mayors)+when:1d&hl=en-US&gl=US&ceid=US:en",
+   "used_fallback": false,
+   "errors": [],
+   "fail_streak": 0
+  },
+  {
+   "source": "City meetings (Legistar)",
+   "ok": false,
+   "items": 0,
+   "used": null,
+   "error": "cincinnatioh: HTTP 403: Access Denied Access Denied You don't have permission to access \"http://webapi.legistar. | cincinnati: HTTP 403: Access Denied Access Denied You don't have permission to access \"http://webapi.legistar.",
+   "fail_streak": 540
+  },
+  {
+   "source": "Game days (ESPN)",
+   "ok": true,
+   "items": 1,
+   "error": null,
+   "fail_streak": 0
+  }
+ ],
+ "memory": {
+  "fail_streak": {
+   "Enquirer": 0,
+   "WCPO": 0,
+   "WLWT": 0,
+   "FOX19": 0,
+   "Local 12": 0,
+   "WVXU": 0,
+   "Signal": 0,
+   "City Hall sweep": 0,
+   "City of Cincinnati": 0,
+   "Ohio Capital Journal": 0,
+   "Ohio legislation sweep": 0,
+   "Federal local-gov sweep": 0,
+   "City meetings (Legistar)": 540,
+   "Game days (ESPN)": 0
+  },
+  "seen": [
+   {
+    "tok": [
+     "covington",
+     "escape",
+     "family",
+     "fire",
+     "forced",
+     "house",
+     "jump",
+     "window"
+    ],
+    "first_seen": "2026-12-18T10:43:42+00:00",
+    "title": "Two forced to jump from window as family escapes house fire in Covington"
+   },
+   {
+    "tok": [
+     "ask",
+     "back",
+     "customer",
+     "duke",
+     "energy",
+     "here'",
+     "hike",
+     "proposed",
+     "rate",
+     "scale"
+    ],
+    "first_seen": "2026-12-18T10:21:31+00:00",
+    "title": "Duke Energy scales back proposed rate hike for Ohio customers. Here's the new ask"
+   },
+   {
+    "tok": [
+     "accused",
+     "additional",
+     "breaking",
+     "charge",
+     "child",
+     "face",
+     "home",
+     "man",
+     "raping",
+     "stranger"
+    ],
+    "first_seen": "2026-12-18T15:22:58+00:00",
+    "title": "Cincinnati man accused of breaking into stranger\u2019s home, raping child faces additional charges"
+   },
+   {
+    "tok": [
+     "10",
+     "1991",
+     "death",
+     "girl",
+     "granted",
+     "inmate",
+     "killing",
+     "old",
+     "row",
+     "trial",
+     "year"
+    ],
+    "first_seen": "2026-12-18T19:44:44+00:00",
+    "title": "Death row inmate granted new trial in 1991 killing of 10-year-old girl"
+   },
+   {
+    "tok": [
+     "boost",
+     "brewery",
+     "money",
+     "neighborhood",
+     "public",
+     "used"
+    ],
+    "first_seen": "2026-12-18T16:53:00+00:00",
+    "title": "Cincinnati used public money to boost neighborhood brewery"
+   },
+   {
+    "tok": [
+     "chief",
+     "city",
+     "college",
+     "council",
+     "discusse",
+     "during",
+     "heated",
+     "hill",
+     "meeting",
+     "north",
+     "police",
+     "role"
+    ],
+    "first_seen": "2026-12-18T18:54:03+00:00",
+    "title": "During heated meeting, North College Hill City Council discusses police chief role"
+   },
+   {
+    "tok": [
+     "acton",
+     "center",
+     "data",
+     "dewine",
+     "leave",
+     "office",
+     "prepare",
+     "weigh"
+    ],
+    "first_seen": "2026-12-18T23:11:00+00:00",
+    "title": "As DeWine prepares to leave office, he weighs in on data centers and Acton"
+   },
+   {
+    "tok": [
+     "allen'",
+     "appeal",
+     "conviction",
+     "court",
+     "delphi",
+     "murder",
+     "order",
+     "overturned",
+     "richard",
+     "trial"
+    ],
+    "first_seen": "2026-12-18T14:55:38+00:00",
+    "title": "Richard Allen's Delphi murder convictions overturned: appeals court orders new trial"
+   },
+   {
+    "tok": [
+     "christma",
+     "display",
+     "fairfield",
+     "fiona",
+     "honoring",
+     "incredible"
+    ],
+    "first_seen": "2026-12-18T21:42:00+00:00",
+    "title": "This incredible Fairfield Christmas display is honoring Fiona"
+   },
+   {
+    "tok": [
+     "ahead",
+     "back",
+     "career",
+     "day",
+     "dewine",
+     "final",
+     "gov",
+     "governor",
+     "look",
+     "political"
+    ],
+    "first_seen": "2026-12-19T00:17:27+00:00",
+    "title": "Gov. DeWine looks back on political career ahead of final day as governor"
+   },
+   {
+    "tok": [
+     "68",
+     "disabled",
+     "dying",
+     "home",
+     "man",
+     "neglected",
+     "prosecutor",
+     "sister'"
+    ],
+    "first_seen": "2026-12-19T00:05:12+00:00",
+    "title": "Prosecutors: Disabled man, 68, was neglected before dying in sister's home"
+   },
+   {
+    "tok": [
+     "commit",
+     "county",
+     "facility",
+     "hamilton",
+     "million",
+     "potential",
+     "soccer",
+     "training",
+     "women'"
+    ],
+    "first_seen": "2026-12-18T23:45:00+00:00",
+    "title": "Hamilton County commits $5 million to potential women's soccer training facility"
+   },
+   {
+    "tok": [
+     "13",
+     "alabama'",
+     "bowl",
+     "gasparilla",
+     "passe",
+     "russell",
+     "throw",
+     "win"
+    ],
+    "first_seen": "2026-12-18T23:29:55+00:00",
+    "title": "Russell throws 4 TD passes in No. 13 Alabama's Gasparilla Bowl win over Cincinnati"
+   },
+   {
+    "tok": [
+     "among",
+     "best",
+     "event",
+     "holiday",
+     "island'",
+     "king",
+     "nation'",
+     "rank",
+     "winterfest"
+    ],
+    "first_seen": "2026-12-18T23:01:10+00:00",
+    "title": "Kings Island's WinterFest ranks among nation's best holiday events"
+   },
+   {
+    "tok": [
+     "arrest",
+     "box",
+     "donation",
+     "fallen",
+     "man",
+     "officer",
+     "police",
+     "stealing",
+     "suspected"
+    ],
+    "first_seen": "2026-12-18T22:52:49+00:00",
+    "title": "Police arrest man suspected of stealing donation box for fallen police officer"
+   },
+   {
+    "tok": [
+     "burning",
+     "children",
+     "help",
+     "home",
+     "inmate",
+     "rescue",
+     "woman"
+    ],
+    "first_seen": "2026-12-18T01:17:00+00:00",
+    "title": "Three inmates help rescue children, woman from burning Kentucky home"
+   },
+   {
+    "tok": [
+     "answer",
+     "case",
+     "christma",
+     "family",
+     "look",
+     "measle",
+     "rise"
+    ],
+    "first_seen": "2026-12-18T22:36:00+00:00",
+    "title": "Cincinnati families look for answers as measles cases rise before Christmas"
+   },
+   {
+    "tok": [
+     "bed",
+     "beyond",
+     "bug",
+     "disturbing",
+     "fece",
+     "found",
+     "man",
+     "prosecutor"
+    ],
+    "first_seen": "2026-12-18T22:06:15+00:00",
+    "title": "\u2018Beyond disturbing\u2019: Prosecutors said man was found in bed with bugs, feces"
+   },
+   {
+    "tok": [
+     "bring",
+     "chance",
+     "christma",
+     "country",
+     "cross",
+     "rain",
+     "snow",
+     "storm"
+    ],
+    "first_seen": "2026-12-17T21:56:00+00:00",
+    "title": "Cross-country storm could bring rain, snow chances Christmas week"
+   },
+   {
+    "tok": [
+     "absenteeism",
+     "avondale",
+     "chosen",
+     "combatting",
+     "pilot",
+     "program",
+     "school",
+     "south"
+    ],
+    "first_seen": "2026-12-18T22:02:13+00:00",
+    "title": "South Avondale one of 7 schools chosen to pilot program combatting absenteeism"
+   },
+   {
+    "tok": [
+     "celebrate",
+     "cold",
+     "grand",
+     "kroger",
+     "marketplace",
+     "opening",
+     "spring"
+    ],
+    "first_seen": "2026-12-18T21:04:00+00:00",
+    "title": "Kroger celebrates grand opening of Cold Spring Kroger Marketplace"
+   },
+   {
+    "tok": [
+     "aise",
+     "building",
+     "concern",
+     "farmer",
+     "hyde",
+     "market",
+     "neighbor",
+     "park",
+     "renovation",
+     "voice"
+    ],
+    "first_seen": "2026-12-18T21:46:25+00:00",
+    "title": "Hyde Park neighbors voice concerns about farmers market, L\u2019aise Building renovation"
+   },
+   {
+    "tok": [
+     "crashe",
+     "injuring",
+     "officer",
+     "police",
+     "pregnant",
+     "roll",
+     "royce",
+     "station"
+    ],
+    "first_seen": "2026-12-17T15:23:38+00:00",
+    "title": "Rolls-Royce crashes into Ohio police station, injuring pregnant officer"
+   },
+   {
+    "tok": [
+     "author",
+     "book",
+     "make",
+     "reading",
+     "share",
+     "tradition",
+     "way"
+    ],
+    "first_seen": "2026-12-18T21:25:00+00:00",
+    "title": "Cincinnati author shares book, ways to make reading a tradition"
+   },
+   {
+    "tok": [
+     "carroll",
+     "cell",
+     "chewing",
+     "county",
+     "dog",
+     "fire",
+     "firefighter",
+     "have",
+     "house",
+     "phone",
+     "sparked",
+     "suspected"
+    ],
+    "first_seen": "2026-12-18T21:22:25+00:00",
+    "title": "Firefighters: Dog chewing on cell phone suspected to have sparked Carroll County house fire"
+   },
+   {
+    "tok": [
+     "000",
+     "aim",
+     "brighton",
+     "center",
+     "family",
+     "holiday",
+     "provide",
+     "team",
+     "toy",
+     "wcpo'"
+    ],
+    "first_seen": "2026-12-17T22:58:01+00:00",
+    "title": "Brighton Center aims to provide holiday toys to more than 2,000 families after WCPO's Toy Team 9"
+   },
+   {
+    "tok": [
+     "add",
+     "face",
+     "fairfield",
+     "fiona",
+     "jim'",
+     "jungle",
+     "put",
+     "smile",
+     "statue",
+     "store",
+     "want"
+    ],
+    "first_seen": "2026-12-18T21:14:00+00:00",
+    "title": "'We want to put a smile on faces.' Jungle Jim's adds Fiona statue to Fairfield store"
+   },
+   {
+    "tok": [
+     "ask",
+     "attorney",
+     "car",
+     "doe",
+     "found",
+     "general",
+     "help",
+     "identifying",
+     "john"
+    ],
+    "first_seen": "2026-12-18T21:13:55+00:00",
+    "title": "Ohio attorney general asks for help identifying John Doe found in car"
+   },
+   {
+    "tok": [
+     "accused",
+     "bank",
+     "dollar",
+     "stealing",
+     "teller",
+     "thousand"
+    ],
+    "first_seen": "2026-12-18T20:20:00+00:00",
+    "title": "Teller accused of stealing thousands of dollars from Cincinnati bank"
+   },
+   {
+    "tok": [
+     "cocaine",
+     "drug",
+     "force",
+     "nky",
+     "pink",
+     "seized",
+     "strike",
+     "suspected",
+     "time"
+    ],
+    "first_seen": "2026-12-18T20:16:24+00:00",
+    "title": "Suspected \u2018pink cocaine\u2019 seized for first time by NKY drug strike force"
+   },
+   {
+    "tok": [
+     "appealing",
+     "clifton",
+     "community",
+     "council",
+     "ludlow",
+     "making",
+     "safe",
+     "working"
+    ],
+    "first_seen": "2026-12-18T19:04:13+00:00",
+    "title": "Clifton community council working on \u201cMaking Ludlow Safe and Appealing\u201d"
+   },
+   {
+    "tok": [
+     "11",
+     "autopsy",
+     "boy",
+     "cause",
+     "death",
+     "old",
+     "reveal",
+     "year"
+    ],
+    "first_seen": "2026-12-17T17:50:16+00:00",
+    "title": "Autopsy reveals cause of death for local 11-year-old boy"
+   },
+   {
+    "tok": [
+     "death",
+     "indiana",
+     "measle"
+    ],
+    "first_seen": "2026-12-18T02:18:00+00:00",
+    "title": "2 more measles deaths in Indiana"
+   },
+   {
+    "tok": [
+     "christma",
+     "display",
+     "feature",
+     "hamilton",
+     "inflatable",
+     "massive"
+    ],
+    "first_seen": "2026-12-18T21:42:00+00:00",
+    "title": "This Hamilton Christmas display features massive inflatables"
+   },
+   {
+    "tok": [
+     "arena",
+     "bank",
+     "clemson",
+     "fan",
+     "heritage",
+     "show"
+    ],
+    "first_seen": "2026-12-18T05:10:00+00:00",
+    "title": "Will fans show up for UC vs. Clemson at Heritage Bank Arena?"
+   },
+   {
+    "tok": [
+     "50",
+     "dewine",
+     "gov",
+     "mike",
+     "nearly",
+     "office",
+     "public",
+     "service",
+     "talk",
+     "time",
+     "year"
+    ],
+    "first_seen": "2026-12-18T23:11:00+00:00",
+    "title": "Ohio Gov. Mike DeWine talks time in office, nearly 50 years of public service"
+   },
+   {
+    "tok": [
+     "alabama",
+     "bearcat",
+     "grade",
+     "instant",
+     "loss"
+    ],
+    "first_seen": "2026-12-18T23:25:00+00:00",
+    "title": "Instant grades from Cincinnati Bearcats loss to Alabama"
+   },
+   {
+    "tok": [
+     "cart",
+     "county",
+     "crash",
+     "deadly",
+     "dui",
+     "golf",
+     "guilty",
+     "madison",
+     "misdemeanor",
+     "plead",
+     "woman"
+    ],
+    "first_seen": "2026-12-18T19:12:50+00:00",
+    "title": "Woman pleads guilty to misdemeanor DUI in deadly Madison County golf cart crash"
+   },
+   {
+    "tok": [
+     "cartoon",
+     "character",
+     "christma",
+     "hamilton",
+     "has",
+     "house",
+     "spirit"
+    ],
+    "first_seen": "2026-12-18T21:42:00+00:00",
+    "title": "This Hamilton house has cartoon characters in the spirit of Christmas"
+   },
+   {
+    "tok": [
+     "admit",
+     "camera",
+     "data",
+     "flock",
+     "former",
+     "lieutenant",
+     "misuse",
+     "police",
+     "sharonville"
+    ],
+    "first_seen": "2026-12-18T19:12:00+00:00",
+    "title": "Former Sharonville police lieutenant admits misuse of Flock camera data"
+   },
+   {
+    "tok": [
+     "14m",
+     "area",
+     "credit",
+     "eight",
+     "get",
+     "historic",
+     "project",
+     "tax"
+    ],
+    "first_seen": "2026-12-18T19:08:00+00:00",
+    "title": "Eight Cincinnati-area historic projects get more than $14M in tax credits"
+   },
+   {
+    "tok": [
+     "another",
+     "coming",
+     "football",
+     "team"
+    ],
+    "first_seen": "2026-12-18T16:36:54+00:00",
+    "title": "Another football team is coming to Cincinnati"
+   },
+   {
+    "tok": [
+     "2028",
+     "blair",
+     "commit",
+     "judah",
+     "lakota",
+     "university",
+     "verbally",
+     "west"
+    ],
+    "first_seen": "2026-12-18T18:21:46+00:00",
+    "title": "Lakota West 2028 LB Judah Blair verbally commits to University of Kentucky"
+   },
+   {
+    "tok": [
+     "burrow",
+     "good",
+     "joe",
+     "per",
+     "sunday"
+    ],
+    "first_seen": "2026-12-18T18:19:03+00:00",
+    "title": "Joe Burrow good to go for Sunday, per report"
+   },
+   {
+    "tok": [
+     "bengal",
+     "boye",
+     "inside",
+     "journey",
+     "mafe'",
+     "move",
+     "quite",
+     "seahawk"
+    ],
+    "first_seen": "2026-12-18T21:57:00+00:00",
+    "title": "'Quite a journey.' Inside Boye Mafe's move from Seahawks to Bengals"
+   },
+   {
+    "tok": [
+     "100",
+     "bill",
+     "driver",
+     "hand",
+     "instead",
+     "police",
+     "pull",
+     "ticket"
+    ],
+    "first_seen": "2026-12-18T17:44:56+00:00",
+    "title": "Police pull over drivers to hand out $100 bills instead of tickets"
+   },
+   {
+    "tok": [
+     "arrested",
+     "bust",
+     "describe",
+     "drug",
+     "man",
+     "northern",
+     "police",
+     "rare"
+    ],
+    "first_seen": "2026-12-18T17:39:27+00:00",
+    "title": "Northern Kentucky man arrested in what police describe as rare drug bust"
+   },
+   {
+    "tok": [
+     "check",
+     "christma",
+     "had",
+     "snowfall",
+     "stat",
+     "time",
+     "white"
+    ],
+    "first_seen": "2026-12-18T17:38:00+00:00",
+    "title": "When was the last time Cincinnati had a white Christmas? Check these snowfall stats"
+   },
+   {
+    "tok": [
+     "56",
+     "brother",
+     "charged",
+     "dead",
+     "disabled",
+     "found",
+     "murder",
+     "pound",
+     "weighing",
+     "woman"
+    ],
+    "first_seen": "2026-12-18T17:32:02+00:00",
+    "title": "Cincinnati woman charged with murder after disabled brother found dead weighing 56 pounds"
+   },
+   {
+    "tok": [
+     "83",
+     "badge",
+     "captain",
+     "everything",
+     "fire",
+     "get",
+     "losing",
+     "retired"
+    ],
+    "first_seen": "2026-12-18T04:01:30+00:00",
+    "title": "At 83, retired Cincinnati fire captain gets new badge after losing everything in fire"
+   },
+   {
+    "tok": [
+     "25",
+     "80",
+     "best",
+     "movy",
+     "native",
+     "rank",
+     "spielberg",
+     "steven",
+     "turn"
+    ],
+    "first_seen": "2026-12-18T17:19:00+00:00",
+    "title": "Cincinnati native Steven Spielberg turns 80. We rank his 25 best movies"
+   },
+   {
+    "tok": [
+     "case",
+     "change",
+     "lawmaker",
+     "measle",
+     "rule",
+     "school",
+     "surge",
+     "weigh"
+    ],
+    "first_seen": "2026-12-17T23:16:00+00:00",
+    "title": "Ohio lawmakers weigh school measles rule change as cases surge"
+   },
+   {
+    "tok": [
+     "acquire",
+     "apartment",
+     "chicago",
+     "complex",
+     "distressed",
+     "enter",
+     "firm",
+     "market",
+     "near"
+    ],
+    "first_seen": "2026-12-18T16:29:03+00:00",
+    "title": "Chicago firm enters Cincinnati market, acquires distressed apartment complex near UC"
+   },
+   {
+    "tok": [
+     "die",
+     "found",
+     "girl",
+     "hvac",
+     "official",
+     "old",
+     "school",
+     "system",
+     "year"
+    ],
+    "first_seen": "2026-12-18T16:20:31+00:00",
+    "title": "9-year-old girl dies after being found in school\u2019s HVAC system, officials say"
+   },
+   {
+    "tok": [
+     "dawn",
+     "eddie",
+     "finger",
+     "legacy",
+     "patrol",
+     "that'"
+    ],
+    "first_seen": "2026-12-18T15:51:00+00:00",
+    "title": "Eddie Fingers on the legacy of the Dawn Patrol | That's So Cincinnati"
+   },
+   {
+    "tok": [
+     "affect",
+     "christma",
+     "hit",
+     "powerful",
+     "storm"
+    ],
+    "first_seen": "2026-12-18T15:30:00+00:00",
+    "title": "Powerful Christmas week storm to hit US. How will it affect Cincinnati?"
+   },
+   {
+    "tok": [
+     "bid",
+     "death",
+     "grant",
+     "inmate'",
+     "judge",
+     "row",
+     "trial"
+    ],
+    "first_seen": "2026-12-18T20:24:00+00:00",
+    "title": "Judge grants Ohio death row inmate's bid for new trial"
+   },
+   {
+    "tok": [
+     "bengal",
+     "career",
+     "ewer",
+     "jaguar",
+     "made",
+     "quinn",
+     "start"
+    ],
+    "first_seen": "2026-12-18T18:30:00+00:00",
+    "title": "Jaguars QB Quinn Ewers made his first career start vs Bengals"
+   },
+   {
+    "tok": [
+     "brent",
+     "bridge",
+     "cause",
+     "detour",
+     "downtown",
+     "project",
+     "spence",
+     "traffic"
+    ],
+    "first_seen": "2026-12-17T20:36:55+00:00",
+    "title": "Brent Spence Bridge project to cause downtown traffic detours"
+   },
+   {
+    "tok": [
+     "12",
+     "bearcat",
+     "big",
+     "climb",
+     "football",
+     "hill",
+     "jay",
+     "make"
+    ],
+    "first_seen": "2026-12-18T17:52:00+00:00",
+    "title": "Can Jay Hill make Big 12 climb for Cincinnati Bearcats football?"
+   },
+   {
+    "tok": [
+     "blue",
+     "code",
+     "extreme",
+     "plan",
+     "response",
+     "roll",
+     "weather",
+     "winter"
+    ],
+    "first_seen": "2026-12-18T12:40:00+00:00",
+    "title": "Cincinnati rolls out new \u2018Code Blue\u2019 response plan for extreme winter weather"
+   },
+   {
+    "tok": [
+     "ahead",
+     "bengal",
+     "burrow",
+     "joe",
+     "panther",
+     "practice",
+     "throwing"
+    ],
+    "first_seen": "2026-12-17T21:13:00+00:00",
+    "title": "Joe Burrow throwing at practice ahead of Bengals vs. Panthers"
+   },
+   {
+    "tok": [
+     "25",
+     "battling",
+     "bring",
+     "cancer",
+     "cancerfree",
+     "children",
+     "comfort",
+     "gift",
+     "holiday",
+     "kid",
+     "through"
+    ],
+    "first_seen": "2026-12-18T12:21:58+00:00",
+    "title": "$25 holiday gift brings comfort to children battling cancer through CancerFree KIDS"
+   },
+   {
+    "tok": [
+     "000",
+     "100",
+     "christma",
+     "holiday",
+     "lottery",
+     "shopping",
+     "surprise",
+     "ticket",
+     "while",
+     "win",
+     "woman"
+    ],
+    "first_seen": "2026-12-18T16:11:32+00:00",
+    "title": "Holiday surprise: Woman wins $100,000 on Ohio Lottery ticket while Christmas shopping"
+   },
+   {
+    "tok": [
+     "brewer",
+     "business",
+     "courier",
+     "craft",
+     "hike",
+     "price",
+     "utility",
+     "water",
+     "weigh"
+    ],
+    "first_seen": "2026-12-18T11:39:00+00:00",
+    "title": "Under water: Cincinnati craft brewers weigh price hikes amid utility hike - Cincinnati Business Courier"
+   },
+   {
+    "tok": [
+     "christma",
+     "cincinnati'",
+     "damper",
+     "forecast",
+     "holiday",
+     "plan",
+     "put"
+    ],
+    "first_seen": "2026-12-18T13:37:00+00:00",
+    "title": "Cincinnati's Christmas week forecast could put a damper on holiday plans"
+   },
+   {
+    "tok": [
+     "charge",
+     "hill",
+     "indian",
+     "indicted",
+     "involving",
+     "man",
+     "patient",
+     "sex"
+    ],
+    "first_seen": "2026-12-17T21:16:57+00:00",
+    "title": "Indian Hill man indicted on sex charges involving five patients"
+   },
+   {
+    "tok": [
+     "bill",
+     "get",
+     "pen",
+     "plu",
+     "signature",
+     "story",
+     "veto",
+     "which"
+    ],
+    "first_seen": "2026-12-18T09:00:00+00:00",
+    "title": "Which bills will get a signature and which will get the veto pen, plus more local stories"
+   },
+   {
+    "tok": [
+     "children'",
+     "failed",
+     "fall",
+     "insurance",
+     "negotiation",
+     "parent"
+    ],
+    "first_seen": "2026-12-18T05:30:00+00:00",
+    "title": "Failed insurance negotiations at Cincinnati Children's fall on parents"
+   },
+   {
+    "tok": [
+     "announce",
+     "catch",
+     "date",
+     "north",
+     "opening",
+     "perfect",
+     "slope",
+     "there'"
+    ],
+    "first_seen": "2026-12-17T22:54:00+00:00",
+    "title": "Perfect North Slopes announces opening date -- but there's a catch"
+   },
+   {
+    "tok": [
+     "christma",
+     "light",
+     "see"
+    ],
+    "first_seen": "2026-12-18T05:30:00+00:00",
+    "title": "Where to see Christmas lights in Cincinnati"
+   },
+   {
+    "tok": [
+     "ascent",
+     "condo",
+     "covington",
+     "inside",
+     "luxury"
+    ],
+    "first_seen": "2026-12-18T05:25:00+00:00",
+    "title": "Inside a luxury condo at The Ascent in Covington"
+   },
+   {
+    "tok": [
+     "armed",
+     "convenience",
+     "looking",
+     "masked",
+     "police",
+     "reported",
+     "robbery",
+     "state",
+     "store",
+     "suspect",
+     "tri"
+    ],
+    "first_seen": "2026-12-18T05:22:41+00:00",
+    "title": "Armed robbery reported at Tri-State convenience store, police looking for masked suspect"
+   },
+   {
+    "tok": [
+     "2027",
+     "32",
+     "approve",
+     "budget",
+     "county",
+     "million",
+     "property",
+     "relief",
+     "tax",
+     "warren"
+    ],
+    "first_seen": "2026-12-18T05:01:02+00:00",
+    "title": "Warren County approves 2027 budget with $32 million in property tax relief"
+   },
+   {
+    "tok": [
+     "die",
+     "during",
+     "officer",
+     "owensboro",
+     "shot",
+     "stabbed",
+     "suspect",
+     "warrant"
+    ],
+    "first_seen": "2026-12-18T04:30:51+00:00",
+    "title": "Owensboro officer & K9 stabbed during warrant, suspect dies after being shot"
+   },
+   {
+    "tok": [
+     "additional",
+     "butler",
+     "concern",
+     "county",
+     "grow",
+     "health",
+     "measle",
+     "official",
+     "order",
+     "vaccine"
+    ],
+    "first_seen": "2026-12-18T04:16:00+00:00",
+    "title": "Butler County health officials order additional measles vaccines as concerns grow"
+   },
+   {
+    "tok": [
+     "children",
+     "county",
+     "early",
+     "hamilton",
+     "mother",
+     "pushed",
+     "recommended",
+     "release",
+     "stair",
+     "tied"
+    ],
+    "first_seen": "2026-12-18T04:16:00+00:00",
+    "title": "Hamilton County mother who tied up and pushed her children down stairs recommended for early release"
+   },
+   {
+    "tok": [
+     "budget",
+     "chief",
+     "decision",
+     "leave",
+     "miami",
+     "officer",
+     "police",
+     "village",
+     "warn",
+     "without"
+    ],
+    "first_seen": "2026-12-18T03:37:00+00:00",
+    "title": "New Miami police chief warns budget decision could leave village without local officers"
+   },
+   {
+    "tok": [
+     "56",
+     "arrested",
+     "brain",
+     "caregiver",
+     "cite",
+     "coroner",
+     "death",
+     "hill",
+     "injury",
+     "man",
+     "pound",
+     "price",
+     "west"
+    ],
+    "first_seen": "2026-12-18T01:12:02+00:00",
+    "title": "Caregiver arrested in death of 56-pound West Price Hill man; coroner cites brain injury"
+   },
+   {
+    "tok": [
+     "askin",
+     "city",
+     "queen",
+     "sign",
+     "sing",
+     "what'"
+    ],
+    "first_seen": "2026-12-18T05:20:00+00:00",
+    "title": "What's next for the 'Sing The Queen City' sign? Just Askin'"
+   },
+   {
+    "tok": [
+     "cameo",
+     "celeb",
+     "gift",
+     "make",
+     "minute"
+    ],
+    "first_seen": "2026-12-18T05:05:00+00:00",
+    "title": "Last-minute gift? These Cincy celebs will make a Cameo just for you"
+   },
+   {
+    "tok": [
+     "help",
+     "home",
+     "love",
+     "stay",
+     "westwood",
+     "woman"
+    ],
+    "first_seen": "2026-12-18T05:05:00+00:00",
+    "title": "Help a Westwood woman stay in the home she loves"
+   },
+   {
+    "tok": [
+     "betting",
+     "city",
+     "era",
+     "opinion",
+     "worth"
+    ],
+    "first_seen": "2026-12-18T05:02:00+00:00",
+    "title": "Why Cincinnati is a city worth betting on in the AI era | Opinion"
+   },
+   {
+    "tok": [
+     "deal",
+     "duke",
+     "energy",
+     "increase",
+     "rate",
+     "reache",
+     "smaller"
+    ],
+    "first_seen": "2026-12-18T10:21:31+00:00",
+    "title": "Duke Energy reaches deal for smaller rate increase in Ohio"
+   },
+   {
+    "tok": [
+     "identify",
+     "paycor",
+     "police",
+     "stadium",
+     "suspect",
+     "work"
+    ],
+    "first_seen": "2026-12-17T18:48:22+00:00",
+    "title": "Cincinnati Police work to identify Paycor Stadium B&E suspects"
+   },
+   {
+    "tok": [
+     "60",
+     "christma",
+     "degree",
+     "nearing",
+     "pre",
+     "seeing",
+     "sunshine",
+     "warm",
+     "weekend"
+    ],
+    "first_seen": "2026-12-18T11:56:00+00:00",
+    "title": "Pre-Christmas weekend warm-up: Seeing more sunshine, nearing 60 degrees"
+   },
+   {
+    "tok": [
+     "choru",
+     "men'"
+    ],
+    "first_seen": "2026-12-18T10:45:33+00:00",
+    "title": "Cincinnati Men's Chorus"
+   },
+   {
+    "tok": [
+     "exhibition",
+     "pitino",
+     "richard",
+     "tennessee",
+     "washington",
+     "win",
+     "xavier'"
+    ],
+    "first_seen": "2026-12-18T07:17:27+00:00",
+    "title": "Xavier's Richard Pitino, Washington on exhibition win over Tennessee"
+   },
+   {
+    "tok": [
+     "dermer",
+     "preview",
+     "scott",
+     "shelby",
+     "springer",
+     "xavier"
+    ],
+    "first_seen": "2026-12-18T03:53:22+00:00",
+    "title": "Scott Springer, Shelby Dermer preview Cincinnati vs. Xavier"
+   },
+   {
+    "tok": [
+     "brewer",
+     "milwaukee",
+     "red"
+    ],
+    "first_seen": "2026-12-17T23:28:43+00:00",
+    "title": "Cincinnati Reds vs. Milwaukee Brewers"
+   },
+   {
+    "tok": [
+     "baseball",
+     "bearcat",
+     "knight",
+     "ucf"
+    ],
+    "first_seen": "2026-12-18T07:58:20+00:00",
+    "title": "UCF Knights at Cincinnati Bearcats Baseball"
+   },
+   {
+    "tok": [
+     "david",
+     "dupee",
+     "force",
+     "hill",
+     "indian",
+     "run",
+     "third",
+     "touchdown",
+     "wyoming'"
+    ],
+    "first_seen": "2026-12-17T15:50:12+00:00",
+    "title": "Wyoming's David Dupee forces third OT with Indian Hill with touchdown run"
+   },
+   {
+    "tok": [
+     "mariner",
+     "parking",
+     "red",
+     "seattle"
+    ],
+    "first_seen": "2026-12-17T18:20:52+00:00",
+    "title": "Seattle Mariners at Cincinnati Reds Parking"
+   },
+   {
+    "tok": [
+     "build",
+     "elect",
+     "leadership",
+     "seth",
+     "team",
+     "treasurer",
+     "walsh"
+    ],
+    "first_seen": "2026-12-17T19:53:37+00:00",
+    "title": "Treasurer-elect Seth Walsh builds out new leadership team"
+   },
+   {
+    "tok": [
+     "arrest",
+     "drone",
+     "firing",
+     "gun",
+     "help",
+     "neighborhood",
+     "police",
+     "seen",
+     "suspect"
+    ],
+    "first_seen": "2026-12-17T19:06:58+00:00",
+    "title": "Drone helps police arrest suspect seen firing gun in Cincinnati neighborhood"
+   },
+   {
+    "tok": [
+     "000",
+     "away",
+     "giving",
+     "holiday",
+     "kit",
+     "meal",
+     "paul",
+     "vincent"
+    ],
+    "first_seen": "2026-12-17T19:41:50+00:00",
+    "title": "St. Vincent de Paul giving away 1,000 meal kits for the holidays"
+   },
+   {
+    "tok": [
+     "account",
+     "artist",
+     "clermont",
+     "county",
+     "customer",
+     "fake",
+     "identity",
+     "scam",
+     "tattoo",
+     "tiktok",
+     "using",
+     "warn"
+    ],
+    "first_seen": "2026-12-18T00:49:00+00:00",
+    "title": "Clermont County tattoo artist warns of fake TikTok accounts using her identity to scam customers"
+   },
+   {
+    "tok": [
+     "assault",
+     "battery",
+     "case",
+     "charged",
+     "domestic",
+     "indiana",
+     "men",
+     "sexual",
+     "southern"
+    ],
+    "first_seen": "2026-12-17T23:54:00+00:00",
+    "title": "2 southern Indiana men charged in sexual assault, domestic battery case"
+   },
+   {
+    "tok": [
+     "2027",
+     "fee",
+     "increase",
+     "jan",
+     "registration",
+     "starting",
+     "vehicle"
+    ],
+    "first_seen": "2026-12-17T23:38:00+00:00",
+    "title": "Kentucky vehicle registration fees to increase starting Jan. 1, 2027"
+   },
+   {
+    "tok": [
+     "accused",
+     "bus",
+     "driver",
+     "former",
+     "indicted",
+     "school",
+     "skirt",
+     "student",
+     "taking"
+    ],
+    "first_seen": "2026-12-17T23:36:00+00:00",
+    "title": "Former Ohio school bus driver indicted, accused of taking photos up students' skirts"
+   },
+   {
+    "tok": [
+     "access",
+     "board",
+     "everything",
+     "eye",
+     "fee",
+     "field",
+     "fund",
+     "higher",
+     "hotel",
+     "northern",
+     "sport",
+     "tourism",
+     "youth"
+    ],
+    "first_seen": "2026-12-17T23:35:15+00:00",
+    "title": "'Access is everything': Northern Kentucky tourism board eyes higher hotel fees to fund new youth sports fields"
+   },
+   {
+    "tok": [
+     "city",
+     "connect",
+     "expanded",
+     "issue",
+     "it'",
+     "life",
+     "loveland",
+     "quality",
+     "resident",
+     "sidewalk",
+     "through",
+     "working"
+    ],
+    "first_seen": "2026-12-17T23:24:42+00:00",
+    "title": "'It's a quality of life issue' | City of Loveland working to connect residents through expanded sidewalks"
+   },
+   {
+    "tok": [
+     "doctor",
+     "heart",
+     "holiday",
+     "linked",
+     "overindulgence",
+     "problem",
+     "seasonal",
+     "warn"
+    ],
+    "first_seen": "2026-12-17T23:00:00+00:00",
+    "title": "\u2018Holiday heart\u2019: Doctors warn of heart problems linked to seasonal overindulgence"
+   },
+   {
+    "tok": [
+     "building",
+     "close",
+     "deal",
+     "employer",
+     "exit",
+     "forest",
+     "major",
+     "office",
+     "park"
+    ],
+    "first_seen": "2026-12-17T22:27:12+00:00",
+    "title": "Forest Park closes $5M office building deal with exit of major employer"
+   },
+   {
+    "tok": [
+     "author",
+     "bonu",
+     "bookseller",
+     "get",
+     "holiday",
+     "jame",
+     "loveland",
+     "patterson"
+    ],
+    "first_seen": "2026-12-17T22:24:00+00:00",
+    "title": "Loveland bookseller gets holiday bonus from author James Patterson"
+   },
+   {
+    "tok": [
+     "fine",
+     "increase",
+     "law",
+     "school",
+     "traffic",
+     "violation",
+     "zone"
+    ],
+    "first_seen": "2026-12-17T22:18:19+00:00",
+    "title": "New Ohio law increases fines for school zone traffic violations"
+   },
+   {
+    "tok": [
+     "bryce",
+     "case",
+     "face",
+     "major",
+     "mvp",
+     "test",
+     "young'"
+    ],
+    "first_seen": "2026-12-17T22:02:07+00:00",
+    "title": "Bryce Young's MVP Case Faces a MAJOR Test vs. Cincinnati"
+   },
+   {
+    "tok": [
+     "colerain",
+     "county",
+     "deadly",
+     "grand",
+     "hamilton",
+     "indict",
+     "jury",
+     "man",
+     "shooting",
+     "township"
+    ],
+    "first_seen": "2026-12-17T21:12:03+00:00",
+    "title": "Hamilton County grand jury indicts man for deadly Colerain Township shooting"
+   },
+   {
+    "tok": [
+     "alleged",
+     "case",
+     "hill",
+     "lay",
+     "murder",
+     "plot",
+     "prosecution",
+     "walnut"
+    ],
+    "first_seen": "2026-12-17T20:52:04+00:00",
+    "title": "Prosecution lays out alleged plot in Walnut Hills murder case"
+   },
+   {
+    "tok": [
+     "animal",
+     "habitat",
+     "mexican",
+     "open",
+     "other",
+     "wolve",
+     "zoo"
+    ],
+    "first_seen": "2026-12-17T16:32:00+00:00",
+    "title": "Cincinnati Zoo opens new habitat for Mexican wolves and other animals"
+   },
+   {
+    "tok": [
+     "grant",
+     "park",
+     "redeveloping",
+     "resident",
+     "speak"
+    ],
+    "first_seen": "2026-12-17T20:25:52+00:00",
+    "title": "Residents speak for and against redeveloping Grant Park"
+   },
+   {
+    "tok": [
+     "come",
+     "dinner",
+     "holiday",
+     "murder",
+     "nky",
+     "sweater",
+     "twist",
+     "ugly",
+     "whodunit"
+    ],
+    "first_seen": "2026-12-17T20:17:05+00:00",
+    "title": "The Ugly Sweater Murder: Whodunit dinner with holiday twist comes to NKY"
+   },
+   {
+    "tok": [
+     "helped",
+     "hill",
+     "killing",
+     "man",
+     "orchestrated",
+     "other",
+     "prosecutor",
+     "walnut"
+    ],
+    "first_seen": "2026-12-17T20:01:00+00:00",
+    "title": "Prosecutors say man orchestrated Walnut Hills killing, others helped"
+   },
+   {
+    "tok": [
+     "acton'",
+     "amy",
+     "city",
+     "council",
+     "elect",
+     "gov",
+     "pick",
+     "shake"
+    ],
+    "first_seen": "2026-12-17T15:08:00+00:00",
+    "title": "Gov.-elect Amy Acton's picks could shake up Cincinnati City Council"
+   },
+   {
+    "tok": [
+     "day",
+     "headline",
+     "story",
+     "top"
+    ],
+    "first_seen": "2026-12-17T19:10:25+00:00",
+    "title": "The Headlines: Top stories of the day"
+   },
+   {
+    "tok": [
+     "buying",
+     "cincinnati'",
+     "fox19",
+     "sinclair"
+    ],
+    "first_seen": "2026-12-17T16:33:00+00:00",
+    "title": "Sinclair is buying Cincinnati's FOX19"
+   },
+   {
+    "tok": [
+     "12",
+     "19",
+     "agree",
+     "buy",
+     "fox",
+     "group",
+     "ownership"
+    ],
+    "first_seen": "2026-12-17T18:03:25+00:00",
+    "title": "Ownership group of Local 12 agrees to buy Fox 19"
+   },
+   {
+    "tok": [
+     "ahead",
+     "big",
+     "conference",
+     "east",
+     "grading",
+     "musketeer",
+     "non",
+     "play",
+     "xavier"
+    ],
+    "first_seen": "2026-12-17T21:58:00+00:00",
+    "title": "Grading Xavier Musketeers non-conference ahead of Big East play"
+   },
+   {
+    "tok": [
+     "bengal",
+     "burrow'",
+     "injury",
+     "joe",
+     "know",
+     "latest"
+    ],
+    "first_seen": "2026-12-17T21:13:00+00:00",
+    "title": "What we know about Joe Burrow's latest Bengals injury"
+   },
+   {
+    "tok": [
+     "assembly",
+     "general",
+     "law",
+     "passe",
+     "sierah"
+    ],
+    "first_seen": "2026-12-17T16:25:17+00:00",
+    "title": "Ohio General Assembly passes updates to Sierah\u2019s Law"
+   },
+   {
+    "tok": [
+     "across",
+     "cold",
+     "deary",
+     "linger",
+     "mix",
+     "moving",
+     "wintry"
+    ],
+    "first_seen": "2026-12-17T21:56:00+00:00",
+    "title": "Wintry mix moving out, but deary cold lingers across Cincinnati"
+   },
+   {
+    "tok": [
+     "accused",
+     "charge",
+     "dozen",
+     "man",
+     "stabbing",
+     "state",
+     "time",
+     "tri",
+     "upgraded",
+     "woman"
+    ],
+    "first_seen": "2026-12-17T15:32:34+00:00",
+    "title": "Charge upgraded for Tri-State man accused of stabbing woman more than a dozen times"
+   },
+   {
+    "tok": [
+     "17",
+     "career",
+     "dealing",
+     "drug",
+     "federal",
+     "offender",
+     "prison",
+     "sentenced",
+     "state",
+     "tri",
+     "year"
+    ],
+    "first_seen": "2026-12-17T14:45:13+00:00",
+    "title": "'Career offender' sentenced to 17 years in federal prison for dealing drugs in Tri-State"
+   },
+   {
+    "tok": [
+     "alabama",
+     "bearcat",
+     "crimson",
+     "odd",
+     "pick",
+     "prediction",
+     "tide"
+    ],
+    "first_seen": "2026-12-17T18:30:00+00:00",
+    "title": "Cincinnati Bearcats vs. Alabama Crimson Tide odds, picks and predictions"
+   },
+   {
+    "tok": [
+     "000",
+     "free",
+     "get",
+     "hand",
+     "here'",
+     "holiday",
+     "meal",
+     "organization"
+    ],
+    "first_seen": "2026-12-17T19:41:50+00:00",
+    "title": "Organization hands out over 1,000 free holiday meals; here's how you can get one"
+   },
+   {
+    "tok": [
+     "animal",
+     "redefining",
+     "spca",
+     "welfare"
+    ],
+    "first_seen": "2026-12-17T14:00:00+00:00",
+    "title": "SPCA Cincinnati: Redefining Animal Welfare"
+   },
+   {
+    "tok": [
+     "2027",
+     "delaying",
+     "federal",
+     "medicaid",
+     "mid",
+     "requirement",
+     "work"
+    ],
+    "first_seen": "2026-12-17T13:11:00+00:00",
+    "title": "Ohio delaying new federal Medicaid work requirements to mid-2027"
+   },
+   {
+    "tok": [
+     "habitat",
+     "lobo",
+     "mexican",
+     "officially",
+     "open",
+     "return",
+     "wolf",
+     "zoo'"
+    ],
+    "first_seen": "2026-12-17T16:32:00+00:00",
+    "title": "Cincinnati Zoo's new Mexican wolf habitat, Return of El Lobo, officially opens"
+   }
+  ],
+  "lead": {
+   "city": {
+    "tok": [
+     "boost",
+     "brewery",
+     "money",
+     "neighborhood",
+     "public",
+     "used"
+    ],
+    "id": "cincinnati-used-public-money-to-boost-neighborhood-brewery"
+   },
+   "general": {
+    "tok": [
+     "ask",
+     "back",
+     "customer",
+     "duke",
+     "energy",
+     "here'",
+     "hike",
+     "proposed",
+     "rate",
+     "scale"
+    ],
+    "id": "duke-energy-scales-back-proposed-rate-hike-for-ohio-customer"
+   }
+  }
+ }
+}
