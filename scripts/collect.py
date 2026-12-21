@@ -510,6 +510,19 @@ issue amendment measure office map county state did across""".split())
 # "DeWine signs bill lifting restrictions on short-barrel guns, suppressors" / "DeWine signs SB 214…").
 LEGISLATION_STOCK = set("""move forward heading desk gov""".split())
 
+# Same idea for sports coverage: "high school football team", "season", "playoffs" are the beat, not a story.
+# Dec 18: the Enquirer's "2026 Beacon Journal All-Greater Akron High School Football Defensive Team" (an
+# Akron paper's list), FOX19's "Former NFL quarterback hired to coach high school football team in Frankfort"
+# and WCPO's "Williamsburg's Nick Ayers earns Paul Brown Excellence in Coaching Award" showed as one entry,
+# 5th in Biggest, titled by the Akron list. They shared only "high school football team" and "coach".
+# The kind of school ("high", "school") stops counting only next to sports words, so two headlines about
+# one school's news ("…High School closes…") still match on the school's name plus "high school".
+# "coach" still counts: without it, the Bearcats' coaching search ("UC names new head football coach" /
+# "…Jay Hill, Cincinnati Bearcats' new head coach") came apart into several entries in the 30-day replay.
+SPORTS_STOCK = set().union(*(tokens(w) for w in """football basketball soccer volleyball baseball softball hockey
+wrestling lacrosse swimming bowling team player season game sport athlete varsity playoff
+championship ohsaa khsaa defensive offensive""".split()))
+
 # Words in a large share of this run's headlines (set in cluster()): on a big event day they're
 # everywhere, so sharing one proves nothing. A single big story stays well below this share.
 COMMON_SHARE = 0.12
@@ -532,8 +545,9 @@ def place_words():
 
 def distinctive(shared):
     """Shared words that actually point at one story: not crime vocabulary, not a neighborhood name."""
+    sports = SCHOOL_WORDS if shared & SPORTS_STOCK else set()
     return (shared - CRIME_STOCK - ELECTION_STOCK - TRAFFIC_STOCK - EXPLAINER_STOCK - LEGISLATION_STOCK - COMMON_TODAY
-            - place_words())
+            - SPORTS_STOCK - sports - place_words())
 
 
 def same_story(a_tokens, b_tokens):
