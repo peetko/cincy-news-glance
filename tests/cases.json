@@ -1034,6 +1034,16 @@
    "expect": {
     "junk": false
    }
+  },
+  {
+   "note": "Dec 21, 2026: FOX19's national feed carried a Lee's Summit, Missouri feel-good story into the river. Lee's Summit is far away (FOX19 writes it with a curly apostrophe): not local, left off the screen.",
+   "title": "A forgotten porta-potty became a holiday attraction, and a way to feed Lee’s Summit families",
+   "summary": "A porta-potty left behind after a road project has become one of Lee’s Summit’s most unusual holiday attractions - and a way to help feed local families.",
+   "link": "https://www.fox19.com/2026/12/21/forgotten-porta-potty-became-holiday-attraction-way-feed-lees-summit-families/",
+   "outlet": "FOX19",
+   "expect": {
+    "kept": false
+   }
   }
  ],
  "same_story": [
