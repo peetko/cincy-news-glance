@@ -575,7 +575,9 @@ SLUG_JUNK = {"article", "articles", "news", "local", "story", "stories", "amp", 
 # Topic tags a newsroom appends to many unrelated web addresses. They say nothing about the story
 # (Nov 26: Local 12 ended a Whitewater Township house fire's, an I-275 crash's and an I-75 crash's
 # addresses with "...-emergency-rapid-response-...", and that shared phrase joined all three as one entry).
-SLUG_TAGS = ("emergency-rapid-response",)
+# Local 12 also ends its feel-good stories with "...-good-cause-..." (Dec 21: a Cincinnati barber's free haircuts and
+# college EMTs delivering a baby in Vermont showed as one entry; Dec 9 and Dec 17 had the same kind of pairing).
+SLUG_TAGS = ("emergency-rapid-response", "good-cause")
 # Words too common in local news to make a two-word phrase distinctive ("year-old boy", "man killed").
 PHRASE_GENERIC = {"year", "old", "man", "woman", "boy", "girl", "people", "person", "teen", "child", "says", "said",
                   "report", "new", "day", "night", "week", "month", "first", "election", "vote", "voter"}

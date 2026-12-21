@@ -3148,6 +3148,73 @@
      1
     ]
    ]
+  },
+  {
+   "note": "Dec 21, 2026: Local 12 ends feel-good stories' web addresses with '...-good-cause-...'. That tag (plus 'help' and 'family') joined a Cincinnati barber's free haircuts with college EMTs delivering a baby in Burlington, Vermont, as one entry. A newsroom's topic tag says nothing about the story, so the two stay apart.",
+   "items": [
+    {
+     "title": "'I was so relieved': College EMTs help deliver baby on narrow stairwell ahead of Christmas",
+     "summary": "A family will now get to celebrate Christmas with a healthy newborn baby girl after dealing with an unexpected delivery in the narrow stairwell of an apartment building.",
+     "link": "https://local12.com/news/offbeat/relieved-college-emts-help-deliver-baby-narrow-stairwell-ahead-christmas-apartment-building-burlington-vermont-emergency-responders-medical-help-medics-good-cause-hectic",
+     "outlet": "Local 12",
+     "first_seen": "2026-12-20T22:36:26+00:00"
+    },
+    {
+     "title": "Cincinnati barber’s free cuts for kids with special needs grows into a nonprofit mission",
+     "summary": "Cincinnati barber Vernon Jackson gives free haircuts to kids with special needs often turned away. His nonprofit also offers sensory toys, shirts, and gas or hotel help for families traveling hours.",
+     "link": "https://local12.com/news/local/cincinnati-barbers-free-cuts-kids-with-special-needs-grow-into-nonprofit-mission-good-cause-help-helping-gifted-alliance-barber-haircuts-nonverbal-autism-discounts-sponsor",
+     "outlet": "Local 12",
+     "first_seen": "2026-12-21T03:50:11+00:00"
+    }
+   ],
+   "apart": [
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "note": "Dec 17, 2026: the same '...-good-cause-...' tag joined Local 12's 'Family gets holiday help as groups furnish new home on Cincinnati's West Side' with its Feeding America foodbank story. They stay apart; the foodbank story and the Business Courier's MacKenzie Scott gift story stay together (guard).",
+   "items": [
+    {
+     "title": "Family gets holiday help as groups furnish new home on Cincinnati's West Side",
+     "summary": "Project Nehemiah put out the call. Furniture Fair and New Life Furniture Bank then teamed up to answer, giving Abby Lingo and 5-year-old Jaylynn a newly-furbished home.",
+     "link": "https://local12.com/news/local/family-gets-holiday-help-groups-furnish-new-home-cincinnati-west-side-price-hill-abby-lingo-project-nehemiah-furniture-fair-donate-donations-good-cause-holidays-christmas",
+     "outlet": "Local 12",
+     "first_seen": "2026-12-16T22:40:31+00:00"
+    },
+    {
+     "title": "'It's overwhelming': $1B Feeding America donation sends nearly $6M to Tri-State foodbank",
+     "summary": "Freestore Foodbank lands its largest-ever gift: $5.75M tied to MacKenzie Scott’s $1B Feeding America donation. Leaders say it could mean 15M meals, but the Tri-State’s 292K food insecure still need support.",
+     "link": "https://local12.com/news/local/overwhelming-billions-feeding-america-donation-sends-nearly-millions-freestore-foodbank-donate-good-cause-mackenzie-scott-jeff-bezos-wife-amazon-pantries-eating-meals-cincinnati",
+     "outlet": "Local 12",
+     "first_seen": "2026-12-16T20:51:32+00:00"
+    },
+    {
+     "title": "Freestore Foodbank to receive record gift as part of $1B MacKenzie Scott donation - Cincinnati Business Courier",
+     "summary": "",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMTl5YjdaS2lMS1padXRxNnczaEJnTzE2ODdMUVNtM0FmR2xwbU01NFNPblJXUXVsTXI5RE1nZHFUVi1NMFE0b2VPRWJ4RUdnb2o4aWVCRHdhQ2VOWEFOdmpSd29Gd3plUHg4T05FYW5KWU5uVDB5TTdqNTRWR1UyYjl6Z1diTFZJUnFSa1l6VUROT1pIZWlxTUUwOFFWM3RDVS1PYUF4ZTM3V3Y1STFj?oc=5",
+     "outlet": "The Business Journals",
+     "first_seen": "2026-12-17T11:21:00+00:00"
+    }
+   ],
+   "apart": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ]
+   ],
+   "together": [
+    [
+     1,
+     2
+    ]
+   ]
   }
  ],
  "misdated": [
