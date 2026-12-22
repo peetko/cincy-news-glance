@@ -710,7 +710,9 @@ FIRE_WINDOW_HOURS = 6
 # "i-275" in web addresses, and no other word tied them).
 HIGHWAY_TEXT = re.compile(r"(?<![A-Za-z0-9])(?:I|Interstate)[\s\-]?(\d{2,3})(?![0-9])", re.I)
 HIGHWAY_OUTCOME = {"struck", "hit", "killed", "fatal", "fatally", "die", "died", "dead", "pedestrian", "wrong", "overturn",
-                   "overturned", "rollover", "fiery"}
+                   "overturned", "rollover", "fiery"} | FIRE_WORDS | {"flaming"}
+# A vehicle fire is an outcome too, not just "fiery" (Dec 22: one car fire on I-75 NB at the Norwood Lateral showed as
+# two entries; Local 12's "At least one lane open after multi-car incident, fire on I-75" shared only "I-75" and "fire").
 HIGHWAY_WINDOW_HOURS = 12
 HIGHWAY_MAX_GROUPS = 8
 PLACE_WIDE = {"cincinnati", "cincy", "queen city", "tri-state", "tristate", "northern kentucky", "nky", "hamilton county",

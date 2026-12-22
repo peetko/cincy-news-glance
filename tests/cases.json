@@ -3158,6 +3158,88 @@
      1
     ]
    ]
+  },
+  {
+   "note": "Dec 22, 2026: one car fire on I-75 northbound at the Norwood Lateral (St. Bernard) showed as two Biggest entries, the lead and #4. Local 12's 'At least one lane open after multi-car incident, fire on I-75' shared only 'I-75' and 'fire' with the others, and 'fire' wasn't one of the highway rule's outcomes (only 'fiery' was). The five reports stay one story; FOX19's crash into a tree (no interstate) and the previous night's I-75 hit-and-run stay apart.",
+   "items": [
+    {
+     "title": "NB I-75 partially reopens at Norwood Lateral after crash, flaming vehicle fire",
+     "summary": "Traffic remains backed up for miles",
+     "link": "https://www.fox19.com/2026/12/22/nb-i-75-partially-reopens-norwood-lateral-after-crash-flaming-vehicle-fire/",
+     "outlet": "FOX19",
+     "first_seen": "2026-12-22T11:38:06+00:00"
+    },
+    {
+     "title": "Northbound I-75 closed at Norwood Lateral due to vehicle fire",
+     "summary": "",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUkdJandScHRGNExvV3NFSHVsb2pxNHl2bHhRdndISncteUZrR21ERHhKTUt2d29DZTJGMEVGMGtENVdaSFhacDJraFZTWEdMOG51WndzZF93ZV9Ld2gtRjVrQnV3R0VNTnJDblFkekFCMm82YWEzYmFIRFh5emtwS0lnRkN0cHBPbVNCelczNWlvbHJDeEZXemV0c2RiWEpmWWt0SjR4UHNhYUdXR2NXdGVwTzdDVU00bFFlSVVlOVc?oc=5",
+     "outlet": "Enquirer",
+     "first_seen": "2026-12-22T11:46:00+00:00"
+    },
+    {
+     "title": "One lane reopens on I-75 NB at Norwood Lateral after disabled vehicles prompt shutdown",
+     "summary": "A disabled vehicle resulted in all northbound lanes of I-75 near the Norwood Lateral to shut down Tuesday morning.",
+     "link": "https://www.wcpo.com/news/local-news/vehicle-fire-prompts-i-75-northbound-to-shut-down-at-the-norwood-lateral",
+     "outlet": "WCPO",
+     "first_seen": "2026-12-22T11:49:55+00:00"
+    },
+    {
+     "title": "Lanes reopened after fiery crash on I-75 NB in St. Bernard, at Norwood Lateral",
+     "summary": "Lanes have reopened after a car caught fire early Tuesday morning on Interstate 75 northbound, at the Norwood Lateral, in St. Bernard.",
+     "link": "https://www.wlwt.com/article/cincinnati-i-75-sr-562-norwood-lateral-car-fire-lanes-closed/74769231",
+     "outlet": "WLWT",
+     "first_seen": "2026-12-22T12:48:00+00:00"
+    },
+    {
+     "title": "At least one lane open after multi-car incident, fire on I-75",
+     "summary": "At least one lane is back open after a car fire involving multiple vehicles on I-75 at State Route 562.",
+     "link": "https://local12.com/news/local/at-least-one-lane-open-after-multi-car-incident-fire-on-i-75",
+     "outlet": "Local 12",
+     "first_seen": "2026-12-22T13:41:47+00:00"
+    },
+    {
+     "title": "Crash into tree hospitalizes 2",
+     "summary": "Air Care was called and then disregarded",
+     "link": "https://www.fox19.com/2026/12/22/crash-into-tree-hospitalizes-2/",
+     "outlet": "FOX19",
+     "first_seen": "2026-12-22T10:41:55+00:00"
+    },
+    {
+     "title": "Dash cam video shows woman, young child running away from I-75 hit-and-run",
+     "summary": "A hit-and-run on I-75 was caught on video from a driver's dash camera.",
+     "link": "https://www.fox19.com/2026/12/21/new-dash-camera-footage-shows-woman-fleeing-scene-1-75-hit-and-run-with-young-child/",
+     "outlet": "FOX19",
+     "first_seen": "2026-12-21T22:14:01+00:00"
+    }
+   ],
+   "together": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "apart": [
+    [
+     4,
+     5
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     0,
+     6
+    ]
+   ]
   }
  ],
  "misdated": [
