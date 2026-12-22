@@ -13,6 +13,7 @@ import json
 import sys
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
+from xml.sax.saxutils import escape, quoteattr
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import collect  # noqa: E402
@@ -166,6 +167,24 @@ def main():
         else:
             print(f"ok    {name}")
 
+    # How a Google News feed entry's title and outlet come out (the " - Outlet name" Google adds).
+    alias_pairs = collect.make_alias_lookup(cfg.get("source_aliases", {}))
+    for case in cases.get("feed_titles", []):
+        rss = ('<?xml version="1.0"?><rss version="2.0"><channel><title>t</title><item>'
+               f'<title>{escape(case["title"])}</title><link>https://news.google.com/rss/articles/x</link>'
+               '<pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>'
+               f'<source url={quoteattr(case["source_url"])}>{escape(case["source"])}</source>'
+               '</item></channel></rss>')
+        parsed = collect.parse_feed(rss, "Google sweep", True, alias_pairs, now)
+        got = (parsed[0]["title"], parsed[0]["outlet"]) if parsed else (None, None)
+        want = (case["expect_title"], case["expect_outlet"])
+        name = f"feed title: {case.get('note', '')[:60]}…"
+        if got != want:
+            failures += 1
+            print(f"FAIL  {name}\n      expected {want}\n      got      {got}")
+        else:
+            print(f"ok    {name}")
+
     # The lead shouldn't flip-flop on a near tie.
     a = {"_tok": ["council", "budget", "committee"], "city_rank": 10.0}
     b = {"_tok": ["vice", "mayor", "housing", "ordinance"], "city_rank": 11.0}
@@ -176,7 +195,7 @@ def main():
     else:
         print("ok    lead stays put on a near tie")
 
-    total = len(cases["headlines"]) + len(cases.get("same_story", [])) + len(cases.get("grouping", [])) + len(cases.get("misdated", [])) + len(cases.get("own_copies", [])) + len(cases.get("titles", [])) + 1
+    total = len(cases["headlines"]) + len(cases.get("same_story", [])) + len(cases.get("grouping", [])) + len(cases.get("misdated", [])) + len(cases.get("own_copies", [])) + len(cases.get("titles", [])) + len(cases.get("feed_titles", [])) + 1
     print(f"\n{total - failures}/{total} checks passed")
     return 1 if failures else 0
 
