@@ -80,6 +80,23 @@ def clean_headline(t):
     return HEADLINE_SUFFIX.sub("", t).strip()
 
 
+def strip_outlet_suffix(title, outlet):
+    """
+    Google News titles end with " - Outlet name". When the outlet's name has a hyphen in it
+    ("Springfield News-Sun", "Journal-News.com", "Tri-City Herald") the generic split below can't
+    find the break, so the outlet's name stayed in the headline. Dec 17: two Springfield News-Sun
+    headlines (data center rules; a tax-tracking tool for 6K governing bodies) were joined as one
+    story only because both ended with "Springfield News-Sun". Strip the name we know exactly.
+    Returns the shortened title, or None when the title doesn't end with this outlet's name.
+    """
+    outlet = (outlet or "").strip()
+    if outlet and title.lower().endswith(" - " + outlet.lower()):
+        rest = title[: -len(outlet) - 3].strip()
+        if rest:
+            return rest
+    return None
+
+
 def tokens(title):
     words = re.findall(r"[a-z0-9']+", title.lower())
     out = set()
@@ -231,7 +248,10 @@ def parse_feed(data, source_name, is_google, alias_pairs, now, official=False, n
                 src_title = e.source.get("title", "")
                 src_href = e.source.get("href", "")
             m = re.match(r"^(.*?)\s*-\s+([^-]+)$", title)
-            if m:
+            known = strip_outlet_suffix(title, src_title)
+            if known:
+                title = known
+            elif m:
                 title, tail = m.group(1).strip(), m.group(2).strip()
                 src_title = src_title or tail
             outlet = source_name if official else canonical_source(src_title, alias_pairs, source_name)
@@ -583,8 +603,11 @@ SLUG_JUNK = {"article", "articles", "news", "local", "story", "stories", "amp", 
 # addresses with "...-emergency-rapid-response-...", and that shared phrase joined all three as one entry).
 SLUG_TAGS = ("emergency-rapid-response",)
 # Words too common in local news to make a two-word phrase distinctive ("year-old boy", "man killed").
+# Also feel-good stock wording (Dec 11: FOX19's "Community rallies to help riders after 11 horses killed in fire"
+# and WLWT's "Hamilton community rallies around widowed dad…" showed as one entry, joined by "community rallies").
 PHRASE_GENERIC = {"year", "old", "man", "woman", "boy", "girl", "people", "person", "teen", "child", "says", "said",
-                  "report", "new", "day", "night", "week", "month", "first", "election", "vote", "voter"}
+                  "report", "new", "day", "night", "week", "month", "first", "election", "vote", "voter",
+                  "community", "rally"}
 _STOCK_PHRASES = None
 
 

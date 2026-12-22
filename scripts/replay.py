@@ -69,6 +69,11 @@ def as_item(a, backfill=False):
     i["published"] = datetime.fromisoformat(a["published"])
     i.setdefault("summary", "")
     i.setdefault("link", "")
+    # Archived Google titles may still end with a hyphenated outlet's name (" - Springfield News-Sun"),
+    # which the collector now strips on arrival; replay them as today's collector would see them.
+    strip = getattr(collect, "strip_outlet_suffix", None)
+    if strip and i.get("_google"):
+        i["title"] = strip(i["title"], i.get("outlet", "")) or i["title"]
     if backfill:
         if a.get("_from") == "google":
             # A newsroom's Google search also returns its national wire stories, which its local feed
