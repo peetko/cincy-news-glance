@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Checks the scoring rules against tests/cases.json before anything is published.
+Checks the scoring rules against tests/cases.json (and tests/cases.d/*.json) before anything is published.
 
 Each case is a real (or realistic) headline plus what the screen should do with it.
 If a config edit breaks one, this exits with an error, GitHub stops the run, and the
@@ -61,9 +61,37 @@ def run_case(case, cfg, rules, now):
     return label, ", ".join(f"{k}: expected {v[0]!r}, got {v[1]!r}" for k, v in bad.items())
 
 
+CASE_LISTS = ("headlines", "same_story", "grouping", "misdated", "own_copies", "titles", "feed_titles")
+
+
+def load_cases(tests_dir=ROOT / "tests"):
+    """
+    tests/cases.json plus every tests/cases.d/*.json. A file in cases.d holds one fix's tests, under the
+    same list names as cases.json (any of CASE_LISTS), and its cases are added to the end of those lists.
+    One file per fix means two open pull requests never edit the same lines, so they never conflict.
+    The review page and wrong-call workflows still write to cases.json ("pending" lives only there).
+    """
+    cases = json.loads((tests_dir / "cases.json").read_text())
+    for path in sorted((tests_dir / "cases.d").glob("*.json")):
+        extra = json.loads(path.read_text())
+        for key, value in extra.items():
+            if key.startswith("_"):
+                continue
+            if key not in CASE_LISTS:
+                raise SystemExit(f"{path.relative_to(tests_dir.parent)}: unknown list {key!r} "
+                                 f"(use one of {', '.join(CASE_LISTS)})")
+            if not isinstance(value, list):
+                raise SystemExit(f"{path.relative_to(tests_dir.parent)}: {key!r} must be a list")
+            cases.setdefault(key, []).extend(value)
+    return cases
+
+
 def main():
     cfg = json.loads((ROOT / "config.json").read_text())
-    cases = json.loads((ROOT / "tests" / "cases.json").read_text())
+    cases = load_cases()
+    extra_files = sorted((ROOT / "tests" / "cases.d").glob("*.json"))
+    if extra_files:
+        print(f"Cases from tests/cases.json and {len(extra_files)} file(s) in tests/cases.d\n")
     rules = collect.Rules(cfg)
     now = datetime.now(timezone.utc)
     failures = 0

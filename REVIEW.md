@@ -44,7 +44,8 @@ repo is public, so never add non-public City information.
    ask again):
    - Check out the branch and `git merge origin/main`. Never rebase or force-push.
    - Fix a conflict yourself only when both sides just **added** separate entries in the same place,
-     such as new tests at the end of a list in `tests/cases.json`: keep every entry from both sides,
+     such as new tests at the end of a list in `tests/cases.json` (older PRs, from before the
+     `tests/cases.d/` folder): keep every entry from both sides,
      change nothing else, and make sure the file is still valid JSON. If the conflict is in code
      (`scripts/`, `site/`) or the two sides disagree, don't guess: `git merge --abort` and report it.
    - `python3 scripts/check.py` must pass in full.
@@ -96,8 +97,10 @@ repo is public, so never add non-public City information.
 - Only **additions to lists in `config.json`**: exclude `title_terms`, `url_terms`,
   `official_paperwork_terms`, `cincinnati_anchors`, `other_municipalities`, `far_places`,
   `local_terms`, `source_aliases`, `downweight_terms`, or a group's `terms`.
-- Each fix comes with **a new test in `tests/cases.json`** built from the real headline. It must
-  fail before the fix and pass after.
+- Each fix comes with **a new test** built from the real headline. It must fail before the fix and
+  pass after. Put it in a new file in `tests/cases.d/` named for the day and the fix (e.g.
+  `2026-12-22-i75-car-fire.json`; see the README there), not in `tests/cases.json`: one file per fix
+  means open pull requests never conflict with each other. Never move or edit existing tests.
 - `python3 scripts/check.py` passes in full.
 - At most **3 small fixes per day**, in **one commit and one push** (two pushes within a few
   minutes make GitHub Pages refuse the second deploy).
