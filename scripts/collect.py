@@ -993,10 +993,19 @@ def cluster(items):
         it["_tok"] = tokens(it["title"])
         # Compare with each headline already in a group, not the group's pooled words: a pool grows
         # with every join until it matches unrelated stories ("shooting", "arrested", "election").
-        home = next((c for c in clusters if any(same_story(it["_tok"], x["_tok"]) for x in c["items"])), None)
+        homes = [c for c in clusters if any(same_story(it["_tok"], x["_tok"]) for x in c["items"])]
+        home = homes[0] if homes else None
         if home is None:
             clusters.append({"items": [it], "_tok": set(it["_tok"])})
         else:
+            # A headline that directly matches an article in two groups bridges them (Dec 23: Ohio
+            # Capital Journal's "Split Ohio Supreme Court overhauls home rule precedent in city tobacco
+            # ban case" matched both WSYX's tobacco-ban story and Ideastream's "home rule" story, but
+            # joined only the first, so one ruling showed as two City Hall entries).
+            for other in homes[1:]:
+                home["items"].extend(other["items"])
+                home["_tok"] |= other["_tok"]
+                clusters.remove(other)
             # Skip exact duplicates (same outlet re-listing the same headline/link).
             if any(x["link"] == it["link"] or (x["outlet"] == it["outlet"] and x["title"] == it["title"]) for x in home["items"]):
                 continue

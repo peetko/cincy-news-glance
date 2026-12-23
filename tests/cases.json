@@ -3232,6 +3232,93 @@
      6
     ]
    ]
+  },
+  {
+   "note": "Dec 23, 2026: one Ohio Supreme Court home rule ruling (the Columbus flavored-tobacco case) showed as two City Hall entries. Ohio Capital Journal's 'Split Ohio Supreme Court overhauls home rule precedent in city tobacco ban case' (3) matched both WSYX's tobacco-ban story (0) and Ideastream's 'home rule' story (1), but joined only the first group it found. A headline that directly matches an article in two groups now joins them. Guards: the Zayas swearing-in (4) and the Singh death-sentence ruling (5) are other Ohio Supreme Court stories and stay apart.",
+   "items": [
+    {
+     "title": "What today's Ohio Supreme Court ruling means for the flavored tobacco ban in Columbus",
+     "summary": "",
+     "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOQ0hUMXE0NE9FSjF6c3ItZ1YtT2VKWVBxX2NtZm4wMjY5QWhNdW1wMW93SlpSVl9lWGJidm1JQUhQX0twWEVWZjFaSmhoeGxOWnFhanBTT2didWJ6RmpsR0dMYVhybmZVSGsya1A5eEZKdHNVZHNzQW5XRzVXajFaUmp0TG5VaFJvSDg1MGNrZ2NZaDVucjBjaUpBcHFuVk84c3dLam5sQThfelZCYkR4ZWZSVTIwb092c2MtQlR2dWQzWG5jV25LdFBselBfdzhMUld5WjRpX3JaZ0V2eG9HZE1WanlQVUZadWVpVkZSLXhOaC03bXhicU9zMlZaNXBj?oc=5",
+     "outlet": "WSYX",
+     "first_seen": "2026-12-21T21:32:40+00:00"
+    },
+    {
+     "title": "Divided Ohio Supreme Court throws out longstanding 'home rule' test",
+     "summary": "",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZThRUU1GTm1rdTNZczNERzZEVE9NTktOVlEtSkttZGNiY05fdlNPa2xvZ01qRWdmdXR1c0FIX1Q1THhqZTdWU0xZRUttNWNKbDBIZzJCTmVJUHd5Ykhkc0J4blAzV2VqbnI2SFc1YzFLNURJUHVWck1wNUQxMlFHd1V4V04tWEdkYkhyWUtZV1NDNVdDVzI3Y2FRVjFUUlJ5cGVTMDlB?oc=5",
+     "outlet": "Ideastream",
+     "first_seen": "2026-12-21T22:06:00+00:00"
+    },
+    {
+     "title": "Ohio Supreme Court ruling raises questions about home rule",
+     "summary": "",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTHF6dTRWMVpzXzV2MWFDQ0RESm1wTXFfZDN1RnExMDlEck1QcUhjZHZWR1QyWEttaGpHZWU1b3U3UzBPV2xUb2E5Nkt5Z1V2b2lEUTFWeUluQ0c0X3c2RjZQWFBXWHZ4TjQ4MVVJWjNRVnhQUlpMdl8wamFqUkFHc1h3?oc=5",
+     "outlet": "AOL.com",
+     "first_seen": "2026-12-22T00:30:00+00:00"
+    },
+    {
+     "title": "Split Ohio Supreme Court overhauls home rule precedent in city tobacco ban case",
+     "summary": "A split 4-3 Ohio Supreme Court on Monday overhauled decades of precedent on the interpretation of home rule in Ohio, centered on a case over a local flavored tobacco ban. An ordinance passed in 2022 by the city of Columbus included a ban on the same of flavored tobacco within the",
+     "link": "https://ohiocapitaljournal.com/2026/12/23/split-ohio-supreme-court-overhauls-home-rule-precedent-in-city-tobacco-ban-case/",
+     "outlet": "Ohio Capital Journal",
+     "first_seen": "2026-12-23T09:00:29+00:00"
+    },
+    {
+     "title": "'Truly a moment for all of us': Marilyn Zayas sworn in as first Latina elected to Ohio Supreme Court",
+     "summary": "History was made in Sharonville on Monday as Appeals court judge Marilyn Zayas was sworn in as Ohio's newest Supreme Court justice, becoming the first Latina elected to the state's highest court.",
+     "link": "https://www.wcpo.com/news/local-news/truly-a-moment-for-all-of-us-marilyn-zayas-sworn-in-as-first-latina-elected-to-ohio-supreme-court",
+     "outlet": "WCPO",
+     "first_seen": "2026-12-22T11:24:06+00:00"
+    },
+    {
+     "title": "Ohio Supreme Court upholds death sentences for Gurpreet Singh, convicted of killing West Chester family",
+     "summary": "Gurpreet Singh was sentenced to death in May 2024 after a three-judge panel convicted him of murdering his wife, her parents and her aunt inside the family's West Chester apartment in April 2019.",
+     "link": "https://www.wcpo.com/news/local-news/ohio-supreme-court-upholds-death-sentences-for-gurpreet-singh-convicted-of-killing-west-chester-family",
+     "outlet": "WCPO",
+     "first_seen": "2026-12-20T23:48:52+00:00"
+    }
+   ],
+   "together": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "apart": [
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ]
+   ]
   }
  ],
  "misdated": [
