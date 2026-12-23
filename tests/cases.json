@@ -3234,6 +3234,108 @@
    ]
   },
   {
+   "note": "Dec 15, 2026: FOX19's 'Police seek man suspected of stealing donation box for fallen police officer' (a Clay Township officer's fund) joined the three reports of a donation jar stolen for a baby needing a liver transplant (Mason County, Ky.) and titled that entry in Biggest. They shared only 'man', 'police', 'stealing' and 'donation': theft words are crime vocabulary and never prove one story. Guard: the three liver-transplant reports stay together.",
+   "items": [
+    {
+     "title": "Police seek man suspected of stealing donation box for fallen police officer",
+     "summary": "Police are looking for a suspect that stole a donation box benefitting a fallen Clay Township police officer.",
+     "link": "https://www.fox19.com/2026/12/14/police-seek-man-suspected-stealing-donation-box-fallen-police-officer/",
+     "outlet": "FOX19",
+     "first_seen": "2026-12-14T23:15:47+00:00"
+    },
+    {
+     "title": "Man wanted after donations for 8-month-old needing liver transplant stolen",
+     "summary": "An arrest warrant is out for a man accused of stealing money that was going to an 8-month-old in need of a liver transplant.",
+     "link": "https://www.fox19.com/2026/12/14/man-wanted-after-donations-8-month-old-needing-liver-transplant-stolen/",
+     "outlet": "FOX19",
+     "first_seen": "2026-12-14T18:51:26+00:00"
+    },
+    {
+     "title": "Sheriff: 22-year-old man wanted after stealing donation jar for child needing liver transplant in NKY",
+     "summary": "The Mason County Sheriff's Office is searching for a 22-year-old man who stole a donation jar that was raising money for a child who needs a liver transplant in Northern Kentucky.",
+     "link": "https://www.wcpo.com/news/northern-kentucky/sheriff-22-year-old-man-wanted-after-stealing-donation-jar-for-child-needing-liver-transplant-in-nky",
+     "outlet": "WCPO",
+     "first_seen": "2026-12-14T19:58:35+00:00"
+    },
+    {
+     "title": "Kentucky police search for man accused of stealing donation jar meant to help sick baby",
+     "summary": "Police in northern Kentucky are searching for a man accused of stealing a donation jar set up to help a baby in need of a liver transplant.",
+     "link": "https://www.wlwt.com/article/police-search-for-man-accused-of-stealing-donation-jar-for-sick-baby/74700549",
+     "outlet": "WLWT",
+     "first_seen": "2026-12-14T22:53:00+00:00"
+    }
+   ],
+   "together": [
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "apart": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ]
+   ]
+  },
+  {
+   "note": "Guard for the Dec 15 theft-words rule: 'stolen' still counts when it describes the thing taken. Nov 24, 2026: FOX19's, WLWT's and Local 12's reports of one Fairfield Township joyride in a car stolen from a dealership stay one story.",
+   "items": [
+    {
+     "title": "10-year-old, two teens arrested after vehicle stolen from dealership: Police",
+     "summary": "The case remains under investigation",
+     "link": "https://www.fox19.com/2026/11/24/10-year-old-two-teens-arrested-after-vehicle-stolen-dealership-police/",
+     "outlet": "FOX19",
+     "first_seen": "2026-11-24T11:52:36+00:00"
+    },
+    {
+     "title": "Police: 3 juveniles arrested, stolen vehicle recovered in Fairfield Twp. following tips from public",
+     "summary": "Three juveniles have been arrested, and a stolen vehicle has been recovered after police received a report of \"suspicious activity\" from the public in Fairfield Township.",
+     "link": "https://www.wlwt.com/article/fairfield-township-juveniles-arrested-stolen-vehicle-dealership/74517846",
+     "outlet": "WLWT",
+     "first_seen": "2026-11-24T12:12:00+00:00"
+    },
+    {
+     "title": "3 juveniles arrested, stolen dealership car recovered after report of suspicious activity",
+     "summary": "3 juveniles arrested, stolen dealership car recovered after report of suspicious activity",
+     "link": "https://local12.com/news/local/fairfield-township-police-recover-stolen-kia-optima-after-public-tips-identify-three-juveniles-cincinnati-vehicle-taken-from-hamilton-dealership-investigation-continues-charges-under-review-all-suspects",
+     "outlet": "Local 12",
+     "first_seen": "2026-11-24T12:47:29+00:00"
+    }
+   ],
+   "together": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "apart": []
+  },
+  {
    "note": "Dec 23, 2026: one Ohio Supreme Court home rule ruling (the Columbus flavored-tobacco case) showed as two City Hall entries. Ohio Capital Journal's 'Split Ohio Supreme Court overhauls home rule precedent in city tobacco ban case' (3) matched both WSYX's tobacco-ban story (0) and Ideastream's 'home rule' story (1), but joined only the first group it found. A headline that directly matches an article in two groups now joins them. Guards: the Zayas swearing-in (4) and the Singh death-sentence ruling (5) are other Ohio Supreme Court stories and stay apart.",
    "items": [
     {

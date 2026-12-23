@@ -482,7 +482,8 @@ judge court prison jail probation learn officer rescue rescued rescuing
 accused accuse accusing alleged allegedly
 sexual sexually
 gunshot wound
-serious seriously""".split())
+serious seriously
+steal stealing theft thief thieve""".split())
 # Nov 6: "missing" and "sheriff" chained a missing Lockland girl, a missing Texas teen and a change
 # to Sheriff patrols in Whitewater Township into one story.
 # Nov 11: court words ("convicted… learn sentences") joined Adams County corrections officers with a
@@ -495,6 +496,11 @@ serious seriously""".split())
 # then showed Fairfield as its place and lost its City Hall label.
 # Nov 30: "left seriously" (hurt/injured) joined WCPO's Walnut Hills shooting on McMillan Avenue with its
 # Middletown two-vehicle crash: "Person left seriously hurt after shooting" / "Two left seriously injured after crash".
+# Dec 15: "stealing" (plus "donation") joined FOX19's "Police seek man suspected of stealing donation box for fallen
+# police officer" with three reports of a donation jar stolen for a baby needing a liver transplant, and the
+# fallen-officer headline titled the entry. Theft words are crime vocabulary like "shooting". Not "stolen": in
+# "stolen dealership car" it describes the thing taken, and it is what tied Nov 24's three reports of one Fairfield
+# Township joyride ("3 juveniles arrested, stolen dealership car recovered…" / "…vehicle stolen from dealership").
 # ("assaulted" and "sex" stay distinctive: "officers assaulted" and "sex offender" name one story.)
 
 # Same idea for road and traffic coverage (Nov 11: "traffic", "drivers", "detour", "work" joined the
