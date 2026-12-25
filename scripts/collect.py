@@ -806,10 +806,60 @@ def _highways(it):
     return {m.group(1) for m in HIGHWAY_TEXT.finditer(text)}
 
 
+# A person's full name in a summary ("Gary Reece", "Domonic Davis"): two capitalized words in a row. Follow-up
+# stories about a victim often share nothing else (Dec 25: FOX19's "'I can't get him back': Mother spends Christmas
+# Eve mourning son killed in Roselawn" and Local 12's "'Over a game': Mother speaks after shooting in Roselawn leaves
+# 1 dead, 2 charged" showed as two entries; both summaries name Gary Reece).
+FULL_NAME = re.compile(r"(?<![A-Za-z'’.])([A-Z][a-z]+(?:-[A-Z][a-z]+)?)\s+([A-Z][a-z]+(?:-[A-Z][a-z]+)?)(?![A-Za-z])")
+# Capitalized words that aren't part of a person's name.
+NOT_NAME_WORDS = {"the", "a", "an", "this", "that", "these", "those", "his", "her", "their", "our", "its", "one", "two",
+                  "three", "four", "five", "monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday",
+                  "january", "february", "march", "april", "may", "june", "july", "august", "september", "october",
+                  "november", "december", "jan", "feb", "aug", "sept", "oct", "nov", "dec", "christmas", "eve", "new",
+                  "year", "years", "thanksgiving", "easter", "halloween", "day", "north", "south", "east", "west",
+                  "northern", "southern", "eastern", "western", "street", "avenue", "road", "drive", "lane", "park",
+                  "police", "fire", "sheriff", "county", "township", "department", "office", "court", "hospital",
+                  "university", "college", "school", "center", "church", "state", "federal", "united", "states",
+                  "american", "national", "news", "said", "says", "according", "after", "before", "when", "while",
+                  "if", "in", "on", "at", "of", "for", "with", "and", "but", "or", "as", "by", "from", "to"}
+# A name right after a title is an official, spokesperson or professional who speaks in many different stories a day
+# ("Capt. Danita Pettis told WCPO", "Prosecutor Connie Pillich said"): it never ties two stories.
+NAME_TITLE_BEFORE = re.compile(r"(?:\b(?:Capt|Captain|Lt|Lieutenant|Sgt|Sergeant|Officer|Detective|Det|Chief|Sheriff|"
+                               r"Deputy|Prosecutor|Judge|Coroner|Mayor|Councilmember|Councilman|Councilwoman|"
+                               r"Commissioner|Rep|Sen|Gov|Governor|Senator|Representative|Dr|Doctor|Coach|Pastor|Rev|"
+                               r"Director|Superintendent|President|Spokesperson|Spokesman|Spokeswoman|Attorney|"
+                               r"Lawyer|Manager|Officials?|Councilmembers?)\.?\s*,?\s*)$", re.I)
+
+
+def _people(it):
+    """Full names of people a summary mentions ("gary reece"), minus places, officials and anyone named with a title."""
+    summary = DATELINE.sub("", (it.get("summary") or "")[:240])
+    out = set()
+    for m in FULL_NAME.finditer(summary):
+        first, last = m.group(1), m.group(2)
+        words = {first.lower(), last.lower()}
+        if words & NOT_NAME_WORDS or words & GENERIC_NAMES:
+            continue
+        if any(tokens(w) & (place_words() | official_words()) for w in (first, last)):
+            continue
+        if last.lower() in STREET_TYPES:
+            continue
+        if NAME_TITLE_BEFORE.search(summary[:m.start()]):
+            continue
+        out.add(f"{first.lower()} {last.lower()}")
+    return out
+
+
+def _names_person(it, name):
+    """Does an article name this person anywhere: headline, summary or web address ("...-gary-reece-...")?"""
+    text = re.sub(r"[^a-z]+", " ", f"{it['title']} {(it.get('summary') or '')[:240]}".lower())
+    return f" {name} " in f" {text} " or f" {name} " in f" {_slug_text(it.get('link'))} "
+
+
 def _profile(it):
     text = f"{it['title']} {(it.get('summary') or '')[:240]} {_slug_text(it.get('link'))}"
     seq = _content_words(it["title"]) + ["|"] + _content_words(_slug_text(it.get("link")))
-    return {"rich": tokens(text), "proper": _proper_words(it["title"]), "streets": _streets(it),
+    return {"rich": tokens(text), "proper": _proper_words(it["title"]), "streets": _streets(it), "people": _people(it),
             "highways": _highways(it), "roles": _city_roles(it["title"]),
             "headline": tokens(f"{it['title']} {_slug_text(it.get('link'))}"),
             "bigrams": {(a, b) for a, b in zip(seq, seq[1:])
@@ -837,7 +887,7 @@ def _merge_related(clusters, window_hours=18):
             if "_prof" not in it:
                 it["_prof"] = _profile(it)
     n = len(clusters)
-    df, bdf, sdf, hdf, hwdf = {}, {}, {}, {}, {}
+    df, bdf, sdf, hdf, hwdf, pdf = {}, {}, {}, {}, {}, {}
     for c in clusters:
         for t in set().union(*(it["_prof"]["headline"] for it in c["items"])):
             hdf[t] = hdf.get(t, 0) + 1
@@ -849,6 +899,8 @@ def _merge_related(clusters, window_hours=18):
             sdf[s] = sdf.get(s, 0) + 1
         for h in set().union(*(it["_prof"]["highways"] for it in c["items"])):
             hwdf[h] = hwdf.get(h, 0) + 1
+        for p in set().union(*(it["_prof"]["people"] for it in c["items"])):
+            pdf[p] = pdf.get(p, 0) + 1
     idf = {t: math.log((n + 1) / (k + 0.5)) for t, k in df.items()}
     stock = stock_phrases()
     window = window_hours * 3600
@@ -943,6 +995,17 @@ def _merge_related(clusters, window_hours=18):
             gx, gy = _named_places(x), _named_places(y)
             if not (gx and gy and not gx & gy):
                 return True
+        # The same person, named in full, in both articles on the same day (Dec 25: a Roselawn shooting victim's
+        # mother in FOX19's and Local 12's follow-ups, both naming Gary Reece; and Domonic Davis, the boy killed at a
+        # West End park in 2023, in FOX19's and WLWT's birthday stories). One article names the person in its
+        # summary and the other anywhere (headline, summary or web address). The name must be rare today (in at most
+        # 3 of today's first-pass groups), not an official's or anyone named with a title (a police spokesperson or
+        # the prosecutor is in many different stories a day), and both articles must name the same neighborhood or
+        # town: a famous name alone ("Joe Burrow") is in several different stories a day.
+        people = {p for p in (px["people"] & py["people"]) | {p for p in px["people"] if _names_person(y, p)}
+                  | {p for p in py["people"] if _names_person(x, p)} if pdf.get(p, 0) <= 3}
+        if people and _named_places(x) & _named_places(y):
+            return True
         names = distinctive(px["proper"] & py["proper"] & shared)     # "Walnut Hills" alone isn't a shared name
         if names <= SCHOOL_WORDS and not (shared & place_words()):   # "Middle School" alone isn't either
             names = set()
@@ -1122,7 +1185,9 @@ def place_check(titles, summaries, rules, url_words=""):
         o_pos, o_hit = earliest(rules.others_i if ci else rules.others, text)
         if a_pos is None and o_pos is None:
             continue
-        if o_pos is None or (a_pos is not None and a_pos <= o_pos):
+        # Where a City name and another place start at the same word, the longer name is the one meant (Dec 25:
+        # "In Pendleton County, Kentucky…" read as Pendleton, the Cincinnati neighborhood).
+        if o_pos is None or (a_pos is not None and (a_pos < o_pos or (a_pos == o_pos and len(a_hit) >= len(o_hit)))):
             return "yes", a_hit
         return "other", o_hit
     return "maybe", None
