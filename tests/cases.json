@@ -1044,6 +1044,17 @@
    "expect": {
     "kept": false
    }
+  },
+  {
+   "note": "Dec 25, 2026: WLWT's story about Pendleton County, Kentucky read as Pendleton, the Cincinnati neighborhood (place 'yes'). The longer name is the one meant.",
+   "title": "Rural Kentucky families face long drives, caregiver shortages for disability services",
+   "summary": "In Pendleton County, Kentucky, long drives and a shortage of caregivers can put essential services out of reach.",
+   "link": "https://www.wlwt.com/article/rural-kentucky-caregiver-shortages-disability-services/74783616",
+   "outlet": "WLWT",
+   "expect": {
+    "city": false,
+    "place": "other"
+   }
   }
  ],
  "same_story": [
@@ -3334,6 +3345,77 @@
     ]
    ],
    "apart": []
+  },
+  {
+   "note": "Dec 25, 2026: two follow-ups each showed as two entries. FOX19's 'I can't get him back' and Local 12's 'Over a game' are both about the Roselawn PlayStation 5 shooting (both summaries name Gary Reece); WLWT's and FOX19's birthday stories are both about Domonic Davis, killed at a West End park in 2023. The same full name plus the same neighborhood ties them. Guard: Joe Burrow's Christmas gifts and 'Will Joe Burrow play' are different stories (a famous name alone, no place, never ties two stories).",
+   "items": [
+    {
+     "title": "‘I can’t get him back’: Mother spends Christmas Eve mourning son killed in Roselawn",
+     "summary": "Ebony Collins is mourning her son, Gary Reece, who was killed in a Roselawn argument over a PlayStation 5. Two men are accused in his death.",
+     "link": "https://www.fox19.com/2026/12/24/i-cant-get-him-back-mother-spends-christmas-eve-mourning-son-killed-roselawn/",
+     "outlet": "FOX19",
+     "first_seen": "2026-12-24T23:34:19+00:00"
+    },
+    {
+     "title": "'Over a game': Mother speaks after shooting in Roselawn leaves 1 dead, 2 charged",
+     "summary": "A shooting in Roselawn that killed 24-year-old Gary Reece allegedly began over a PS5 dispute. Two injured brothers now face murder charges as a witness and their mother describe chaos and a self-defense claim.",
+     "link": "https://local12.com/news/local/over-a-game-mother-speaks-after-shooting-leaves-1-dead-2-charged-roselawn-fatal-homicide-playstation-gaming-console-brothers-dispute",
+     "outlet": "Local 12",
+     "first_seen": "2026-12-25T02:10:04+00:00"
+    },
+    {
+     "title": "Gunned down 11-year-old's Christmas Eve birthday celebrated while family waits for justice",
+     "summary": "No arrests have been made in the shooting of Domonic Davis and other children near a West End playground in 2023.",
+     "link": "https://www.wlwt.com/article/gunned-down-11-year-olds-christmas-eve-birthday-celebrated-while-family-waits-for-justice/74792569",
+     "outlet": "WLWT",
+     "first_seen": "2026-12-25T04:19:00+00:00"
+    },
+    {
+     "title": "Family remembers boy killed in West End park on what would have been his 15th birthday",
+     "summary": "Domonic Davis’ family remembered him on what would have been his 15th birthday and continues to hope for justice in his 2023 killing at a West End park.",
+     "link": "https://www.fox19.com/2026/12/25/family-remembers-boy-killed-west-end-park-what-would-have-been-his-15th-birthday/",
+     "outlet": "FOX19",
+     "first_seen": "2026-12-25T04:53:08+00:00"
+    },
+    {
+     "title": "Joe Burrow keeps Christmas gift tradition going with unique presents for O-line",
+     "summary": "Joe Burrow is known for his unique Christmas gifts for his offensive line, and this year is no different.",
+     "link": "https://www.wlwt.com/article/joe-burrow-christmas-gift-offensive-line-geode-crystals/74791187",
+     "outlet": "WLWT",
+     "first_seen": "2026-12-24T18:38:00+00:00"
+    },
+    {
+     "title": "Will Joe Burrow play in Bengals vs. Colts? Here's what Zac Taylor said",
+     "summary": "",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRDhzekl2UjZpWllvZEY3MWpJR1lRQnc0cmRkeXV1RmlVMEs4TVkycFk2Vl93bkpiYnJwZzI3Y0dLUmpuX1NxU1BGZWlHbm9fa0RVWWNVeUZ2SWRyVTVhNHdWc0ctVzRXQmkxVzlZRnJ1YXRyRS1XWm5aT0VjQmg5X3EwTW1Lc2dMNUpKOUNTU3NEQUlkbDduMVJYUmJoS28zSlhhclNtSW9SZ3FERnVCTXNnTHQ?oc=5",
+     "outlet": "Enquirer",
+     "first_seen": "2026-12-24T18:32:00+00:00"
+    }
+   ],
+   "together": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "apart": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     4,
+     5
+    ]
+   ]
   }
  ],
  "misdated": [
