@@ -1,0 +1,2243 @@
+{
+ "generated_at": "2026-12-26T02:58:16.600730+00:00",
+ "site_version": "39c2c5b4c8d0",
+ "weather": {
+  "ok": true,
+  "date": "2026-12-25",
+  "high": 37,
+  "low": 31,
+  "climate": {
+   "ok": true,
+   "date": "2026-12-25",
+   "normal_high": 41,
+   "normal_low": 26,
+   "record_high": 69,
+   "record_high_years": [
+    "2021"
+   ],
+   "record_low": -12,
+   "record_low_years": [
+    "1983"
+   ],
+   "since": "1872"
+  },
+  "as_of": "2026-12-26T02:58:16.600730+00:00",
+  "temp": 34,
+  "short": "Clear",
+  "is_day": false,
+  "change": {
+   "text": "Warming up \u2014 50\u00b0 by 3 PM tomorrow",
+   "level": "notable",
+   "kind": "temp",
+   "at": "2026-12-26T15:00:00-05:00",
+   "details": [
+    "Partly sunny, with a high near 50.",
+    "Southwest wind 7 to 13 mph."
+   ]
+  },
+  "alerts": []
+ },
+ "meetings": {
+  "ok": false,
+  "day": null,
+  "is_today": null,
+  "meetings": null
+ },
+ "games": [
+  {
+   "team": "Bengals",
+   "stadium": "paycor",
+   "colors": [
+    "#FB4F14",
+    "#000000"
+   ],
+   "home": false,
+   "opponent": "Colts",
+   "start": "2026-12-26T21:30Z",
+   "state": "pre",
+   "detail": "12/26 - 4:30 PM EST",
+   "score": null,
+   "result": null,
+   "odds": {
+    "provider": "DraftKings",
+    "details": "CIN -8.5",
+    "spread": 8.5,
+    "over_under": 53.5,
+    "favorite": "us",
+    "moneyline": [
+     -435,
+     341
+    ]
+   }
+  }
+ ],
+ "timer_token_expires": "2027-03-31",
+ "pending_cases": 0,
+ "developing": null,
+ "lead": {
+  "city": "reggie-williams-played-in-two-super-bowls-then-served-on-the",
+  "general": "five-displaced-after-christmas-day-fire-spreads-to-two-homes",
+  "why": {
+   "city": "highest score",
+   "general": "same lead as last run"
+  }
+ },
+ "counts": {
+  "stories": 25,
+  "city": 1,
+  "city_national": 0
+ },
+ "stories": [
+  {
+   "id": "five-displaced-after-christmas-day-fire-spreads-to-two-homes",
+   "title": "Five displaced after Christmas Day fire spreads to two homes in Loveland",
+   "link": "https://www.wlwt.com/article/five-people-displaced-after-overnight-fire-spreads-to-two-homes-in-loveland/74793632",
+   "outlet": "WLWT",
+   "summary": "Two families displaced after overnight fire spreads to multiple homes in Loveland",
+   "outlets": [
+    "Enquirer",
+    "FOX19",
+    "Local 12",
+    "WLWT"
+   ],
+   "links": {
+    "Enquirer": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVFlrY1lzaGt0Z2ItTTRMQ096UU9ib1FPR09ORG5kNGItbEF4cWI4RGgxUVk2LUVtbzU2dmdZRlVzQ053N05iOXhKN3hDTDZHOVBVYVNlUTlzSnRMQzNUTFFfMTNwbng5d2lPTEJpdjV1b1BPcUwtMlpoNFc5R2I5RlRDM0I1d2FWTEhoaEFtTHN5cG0zRVVneU12SW8yN2tXQVhxa3lVbXdPNTVmVDZSdVVsdV8zeTBWalFZU0NWNkFvZw?oc=5",
+    "FOX19": "https://www.fox19.com/2026/12/25/firefighters-called-nky-house-fire-christmas-morning/",
+    "Local 12": "https://local12.com/news/local/crews-respond-to-house-fire-in-northern-kentucky",
+    "WLWT": "https://www.wlwt.com/article/five-people-displaced-after-overnight-fire-spreads-to-two-homes-in-loveland/74793632"
+   },
+   "outlet_count": 4,
+   "first_seen": "2026-12-23T03:21:16+00:00",
+   "updated": "2026-12-25T22:08:00+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "other",
+   "is_big": true,
+   "is_new": false,
+   "developing": false,
+   "score": 4.911,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "other",
+    "place_evidence": "Loveland",
+    "local": true,
+    "ohio": false,
+    "breaking_word": "fire",
+    "newsrooms_for_alert": [
+     "Enquirer",
+     "FOX19",
+     "Local 12",
+     "WLWT"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "FOX19",
+      "Gas-fed fire destroys 2 Loveland homes early Christmas morning"
+     ],
+     [
+      "Enquirer",
+      "Gas-fed fire destroys 2 Loveland homes early Christmas morning"
+     ],
+     [
+      "Local 12",
+      "'Going to be okay. We're alive': Christmas morning fire destroys two homes in Loveland"
+     ],
+     [
+      "WLWT",
+      "Five displaced after Christmas Day fire spreads to two homes in Loveland"
+     ],
+     [
+      "FOX19",
+      "Firefighters battle NKY house fire on Christmas morning"
+     ],
+     [
+      "Local 12",
+      "Crews respond to house fire in Northern Kentucky"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "here-s-a-look-at-how-much-your-property-tax-bill-could-jump",
+   "title": "Here's a look at how much your property tax bill could jump in Hamilton, Butler counties",
+   "link": "https://local12.com/news/local/here-look-how-much-your-property-tax-bill-could-jump-hamilton-butler-counties-bills-taxes-taxpayers-cincinnati-public-schools-auditor-prices-pricing-costs",
+   "outlet": "Local 12",
+   "summary": "Property owners in counties that recently completed a three-year property value update are about to get another piece of mail that could bring sticker shock: updated property tax bills reflecting new assessed values.",
+   "outlets": [
+    "Local 12"
+   ],
+   "links": {
+    "Local 12": "https://local12.com/news/local/here-look-how-much-your-property-tax-bill-could-jump-hamilton-butler-counties-bills-taxes-taxpayers-cincinnati-public-schools-auditor-prices-pricing-costs"
+   },
+   "outlet_count": 1,
+   "first_seen": "2026-12-26T02:21:21+00:00",
+   "updated": "2026-12-26T02:21:21+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "other",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 3.159,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "other",
+    "place_evidence": "Hamilton",
+    "local": true,
+    "ohio": false,
+    "breaking_word": null,
+    "newsrooms_for_alert": [
+     "Local 12"
+    ],
+    "remembered": false,
+    "downweighted": false,
+    "versions": [
+     [
+      "Local 12",
+      "Here's a look at how much your property tax bill could jump in Hamilton, Butler counties"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "fire-devastates-home-in-northern-kentucky-no-injuries-report",
+   "title": "Fire devastates home in Northern Kentucky; no injuries reported",
+   "link": "https://local12.com/news/local/fire-devastates-home-northern-kentucky-no-injuries-reported-cause-damage-damages-gavin-lane-burlington-firefighters-christmas-cincinnati",
+   "outlet": "Local 12",
+   "summary": "A home in Northern Kentucky was devastated by a fire on Christmas. The home is located at 7412 Gavin Lane in Burlington, but is technically out of city limits.",
+   "outlets": [
+    "Local 12"
+   ],
+   "links": {
+    "Local 12": "https://local12.com/news/local/fire-devastates-home-northern-kentucky-no-injuries-reported-cause-damage-damages-gavin-lane-burlington-firefighters-christmas-cincinnati"
+   },
+   "outlet_count": 1,
+   "first_seen": "2026-12-26T01:57:58+00:00",
+   "updated": "2026-12-26T01:57:58+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "other",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 2.96,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "other",
+    "place_evidence": "Burlington",
+    "local": true,
+    "ohio": false,
+    "breaking_word": "Fire",
+    "newsrooms_for_alert": [
+     "Local 12"
+    ],
+    "remembered": false,
+    "downweighted": false,
+    "versions": [
+     [
+      "Local 12",
+      "Fire devastates home in Northern Kentucky; no injuries reported"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "trade-unwanted-christmas-gifts-and-adopt-a-pet-at-tri-state",
+   "title": "Trade unwanted Christmas gifts and adopt a pet at Tri-State shelter",
+   "link": "https://local12.com/news/local/trade-unwanted-christmas-gifts-adopt-a-pet-batavia-cincinnati-ohio-shelter-league-animal-welfare-animals-dogs-cats-pets-donations-nonprofit",
+   "outlet": "Local 12",
+   "summary": "If you\u2019re having second thoughts about a Christmas gift, a Batavia animal shelter is offering a different kind of exchange this weekend: trade in an unwanted present and take home a dog or cat.",
+   "outlets": [
+    "Local 12"
+   ],
+   "links": {
+    "Local 12": "https://local12.com/news/local/trade-unwanted-christmas-gifts-adopt-a-pet-batavia-cincinnati-ohio-shelter-league-animal-welfare-animals-dogs-cats-pets-donations-nonprofit"
+   },
+   "outlet_count": 1,
+   "first_seen": "2026-12-26T00:52:47+00:00",
+   "updated": "2026-12-26T00:52:47+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "other",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 2.47,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "other",
+    "place_evidence": "Batavia",
+    "local": true,
+    "ohio": false,
+    "breaking_word": null,
+    "newsrooms_for_alert": [
+     "Local 12"
+    ],
+    "remembered": false,
+    "downweighted": false,
+    "versions": [
+     [
+      "Local 12",
+      "Trade unwanted Christmas gifts and adopt a pet at Tri-State shelter"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "travelers-arrive-at-cvg-as-tri-state-families-gather-for-chr",
+   "title": "Travelers arrive at CVG as Tri-State families gather for Christmas festivities",
+   "link": "https://local12.com/news/local/travelers-arrive-cvg-families-gather-christmas-festivities-holiday-holidays-flights-flying-travel-cincinnati-northern-kentucky-aiport-hebron-kentucky-tradition-new-years-eve",
+   "outlet": "Local 12",
+   "summary": "As many families across the Tri-State settled in for Christmas dinner, a steady stream of travelers was still arriving and departing at Cincinnati/Northern Kentucky International Airport.",
+   "outlets": [
+    "Local 12"
+   ],
+   "links": {
+    "Local 12": "https://local12.com/news/local/travelers-arrive-cvg-families-gather-christmas-festivities-holiday-holidays-flights-flying-travel-cincinnati-northern-kentucky-aiport-hebron-kentucky-tradition-new-years-eve"
+   },
+   "outlet_count": 1,
+   "first_seen": "2026-12-26T00:31:47+00:00",
+   "updated": "2026-12-26T00:31:47+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "yes",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 2.33,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "yes",
+    "place_evidence": "Cincinnati",
+    "local": true,
+    "ohio": false,
+    "breaking_word": null,
+    "newsrooms_for_alert": [
+     "Local 12"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "Local 12",
+      "Travelers arrive at CVG as Tri-State families gather for Christmas festivities"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "oak-hills-preschool-aide-in-need-of-kidney-to-receive-christ",
+   "title": "Oak Hills preschool aide in need of kidney to receive Christmas gift of a lifetime from coworker",
+   "link": "https://www.wlwt.com/article/oak-hills-preschool-kidney-transplant-erskine-miller/74794680",
+   "outlet": "WLWT",
+   "summary": "What started out as two coworkers becoming friends has turned into both of them sharing a bond that will last a lifetime.",
+   "outlets": [
+    "WLWT"
+   ],
+   "links": {
+    "WLWT": "https://www.wlwt.com/article/oak-hills-preschool-kidney-transplant-erskine-miller/74794680"
+   },
+   "outlet_count": 1,
+   "first_seen": "2026-12-25T23:19:00+00:00",
+   "updated": "2026-12-25T23:19:00+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "maybe",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 1.903,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "maybe",
+    "place_evidence": null,
+    "local": true,
+    "ohio": false,
+    "breaking_word": null,
+    "newsrooms_for_alert": [
+     "WLWT"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "WLWT",
+      "Oak Hills preschool aide in need of kidney to receive Christmas gift of a lifetime from coworker"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "santa-grinch-and-bumble-team-up-with-norwood-police-to-deliv",
+   "title": "Santa, Grinch and Bumble team up with Norwood police to deliver Christmas presents",
+   "link": "https://www.wlwt.com/article/santa-grinch-bumble-norwood-police-deliver-christmas-presents/74794560",
+   "outlet": "WLWT",
+   "summary": "Santa Claus had some unlikely helpers making his Christmas Day deliveries in Norwood this year.",
+   "outlets": [
+    "WLWT"
+   ],
+   "links": {
+    "WLWT": "https://www.wlwt.com/article/santa-grinch-bumble-norwood-police-deliver-christmas-presents/74794560"
+   },
+   "outlet_count": 1,
+   "first_seen": "2026-12-25T23:12:00+00:00",
+   "updated": "2026-12-25T23:12:00+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "other",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 1.867,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "other",
+    "place_evidence": "Norwood",
+    "local": true,
+    "ohio": false,
+    "breaking_word": null,
+    "newsrooms_for_alert": [
+     "WLWT"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "WLWT",
+      "Santa, Grinch and Bumble team up with Norwood police to deliver Christmas presents"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "no-injuries-reported-after-christmas-morning-fire-in-boone-c",
+   "title": "No injuries reported after Christmas morning fire in Boone County",
+   "link": "https://www.wlwt.com/article/east-bend-road-boone-county-christmas-day-fire/74794244",
+   "outlet": "WLWT",
+   "summary": "Nobody was hurt after a fire broke out on Christmas morning in Boone County.",
+   "outlets": [
+    "WLWT"
+   ],
+   "links": {
+    "WLWT": "https://www.wlwt.com/article/east-bend-road-boone-county-christmas-day-fire/74794244"
+   },
+   "outlet_count": 1,
+   "first_seen": "2026-12-25T17:08:00+00:00",
+   "updated": "2026-12-25T23:07:00+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "other",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 1.841,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "other",
+    "place_evidence": "Boone County",
+    "local": true,
+    "ohio": false,
+    "breaking_word": "fire",
+    "newsrooms_for_alert": [
+     "WLWT"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "WLWT",
+      "No injuries reported after Christmas morning fire in Boone County"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "flight-attendant-helps-land-plane-after-co-pilot-became-inca",
+   "title": "Flight attendant helps land plane after co-pilot became incapacitated during flight",
+   "link": "https://local12.com/news/offbeat/flight-attendant-helps-land-plane-after-co-pilot-became-incapacitated-during-flight-flying-medical-emergency-united-airlines-denver-boston-air-traffic-control",
+   "outlet": "Local 12",
+   "summary": "A flight attendant stepped in to help land the plane after a co-pilot suffered a medical emergency.",
+   "outlets": [
+    "Local 12"
+   ],
+   "links": {
+    "Local 12": "https://local12.com/news/offbeat/flight-attendant-helps-land-plane-after-co-pilot-became-incapacitated-during-flight-flying-medical-emergency-united-airlines-denver-boston-air-traffic-control"
+   },
+   "outlet_count": 1,
+   "first_seen": "2026-12-25T22:58:26+00:00",
+   "updated": "2026-12-25T22:58:26+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "maybe",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 1.798,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "maybe",
+    "place_evidence": null,
+    "local": true,
+    "ohio": false,
+    "breaking_word": null,
+    "newsrooms_for_alert": [
+     "Local 12"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "Local 12",
+      "Flight attendant helps land plane after co-pilot became incapacitated during flight"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "greater-cincinnati-pub-collects-donations-for-2-kids-who-los",
+   "title": "Greater Cincinnati pub collects donations for 2 kids who lost mother in car crash",
+   "link": "https://local12.com/news/local/cincinnati-elmwood-place-pub-collects-donations-kids-who-lost-their-mother-car-crash-wreck-killed-fatal-bar-drinks-donate-donations-good-cause-toys-clothes-children-ohio",
+   "outlet": "Local 12",
+   "summary": "Christmas lights and ornaments are up inside Our Pub, but the holiday spirit is showing up in a more meaningful way: the bar is collecting money and gifts for two Tri-State children after their mother died in a car crash",
+   "outlets": [
+    "Local 12"
+   ],
+   "links": {
+    "Local 12": "https://local12.com/news/local/cincinnati-elmwood-place-pub-collects-donations-kids-who-lost-their-mother-car-crash-wreck-killed-fatal-bar-drinks-donate-donations-good-cause-toys-clothes-children-ohio"
+   },
+   "outlet_count": 1,
+   "first_seen": "2026-12-25T22:42:52+00:00",
+   "updated": "2026-12-25T22:42:52+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "yes",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 1.722,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "yes",
+    "place_evidence": "cincinnati",
+    "local": true,
+    "ohio": false,
+    "breaking_word": "crash",
+    "newsrooms_for_alert": [
+     "Local 12"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "Local 12",
+      "Greater Cincinnati pub collects donations for 2 kids who lost mother in car crash"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "christmas-traditions-bring-skaters-to-elm-street-plaza-in-ci",
+   "title": "Christmas traditions bring skaters to Elm Street Plaza in Cincinnati",
+   "link": "https://www.wlwt.com/article/christmas-traditions-skaters-elm-street-plaza-in-cincinnati/74794758",
+   "outlet": "WLWT",
+   "summary": "Many people spent Christmas downtown at the Elm Street Plaza ice rink, where clear skies and cool air made for perfect skating weather.",
+   "outlets": [
+    "WLWT"
+   ],
+   "links": {
+    "WLWT": "https://www.wlwt.com/article/christmas-traditions-skaters-elm-street-plaza-in-cincinnati/74794758"
+   },
+   "outlet_count": 1,
+   "first_seen": "2026-12-25T22:39:00+00:00",
+   "updated": "2026-12-25T22:39:00+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "yes",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 1.703,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "yes",
+    "place_evidence": "Cincinnati",
+    "local": true,
+    "ohio": false,
+    "breaking_word": null,
+    "newsrooms_for_alert": [
+     "WLWT"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "WLWT",
+      "Christmas traditions bring skaters to Elm Street Plaza in Cincinnati"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "cincinnati-park-board-approves-1-million-renovation-of-sawye",
+   "title": "Cincinnati Park Board approves $1 million renovation of Sawyer Point skating rink",
+   "link": "https://www.wlwt.com/article/cincinnati-park-board-renovation-sawyer-point-rink/74794426",
+   "outlet": "WLWT",
+   "summary": "Cincinnati Park Board Commissioners have approved plans for renovations of Riverfront Rink at Sawyer Point.",
+   "outlets": [
+    "Local 12",
+    "WLWT"
+   ],
+   "links": {
+    "Local 12": "https://local12.com/news/local/cincinnati-park-board-approves-1-million-renovation-of-sawyer-point-skating-rink",
+    "WLWT": "https://www.wlwt.com/article/cincinnati-park-board-renovation-sawyer-point-rink/74794426"
+   },
+   "outlet_count": 2,
+   "first_seen": "2026-12-24T14:00:58+00:00",
+   "updated": "2026-12-25T19:24:00+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 2.0,
+   "place": "yes",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 1.699,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [
+     {
+      "group": "Parks & Rec",
+      "term": "Park Board",
+      "where": "headline",
+      "outlet": "Local 12",
+      "points": 2.0
+     }
+    ],
+    "place": "yes",
+    "place_evidence": "Cincinnati",
+    "local": true,
+    "ohio": false,
+    "breaking_word": null,
+    "newsrooms_for_alert": [
+     "Local 12",
+     "WLWT"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "Local 12",
+      "Cincinnati Park Board approves $1 million renovation of Sawyer Point Skating Rink"
+     ],
+     [
+      "WLWT",
+      "Cincinnati Park Board approves $1 million renovation of Sawyer Point skating rink"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "uc-medical-center-staff-keep-christmas-spirit-alive-while-ca",
+   "title": "UC Medical Center staff keep Christmas spirit alive while caring for patients",
+   "link": "https://www.wlwt.com/article/uc-medical-center-christmas-patients-cincinnati/74794456",
+   "outlet": "WLWT",
+   "summary": "Nurses and first responders at UC Medical Center are caring for the community on Christmas, reflecting on what it means to be there for patients and families when they need it most.",
+   "outlets": [
+    "WLWT"
+   ],
+   "links": {
+    "WLWT": "https://www.wlwt.com/article/uc-medical-center-christmas-patients-cincinnati/74794456"
+   },
+   "outlet_count": 1,
+   "first_seen": "2026-12-25T22:38:00+00:00",
+   "updated": "2026-12-25T22:38:00+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "yes",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 1.699,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "yes",
+    "place_evidence": "cincinnati",
+    "local": true,
+    "ohio": false,
+    "breaking_word": null,
+    "newsrooms_for_alert": [
+     "WLWT"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "WLWT",
+      "UC Medical Center staff keep Christmas spirit alive while caring for patients"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "cincinnati-s-krohn-conservatory-open-christmas-day-with-live",
+   "title": "Cincinnati's Krohn Conservatory open Christmas Day with live nativity scene",
+   "link": "https://www.wlwt.com/article/cincinnatis-krohn-conservatory-open-christmas-day-nativity-scene/74794089",
+   "outlet": "WLWT",
+   "summary": "People in Greater Cincinnati looking for an interactive Christmas Day activity can find it at the Krohn Conservatory on Friday.",
+   "outlets": [
+    "WLWT"
+   ],
+   "links": {
+    "WLWT": "https://www.wlwt.com/article/cincinnatis-krohn-conservatory-open-christmas-day-nativity-scene/74794089"
+   },
+   "outlet_count": 1,
+   "first_seen": "2026-12-25T16:05:00+00:00",
+   "updated": "2026-12-25T22:11:00+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "yes",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 1.576,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "yes",
+    "place_evidence": "Cincinnati",
+    "local": true,
+    "ohio": false,
+    "breaking_word": null,
+    "newsrooms_for_alert": [
+     "WLWT"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "WLWT",
+      "Cincinnati's Krohn Conservatory open Christmas Day with live nativity scene"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "holiday-flashback-a-wlwt-christmas-special-from-the-archives",
+   "title": "Holiday flashback: A WLWT Christmas special from the archives",
+   "link": "https://www.wlwt.com/article/holiday-flashback-wlwt-christmas-special-archives-2026/74773947",
+   "outlet": "WLWT",
+   "summary": "This holiday season, we're taking you on a WLWT holiday flashback.",
+   "outlets": [
+    "WLWT"
+   ],
+   "links": {
+    "WLWT": "https://www.wlwt.com/article/holiday-flashback-wlwt-christmas-special-archives-2026/74773947"
+   },
+   "outlet_count": 1,
+   "first_seen": "2026-12-25T21:00:00+00:00",
+   "updated": "2026-12-25T21:00:00+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "maybe",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 1.294,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "maybe",
+    "place_evidence": null,
+    "local": true,
+    "ohio": false,
+    "breaking_word": null,
+    "newsrooms_for_alert": [
+     "WLWT"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "WLWT",
+      "Holiday flashback: A WLWT Christmas special from the archives"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "downtown-cincinnati-ice-rink-open-on-christmas",
+   "title": "Downtown Cincinnati ice rink open on Christmas",
+   "link": "https://local12.com/news/local/downtown-cincinnati-ice-rink-open-on-christmas",
+   "outlet": "Local 12",
+   "summary": "Those looking to get out and enjoy some ice skating this holiday season have a new spot to check out in downtown Cincinnati.",
+   "outlets": [
+    "Local 12"
+   ],
+   "links": {
+    "Local 12": "https://local12.com/news/local/downtown-cincinnati-ice-rink-open-on-christmas"
+   },
+   "outlet_count": 1,
+   "first_seen": "2026-12-25T20:15:31+00:00",
+   "updated": "2026-12-25T20:15:31+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "yes",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 1.143,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "yes",
+    "place_evidence": "Cincinnati",
+    "local": true,
+    "ohio": false,
+    "breaking_word": null,
+    "newsrooms_for_alert": [
+     "Local 12"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "Local 12",
+      "Downtown Cincinnati ice rink open on Christmas"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "what-s-open-closed-on-christmas-day",
+   "title": "What's open, closed on Christmas Day?",
+   "link": "https://www.wlwt.com/article/whats-open-closed-christmas-eve-christmas-day-2026-stores/74789929",
+   "outlet": "WLWT",
+   "summary": "Many stores will be closed on Christmas Eve and Christmas, but some will remain open or have shortened hours f you need to pickup any last minute items.",
+   "outlets": [
+    "WLWT"
+   ],
+   "links": {
+    "WLWT": "https://www.wlwt.com/article/whats-open-closed-christmas-eve-christmas-day-2026-stores/74789929"
+   },
+   "outlet_count": 1,
+   "first_seen": "2026-12-25T20:14:00+00:00",
+   "updated": "2026-12-25T20:14:00+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "maybe",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 1.139,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "maybe",
+    "place_evidence": null,
+    "local": true,
+    "ohio": false,
+    "breaking_word": "closed",
+    "newsrooms_for_alert": [
+     "WLWT"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "WLWT",
+      "What's open, closed on Christmas Day?"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "crews-respond-to-christmas-day-fire-at-vacant-building-in-co",
+   "title": "Crews respond to Christmas Day fire at vacant building in Covington",
+   "link": "https://www.wlwt.com/article/covington-fire-benton-firefighters-christmas-kentucky/74794503",
+   "outlet": "WLWT",
+   "summary": "Crews in Northern Kentucky battled a fire at a vacant building in Covington on Christmas Day.",
+   "outlets": [
+    "WLWT"
+   ],
+   "links": {
+    "WLWT": "https://www.wlwt.com/article/covington-fire-benton-firefighters-christmas-kentucky/74794503"
+   },
+   "outlet_count": 1,
+   "first_seen": "2026-12-25T19:57:00+00:00",
+   "updated": "2026-12-25T19:57:00+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "other",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 1.086,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "other",
+    "place_evidence": "Covington",
+    "local": true,
+    "ohio": false,
+    "breaking_word": "fire",
+    "newsrooms_for_alert": [
+     "WLWT"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "WLWT",
+      "Crews respond to Christmas Day fire at vacant building in Covington"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "vote-for-greater-cincinnati-high-school-athlete-of-the-week",
+   "title": "Vote for Greater Cincinnati high school athlete of the week, Dec. 25",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPME1kZXdlcEJkaEpiMU5FZGYta3N1bWNBcDh6UW5KaFBXR0JMV09MS2FBUGJrbERsakV3U3RCd3pPX1Z5eUNMZGoxdUpncEdEQjRSTUdscHA0bHFza3NBZDNScnFFVHZFQmF4TEIxTXIwX0RwZUtESFJxYWtEUk5WZ0JZM2VqRms5ODNCQVhhamZNd3ZWZG5QazBJbXF6WEtSUkJiSXhLOFlwUDBPWEJYWkFnSEFvcmtNRVgwTHNVcXhjbER3VjREaGdobU9LcS0yVDczQnhORll6d3drTHJnSnRjR2VrOWdjMV9WTm1yWll3T0lTdFE?oc=5",
+   "outlet": "Enquirer",
+   "summary": "",
+   "outlets": [
+    "Enquirer"
+   ],
+   "links": {
+    "Enquirer": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPME1kZXdlcEJkaEpiMU5FZGYta3N1bWNBcDh6UW5KaFBXR0JMV09MS2FBUGJrbERsakV3U3RCd3pPX1Z5eUNMZGoxdUpncEdEQjRSTUdscHA0bHFza3NBZDNScnFFVHZFQmF4TEIxTXIwX0RwZUtESFJxYWtEUk5WZ0JZM2VqRms5ODNCQVhhamZNd3ZWZG5QazBJbXF6WEtSUkJiSXhLOFlwUDBPWEJYWkFnSEFvcmtNRVgwTHNVcXhjbER3VjREaGdobU9LcS0yVDczQnhORll6d3drTHJnSnRjR2VrOWdjMV9WTm1yWll3T0lTdFE?oc=5"
+   },
+   "outlet_count": 1,
+   "first_seen": "2026-12-25T17:44:37+00:00",
+   "updated": "2026-12-25T17:58:41+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "maybe",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 0.782,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "maybe",
+    "place_evidence": null,
+    "local": true,
+    "ohio": false,
+    "breaking_word": null,
+    "newsrooms_for_alert": [
+     "Enquirer"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "Enquirer",
+      "Vote for Greater Cincinnati high school athlete of the week, Dec. 25"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "free-christmas-day-dinner-celebration-held-at-northern-kentu",
+   "title": "Free Christmas Day dinner, celebration held at Northern Kentucky Convention Center",
+   "link": "https://www.wlwt.com/article/northern-kentucky-convention-center-christmas-dinner/74793972",
+   "outlet": "WLWT",
+   "summary": "A Christmas tradition nearly four decades in the making returned to Covington on Friday morning.",
+   "outlets": [
+    "Local 12",
+    "WLWT"
+   ],
+   "links": {
+    "Local 12": "https://local12.com/news/local/39th-annual-christmas-day-dinner-continues-in-northern-kentucky-under-new-partnership",
+    "WLWT": "https://www.wlwt.com/article/northern-kentucky-convention-center-christmas-dinner/74793972"
+   },
+   "outlet_count": 2,
+   "first_seen": "2026-12-25T13:23:18+00:00",
+   "updated": "2026-12-25T14:44:00+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "other",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 0.78,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "other",
+    "place_evidence": "Covington",
+    "local": true,
+    "ohio": false,
+    "breaking_word": null,
+    "newsrooms_for_alert": [
+     "Local 12",
+     "WLWT"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "Local 12",
+      "39th annual Christmas Day Dinner continues in Northern Kentucky under new partnership"
+     ],
+     [
+      "WLWT",
+      "Free Christmas Day dinner, celebration held at Northern Kentucky Convention Center"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rumpke-moves-friday-collection-to-saturday-for-christmas-new",
+   "title": "Rumpke moves Friday collection to Saturday for Christmas, New Year's Day",
+   "link": "https://www.wlwt.com/article/rumpke-friday-collection-saturday-christmas-new-years-day/74794327",
+   "outlet": "WLWT",
+   "summary": "Rumpke customers whose regular collection day is Friday will have their schedule shifted for the next two weeks.",
+   "outlets": [
+    "WLWT"
+   ],
+   "links": {
+    "WLWT": "https://www.wlwt.com/article/rumpke-friday-collection-saturday-christmas-new-years-day/74794327"
+   },
+   "outlet_count": 1,
+   "first_seen": "2026-12-25T17:53:00+00:00",
+   "updated": "2026-12-25T17:53:00+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "maybe",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 0.77,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "maybe",
+    "place_evidence": null,
+    "local": true,
+    "ohio": false,
+    "breaking_word": null,
+    "newsrooms_for_alert": [
+     "WLWT"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "WLWT",
+      "Rumpke moves Friday collection to Saturday for Christmas, New Year's Day"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "when-was-cincinnati-s-last-white-christmas-flashback-to-bliz",
+   "title": "When was Cincinnati\u2019s last White Christmas? Flashback to blizzard of 2022",
+   "link": "https://www.wlwt.com/article/cincinnati-snow-storm-flashback-blizzard-christmas-archives/74782044",
+   "outlet": "WLWT",
+   "summary": "In 2022, just two days before Christmas, the Greater Cincinnati area officially hit blizzard status.",
+   "outlets": [
+    "WLWT"
+   ],
+   "links": {
+    "WLWT": "https://www.wlwt.com/article/cincinnati-snow-storm-flashback-blizzard-christmas-archives/74782044"
+   },
+   "outlet_count": 1,
+   "first_seen": "2026-12-25T16:23:00+00:00",
+   "updated": "2026-12-25T16:23:00+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "yes",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 0.599,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "yes",
+    "place_evidence": "Cincinnati",
+    "local": true,
+    "ohio": false,
+    "breaking_word": null,
+    "newsrooms_for_alert": [
+     "WLWT"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "WLWT",
+      "When was Cincinnati\u2019s last White Christmas? Flashback to blizzard of 2022"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "list-all-of-the-cincinnati-area-restaurants-bars-that-opened",
+   "title": "LIST: All of the Cincinnati-area restaurants, bars that opened/closed in 2026",
+   "link": "https://www.wlwt.com/article/cincinnati-kentucky-restaurants-bars-opened-closed-2026/74771923",
+   "outlet": "WLWT",
+   "summary": "In 2026, Cincinnati has seen a lot of restaurant openings and unfortunately, some closings.",
+   "outlets": [
+    "WLWT"
+   ],
+   "links": {
+    "WLWT": "https://www.wlwt.com/article/cincinnati-kentucky-restaurants-bars-opened-closed-2026/74771923"
+   },
+   "outlet_count": 1,
+   "first_seen": "2026-12-25T15:32:00+00:00",
+   "updated": "2026-12-25T15:32:00+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "yes",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 0.52,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "yes",
+    "place_evidence": "Cincinnati",
+    "local": true,
+    "ohio": false,
+    "breaking_word": "closed",
+    "newsrooms_for_alert": [
+     "WLWT"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "WLWT",
+      "LIST: All of the Cincinnati-area restaurants, bars that opened/closed in 2026"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "christmas-day-weather-planner-cold-gusty-winds-as-sunshine-r",
+   "title": "Christmas Day weather planner: Cold, gusty winds as sunshine returns",
+   "link": "https://www.wlwt.com/article/christmas-day-weather-planner-cold-gusty-winds/74793924",
+   "outlet": "WLWT",
+   "summary": "Cold winds and a few flurries or snow showers will blow around into Christmas morning.",
+   "outlets": [
+    "WLWT"
+   ],
+   "links": {
+    "WLWT": "https://www.wlwt.com/article/christmas-day-weather-planner-cold-gusty-winds/74793924"
+   },
+   "outlet_count": 1,
+   "first_seen": "2026-12-25T14:15:00+00:00",
+   "updated": "2026-12-25T14:15:00+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "maybe",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 0.42,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "maybe",
+    "place_evidence": null,
+    "local": true,
+    "ohio": false,
+    "breaking_word": null,
+    "newsrooms_for_alert": [
+     "WLWT"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "WLWT",
+      "Christmas Day weather planner: Cold, gusty winds as sunshine returns"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "reggie-williams-played-in-two-super-bowls-then-served-on-the",
+   "title": "Reggie Williams Played in Two Super Bowls Then Served on the Cincinnati City Council(720P_HD)",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPMFMyZFZKc1d6NmZGdjdFYXVJcDBETjZrNnEyQkhrZTRoRXA3dWYxaS1MN0NNSkQ3RUFkMjZHV1ZGY1NNYnRMYTA3cHlvTmU0VmlDQlV6UFZ3S3FEMUV6Y1d2dTdIcHh6b0hMZEtBWkM3SXNuajZFcGQyVmdpd2pQMjgxRXdFXzZYXzUzTk9KMk0zY09JZXBRNzA3TUMtdWJORnpCdHpzR3VEcHVXZmNpTm94ZFprYXpMdExYTDg3UWQ3ZXNIRFQ5dUJkd25uVEIyb3p2N3BVYkh0N3lZdWZDSkZuZUhScGpYbl9CdjZqbW9TbjdFa2o0?oc=5",
+   "outlet": "NewsBreak: Local News & Alerts",
+   "summary": "",
+   "outlets": [
+    "NewsBreak: Local News & Alerts"
+   ],
+   "links": {
+    "NewsBreak: Local News & Alerts": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPMFMyZFZKc1d6NmZGdjdFYXVJcDBETjZrNnEyQkhrZTRoRXA3dWYxaS1MN0NNSkQ3RUFkMjZHV1ZGY1NNYnRMYTA3cHlvTmU0VmlDQlV6UFZ3S3FEMUV6Y1d2dTdIcHh6b0hMZEtBWkM3SXNuajZFcGQyVmdpd2pQMjgxRXdFXzZYXzUzTk9KMk0zY09JZXBRNzA3TUMtdWJORnpCdHpzR3VEcHVXZmNpTm94ZFprYXpMdExYTDg3UWQ3ZXNIRFQ5dUJkd25uVEIyb3p2N3BVYkh0N3lZdWZDSkZuZUhScGpYbl9CdjZqbW9TbjdFa2o0?oc=5"
+   },
+   "outlet_count": 1,
+   "first_seen": "2026-12-25T09:30:10+00:00",
+   "updated": "2026-12-25T09:30:10+00:00",
+   "is_city": true,
+   "national": false,
+   "city_reasons": [
+    "Council"
+   ],
+   "city_score": 5.0,
+   "place": "yes",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 0.19,
+   "city_rank": 0.5,
+   "why": {
+    "matches": [
+     {
+      "group": "Council",
+      "term": "Council",
+      "where": "headline",
+      "outlet": "NewsBreak: Local News & Alerts",
+      "points": 5.0
+     }
+    ],
+    "place": "yes",
+    "place_evidence": "Cincinnati",
+    "local": true,
+    "ohio": false,
+    "breaking_word": null,
+    "newsrooms_for_alert": [],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "NewsBreak: Local News & Alerts",
+      "Reggie Williams Played in Two Super Bowls Then Served on the Cincinnati City Council(720P_HD)"
+     ]
+    ]
+   }
+  }
+ ],
+ "sources_status": [
+  {
+   "source": "Enquirer",
+   "ok": true,
+   "items": 9,
+   "junk_dropped": 0,
+   "junk_examples": [],
+   "used": "https://news.google.com/rss/search?q=site:cincinnati.com/story+when:1d&hl=en-US&gl=US&ceid=US:en",
+   "used_fallback": false,
+   "errors": [],
+   "fail_streak": 0
+  },
+  {
+   "source": "WCPO",
+   "ok": true,
+   "items": 30,
+   "junk_dropped": 0,
+   "junk_examples": [],
+   "used": "https://www.wcpo.com/news/local-news.rss",
+   "used_fallback": false,
+   "errors": [],
+   "fail_streak": 0
+  },
+  {
+   "source": "WLWT",
+   "ok": true,
+   "items": 20,
+   "junk_dropped": 0,
+   "junk_examples": [],
+   "used": "https://www.wlwt.com/local-news-rss",
+   "used_fallback": false,
+   "errors": [],
+   "fail_streak": 0
+  },
+  {
+   "source": "FOX19",
+   "ok": true,
+   "items": 20,
+   "junk_dropped": 0,
+   "junk_examples": [],
+   "used": "https://www.fox19.com/arc/outboundfeeds/rss/category/news/?outputType=xml",
+   "used_fallback": false,
+   "errors": [],
+   "fail_streak": 0
+  },
+  {
+   "source": "Local 12",
+   "ok": true,
+   "items": 46,
+   "junk_dropped": 0,
+   "junk_examples": [],
+   "used": "https://local12.com/news/local.rss",
+   "used_fallback": false,
+   "errors": [],
+   "fail_streak": 0
+  },
+  {
+   "source": "WVXU",
+   "ok": true,
+   "items": 10,
+   "junk_dropped": 0,
+   "junk_examples": [],
+   "used": "https://www.wvxu.org/local-news.rss",
+   "used_fallback": false,
+   "errors": [],
+   "fail_streak": 0
+  },
+  {
+   "source": "Signal",
+   "ok": true,
+   "items": 10,
+   "junk_dropped": 0,
+   "junk_examples": [],
+   "used": "https://signalcincinnati.org/feed/",
+   "used_fallback": false,
+   "errors": [],
+   "fail_streak": 0
+  },
+  {
+   "source": "City Hall sweep",
+   "ok": true,
+   "items": 3,
+   "junk_dropped": 0,
+   "junk_examples": [],
+   "used": "https://news.google.com/rss/search?q=Cincinnati+(%22city+council%22+OR+%22city+hall%22+OR+%22city+manager%22+OR+mayor)+when:1d&hl=en-US&gl=US&ceid=US:en",
+   "used_fallback": false,
+   "errors": [],
+   "fail_streak": 0
+  },
+  {
+   "source": "City of Cincinnati",
+   "ok": true,
+   "items": 0,
+   "junk_dropped": 1,
+   "junk_examples": [
+    "News"
+   ],
+   "used": null,
+   "used_fallback": false,
+   "errors": [
+    "empty: https://news.google.com/rss/search?q=site:cincinnati-oh.gov/cityofcincinnati/news+when:3d&hl=en-US&gl=US&ceid=US:en"
+   ],
+   "fail_streak": 0
+  },
+  {
+   "source": "Ohio Capital Journal",
+   "ok": true,
+   "items": 15,
+   "junk_dropped": 0,
+   "junk_examples": [],
+   "used": "https://ohiocapitaljournal.com/feed/",
+   "used_fallback": false,
+   "errors": [],
+   "fail_streak": 0
+  },
+  {
+   "source": "Ohio legislation sweep",
+   "ok": true,
+   "items": 7,
+   "junk_dropped": 1,
+   "junk_examples": [
+    "Ohio Lawmakers Pass Bill Requiring All Driver's Tests Be Given Only in English"
+   ],
+   "used": "https://news.google.com/rss/search?q=Ohio+(lawmakers+OR+Statehouse+OR+%22House+Bill%22+OR+%22Senate+Bill%22)+(cities+OR+%22local+governments%22+OR+municipalities+OR+%22home+rule%22)+when:2d&hl=en-US&gl=US&ceid=US:en",
+   "used_fallback": false,
+   "errors": [],
+   "fail_streak": 0
+  },
+  {
+   "source": "Federal local-gov sweep",
+   "ok": false,
+   "items": 0,
+   "junk_dropped": 0,
+   "junk_examples": [],
+   "used": null,
+   "used_fallback": false,
+   "errors": [
+    "empty: https://news.google.com/rss/search?q=(%22U.S.+Congress%22+OR+%22federal+funding%22+OR+%22federal+grants%22+OR+HUD+OR+FEMA+OR+%22Trump+administration%22)+(%22local+governments%22+OR+%22U.S.+cities%22+OR+mayors)+when:1d&hl=en-US&gl=US&ceid=US:en"
+   ],
+   "fail_streak": 25
+  },
+  {
+   "source": "City meetings (Legistar)",
+   "ok": false,
+   "items": 0,
+   "used": null,
+   "error": "cincinnatioh: HTTP 403: Access Denied Access Denied You don't have permission to access \"http://webapi.legistar. | cincinnati: HTTP 403: Access Denied Access Denied You don't have permission to access \"http://webapi.legistar.",
+   "fail_streak": 818
+  },
+  {
+   "source": "Game days (ESPN)",
+   "ok": true,
+   "items": 1,
+   "error": null,
+   "fail_streak": 0
+  }
+ ],
+ "memory": {
+  "fail_streak": {
+   "Enquirer": 0,
+   "WCPO": 0,
+   "WLWT": 0,
+   "FOX19": 0,
+   "Local 12": 0,
+   "WVXU": 0,
+   "Signal": 0,
+   "City Hall sweep": 0,
+   "City of Cincinnati": 0,
+   "Ohio Capital Journal": 0,
+   "Ohio legislation sweep": 0,
+   "Federal local-gov sweep": 25,
+   "City meetings (Legistar)": 818,
+   "Game days (ESPN)": 0
+  },
+  "seen": [
+   {
+    "tok": [
+     "christma",
+     "day",
+     "displaced",
+     "fire",
+     "home",
+     "loveland",
+     "spread"
+    ],
+    "first_seen": "2026-12-23T03:21:16+00:00",
+    "title": "Five displaced after Christmas Day fire spreads to two homes in Loveland"
+   },
+   {
+    "tok": [
+     "bill",
+     "butler",
+     "county",
+     "hamilton",
+     "here'",
+     "jump",
+     "look",
+     "much",
+     "property",
+     "tax"
+    ],
+    "first_seen": "2026-12-26T02:21:21+00:00",
+    "title": "Here's a look at how much your property tax bill could jump in Hamilton, Butler counties"
+   },
+   {
+    "tok": [
+     "devastate",
+     "fire",
+     "home",
+     "injury",
+     "northern",
+     "reported"
+    ],
+    "first_seen": "2026-12-26T01:57:58+00:00",
+    "title": "Fire devastates home in Northern Kentucky; no injuries reported"
+   },
+   {
+    "tok": [
+     "adopt",
+     "christma",
+     "gift",
+     "pet",
+     "shelter",
+     "state",
+     "trade",
+     "tri",
+     "unwanted"
+    ],
+    "first_seen": "2026-12-26T00:52:47+00:00",
+    "title": "Trade unwanted Christmas gifts and adopt a pet at Tri-State shelter"
+   },
+   {
+    "tok": [
+     "arrive",
+     "christma",
+     "cvg",
+     "family",
+     "festivity",
+     "gather",
+     "state",
+     "traveler",
+     "tri"
+    ],
+    "first_seen": "2026-12-26T00:31:47+00:00",
+    "title": "Travelers arrive at CVG as Tri-State families gather for Christmas festivities"
+   },
+   {
+    "tok": [
+     "aide",
+     "christma",
+     "coworker",
+     "gift",
+     "hill",
+     "kidney",
+     "lifetime",
+     "need",
+     "oak",
+     "preschool",
+     "receive"
+    ],
+    "first_seen": "2026-12-25T23:19:00+00:00",
+    "title": "Oak Hills preschool aide in need of kidney to receive Christmas gift of a lifetime from coworker"
+   },
+   {
+    "tok": [
+     "bumble",
+     "christma",
+     "deliver",
+     "grinch",
+     "norwood",
+     "police",
+     "present",
+     "santa",
+     "team"
+    ],
+    "first_seen": "2026-12-25T23:12:00+00:00",
+    "title": "Santa, Grinch and Bumble team up with Norwood police to deliver Christmas presents"
+   },
+   {
+    "tok": [
+     "boone",
+     "christma",
+     "county",
+     "fire",
+     "injury",
+     "morning",
+     "reported"
+    ],
+    "first_seen": "2026-12-25T17:08:00+00:00",
+    "title": "No injuries reported after Christmas morning fire in Boone County"
+   },
+   {
+    "tok": [
+     "attendant",
+     "became",
+     "during",
+     "flight",
+     "help",
+     "incapacitated",
+     "land",
+     "pilot",
+     "plane"
+    ],
+    "first_seen": "2026-12-25T22:58:26+00:00",
+    "title": "Flight attendant helps land plane after co-pilot became incapacitated during flight"
+   },
+   {
+    "tok": [
+     "car",
+     "collect",
+     "crash",
+     "donation",
+     "greater",
+     "kid",
+     "lost",
+     "mother",
+     "pub"
+    ],
+    "first_seen": "2026-12-25T22:42:52+00:00",
+    "title": "Greater Cincinnati pub collects donations for 2 kids who lost mother in car crash"
+   },
+   {
+    "tok": [
+     "bring",
+     "christma",
+     "elm",
+     "plaza",
+     "skater",
+     "street",
+     "tradition"
+    ],
+    "first_seen": "2026-12-25T22:39:00+00:00",
+    "title": "Christmas traditions bring skaters to Elm Street Plaza in Cincinnati"
+   },
+   {
+    "tok": [
+     "approve",
+     "board",
+     "million",
+     "park",
+     "point",
+     "renovation",
+     "rink",
+     "sawyer",
+     "skating"
+    ],
+    "first_seen": "2026-12-24T14:00:58+00:00",
+    "title": "Cincinnati Park Board approves $1 million renovation of Sawyer Point skating rink"
+   },
+   {
+    "tok": [
+     "alive",
+     "caring",
+     "center",
+     "christma",
+     "keep",
+     "medical",
+     "patient",
+     "spirit",
+     "staff",
+     "while"
+    ],
+    "first_seen": "2026-12-25T22:38:00+00:00",
+    "title": "UC Medical Center staff keep Christmas spirit alive while caring for patients"
+   },
+   {
+    "tok": [
+     "christma",
+     "cincinnati'",
+     "conservatory",
+     "day",
+     "krohn",
+     "nativity",
+     "open",
+     "scene"
+    ],
+    "first_seen": "2026-12-25T16:05:00+00:00",
+    "title": "Cincinnati's Krohn Conservatory open Christmas Day with live nativity scene"
+   },
+   {
+    "tok": [
+     "archive",
+     "christma",
+     "flashback",
+     "holiday",
+     "special",
+     "wlwt"
+    ],
+    "first_seen": "2026-12-25T21:00:00+00:00",
+    "title": "Holiday flashback: A WLWT Christmas special from the archives"
+   },
+   {
+    "tok": [
+     "christma",
+     "downtown",
+     "ice",
+     "open",
+     "rink"
+    ],
+    "first_seen": "2026-12-25T20:15:31+00:00",
+    "title": "Downtown Cincinnati ice rink open on Christmas"
+   },
+   {
+    "tok": [
+     "christma",
+     "closed",
+     "day",
+     "open",
+     "what'"
+    ],
+    "first_seen": "2026-12-25T20:14:00+00:00",
+    "title": "What's open, closed on Christmas Day?"
+   },
+   {
+    "tok": [
+     "building",
+     "christma",
+     "covington",
+     "crew",
+     "day",
+     "fire",
+     "respond",
+     "vacant"
+    ],
+    "first_seen": "2026-12-25T19:57:00+00:00",
+    "title": "Crews respond to Christmas Day fire at vacant building in Covington"
+   },
+   {
+    "tok": [
+     "25",
+     "athlete",
+     "dec",
+     "greater",
+     "high",
+     "school",
+     "vote"
+    ],
+    "first_seen": "2026-12-25T17:44:37+00:00",
+    "title": "Vote for Greater Cincinnati high school athlete of the week, Dec. 25"
+   },
+   {
+    "tok": [
+     "celebration",
+     "center",
+     "christma",
+     "convention",
+     "day",
+     "dinner",
+     "free",
+     "held",
+     "northern"
+    ],
+    "first_seen": "2026-12-25T13:23:18+00:00",
+    "title": "Free Christmas Day dinner, celebration held at Northern Kentucky Convention Center"
+   },
+   {
+    "tok": [
+     "christma",
+     "collection",
+     "day",
+     "friday",
+     "move",
+     "rumpke",
+     "saturday",
+     "year'"
+    ],
+    "first_seen": "2026-12-25T17:53:00+00:00",
+    "title": "Rumpke moves Friday collection to Saturday for Christmas, New Year's Day"
+   },
+   {
+    "tok": [
+     "2022",
+     "blizzard",
+     "christma",
+     "flashback",
+     "white"
+    ],
+    "first_seen": "2026-12-25T16:23:00+00:00",
+    "title": "When was Cincinnati\u2019s last White Christmas? Flashback to blizzard of 2022"
+   },
+   {
+    "tok": [
+     "2026",
+     "all",
+     "area",
+     "bar",
+     "closed",
+     "list",
+     "opened",
+     "restaurant"
+    ],
+    "first_seen": "2026-12-25T15:32:00+00:00",
+    "title": "LIST: All of the Cincinnati-area restaurants, bars that opened/closed in 2026"
+   },
+   {
+    "tok": [
+     "christma",
+     "cold",
+     "day",
+     "gusty",
+     "planner",
+     "return",
+     "sunshine",
+     "weather",
+     "wind"
+    ],
+    "first_seen": "2026-12-25T14:15:00+00:00",
+    "title": "Christmas Day weather planner: Cold, gusty winds as sunshine returns"
+   },
+   {
+    "tok": [
+     "720p",
+     "bowl",
+     "city",
+     "council",
+     "played",
+     "reggie",
+     "served",
+     "super",
+     "william"
+    ],
+    "first_seen": "2026-12-25T09:30:10+00:00",
+    "title": "Reggie Williams Played in Two Super Bowls Then Served on the Cincinnati City Council(720P_HD)"
+   },
+   {
+    "tok": [
+     "15th",
+     "birthday",
+     "boy",
+     "end",
+     "family",
+     "have",
+     "killed",
+     "park",
+     "remember",
+     "west"
+    ],
+    "first_seen": "2026-12-25T04:53:08+00:00",
+    "title": "Family remembers boy killed in West End park on what would have been his 15th birthday"
+   },
+   {
+    "tok": [
+     "amazon",
+     "driver",
+     "family",
+     "goe",
+     "leaving",
+     "message",
+     "powerful",
+     "viral"
+    ],
+    "first_seen": "2026-12-25T04:30:00+00:00",
+    "title": "Amazon driver goes viral after leaving powerful message for a local family"
+   },
+   {
+    "tok": [
+     "11",
+     "birthday",
+     "celebrated",
+     "christma",
+     "eve",
+     "family",
+     "gunned",
+     "justice",
+     "old'",
+     "wait",
+     "while",
+     "year"
+    ],
+    "first_seen": "2026-12-25T04:19:00+00:00",
+    "title": "Gunned down 11-year-old's Christmas Eve birthday celebrated while family waits for justice"
+   },
+   {
+    "tok": [
+     "clermont",
+     "county",
+     "donation",
+     "family",
+     "fire",
+     "home",
+     "lose",
+     "neighbor",
+     "organize"
+    ],
+    "first_seen": "2026-12-25T04:16:39+00:00",
+    "title": "Clermont County family of 6 loses home in fire; neighbors organize donations"
+   },
+   {
+    "tok": [
+     "busy",
+     "christma",
+     "eve",
+     "greater",
+     "holiday",
+     "item",
+     "looked",
+     "minute",
+     "shopper",
+     "store"
+    ],
+    "first_seen": "2026-12-25T04:15:00+00:00",
+    "title": "A busy Christmas Eve for Greater Cincinnati stores as holiday shoppers looked for last-minute items"
+   },
+   {
+    "tok": [
+     "boyfriend",
+     "car",
+     "evanston",
+     "hit",
+     "phone",
+     "woman"
+    ],
+    "first_seen": "2026-12-25T03:42:36+00:00",
+    "title": "Woman says she was on phone with boyfriend when he was hit by car in Evanston"
+   },
+   {
+    "tok": [
+     "2027",
+     "april",
+     "boardwalk",
+     "closure",
+     "expected",
+     "gilmore",
+     "metropark",
+     "pond",
+     "replacing",
+     "through"
+    ],
+    "first_seen": "2026-12-24T19:18:25+00:00",
+    "title": "MetroParks replacing Gilmore Ponds boardwalk; closures expected through April 2027"
+   },
+   {
+    "tok": [
+     "action",
+     "car",
+     "hit",
+     "husky",
+     "neighbor",
+     "police",
+     "quick",
+     "saved",
+     "state",
+     "tri",
+     "vet"
+    ],
+    "first_seen": "2026-12-25T02:37:44+00:00",
+    "title": "Husky hit by car in Tri-State saved by quick action from police, neighbors and vets"
+   },
+   {
+    "tok": [
+     "charged",
+     "dead",
+     "game",
+     "leave",
+     "mother",
+     "roselawn",
+     "shooting",
+     "speak"
+    ],
+    "first_seen": "2026-12-24T16:38:00+00:00",
+    "title": "'Over a game': Mother speaks after shooting in Roselawn leaves 1 dead, 2 charged"
+   },
+   {
+    "tok": [
+     "accused",
+     "bar",
+     "kitchen",
+     "lgbtq",
+     "man",
+     "nky",
+     "online",
+     "shoot",
+     "soup",
+     "threat"
+    ],
+    "first_seen": "2026-12-24T15:25:00+00:00",
+    "title": "NKY man accused of online threat to shoot up LGBTQ bar, soup kitchen"
+   },
+   {
+    "tok": [
+     "art",
+     "castle",
+     "culture",
+     "district",
+     "everybody",
+     "metamora",
+     "proposed",
+     "want",
+     "work"
+    ],
+    "first_seen": "2026-12-25T01:10:04+00:00",
+    "title": "'We want it to work for everybody': Arts & culture district proposed for Metamora Castle"
+   },
+   {
+    "tok": [
+     "crew",
+     "fire",
+     "house",
+     "northern",
+     "respond"
+    ],
+    "first_seen": "2026-12-25T18:33:28+00:00",
+    "title": "Crews respond to house fire in Northern Kentucky"
+   },
+   {
+    "tok": [
+     "bring",
+     "christma",
+     "elf",
+     "giant",
+     "mischief",
+     "northern",
+     "town"
+    ],
+    "first_seen": "2026-12-25T00:32:40+00:00",
+    "title": "Giant elf brings Christmas mischief to Northern Kentucky town"
+   },
+   {
+    "tok": [
+     "advocate",
+     "assembly",
+     "bill",
+     "commercial",
+     "general",
+     "push",
+     "safety",
+     "truck"
+    ],
+    "first_seen": "2026-12-25T00:24:52+00:00",
+    "title": "Advocates push for 3 commercial truck safety bills in Kentucky General Assembly"
+   },
+   {
+    "tok": [
+     "back",
+     "christma",
+     "eve",
+     "get",
+     "him",
+     "killed",
+     "mother",
+     "mourning",
+     "roselawn",
+     "son",
+     "spend"
+    ],
+    "first_seen": "2026-12-24T23:34:19+00:00",
+    "title": "\u2018I can\u2019t get him back\u2019: Mother spends Christmas Eve mourning son killed in Roselawn"
+   },
+   {
+    "tok": [
+     "caregiver",
+     "disability",
+     "drive",
+     "face",
+     "family",
+     "long",
+     "rural",
+     "service",
+     "shortage"
+    ],
+    "first_seen": "2026-12-24T22:50:00+00:00",
+    "title": "Rural Kentucky families face long drives, caregiver shortages for disability services"
+   },
+   {
+    "tok": [
+     "check",
+     "fort",
+     "free",
+     "holiday",
+     "house",
+     "offer",
+     "police",
+     "resident",
+     "traveling",
+     "wright"
+    ],
+    "first_seen": "2026-12-24T22:43:00+00:00",
+    "title": "Fort Wright police offer free house checks to residents traveling for the holidays"
+   },
+   {
+    "tok": [
+     "charged",
+     "detective",
+     "indiana",
+     "involving",
+     "man",
+     "online",
+     "posing",
+     "sex",
+     "sting",
+     "teen"
+    ],
+    "first_seen": "2026-12-24T17:25:00+00:00",
+    "title": "Indiana man charged in online sex sting involving detective posing as teen"
+   },
+   {
+    "tok": [
+     "aggravated",
+     "break",
+     "burglary",
+     "charged",
+     "court",
+     "doc",
+     "hill",
+     "walnut",
+     "woman"
+    ],
+    "first_seen": "2026-12-24T17:23:00+00:00",
+    "title": "Court docs: Woman charged with aggravated burglary after break-in in Walnut Hills"
+   },
+   {
+    "tok": [
+     "630",
+     "case",
+     "health",
+     "holiday",
+     "measle",
+     "official",
+     "spread",
+     "top",
+     "warn"
+    ],
+    "first_seen": "2026-12-24T19:56:00+00:00",
+    "title": "Ohio measles cases top 630 as health officials warn of holiday spread"
+   },
+   {
+    "tok": [
+     "forced",
+     "rental",
+     "state'",
+     "store",
+     "storefront",
+     "tri"
+    ],
+    "first_seen": "2026-12-24T20:36:13+00:00",
+    "title": "One of the Tri-State's last video rental stores being forced out of its storefront"
+   },
+   {
+    "tok": [
+     "2027",
+     "cincinnati'",
+     "costco",
+     "funding",
+     "get",
+     "greater",
+     "newest",
+     "project",
+     "site",
+     "start",
+     "work"
+    ],
+    "first_seen": "2026-12-24T20:20:22+00:00",
+    "title": "Greater Cincinnati's newest Costco project gets funding to start site work in 2027"
+   },
+   {
+    "tok": [
+     "bengal",
+     "burrow",
+     "colt",
+     "here'",
+     "joe",
+     "play",
+     "taylor",
+     "zac"
+    ],
+    "first_seen": "2026-12-24T18:16:00+00:00",
+    "title": "Will Joe Burrow play in Bengals vs. Colts? Here's what Zac Taylor said"
+   },
+   {
+    "tok": [
+     "accused",
+     "appear",
+     "court",
+     "man",
+     "multiple",
+     "shooting",
+     "time",
+     "woman"
+    ],
+    "first_seen": "2026-12-24T15:58:00+00:00",
+    "title": "Woman accused of shooting man multiple times appears in court"
+   },
+   {
+    "tok": [
+     "covington",
+     "get",
+     "hash",
+     "mayor",
+     "pitche",
+     "rabbit",
+     "santa",
+     "see",
+     "stuck"
+    ],
+    "first_seen": "2026-12-24T16:46:00+00:00",
+    "title": "Covington mayor pitches in as Santa gets stuck in Rabbit Hash. See video"
+   },
+   {
+    "tok": [
+     "baby",
+     "hippo",
+     "metro",
+     "pygmy",
+     "richmond",
+     "welcome",
+     "zoo"
+    ],
+    "first_seen": "2026-12-24T15:09:14+00:00",
+    "title": "Metro Richmond Zoo welcomes baby Pygmy Hippo"
+   },
+   {
+    "tok": [
+     "arrested",
+     "assault",
+     "court",
+     "dead",
+     "doc",
+     "leave",
+     "man",
+     "playstation",
+     "shooting"
+    ],
+    "first_seen": "2026-12-24T16:38:00+00:00",
+    "title": "Court docs: 2 arrested after assault, shooting over PlayStation 5 leaves man dead"
+   },
+   {
+    "tok": [
+     "case",
+     "christma",
+     "data",
+     "eve",
+     "expected",
+     "measle"
+    ],
+    "first_seen": "2026-12-24T15:29:00+00:00",
+    "title": "New Ohio measles case data expected Christmas Eve"
+   }
+  ],
+  "lead": {
+   "city": {
+    "tok": [
+     "720p",
+     "bowl",
+     "city",
+     "council",
+     "played",
+     "reggie",
+     "served",
+     "super",
+     "william"
+    ],
+    "id": "reggie-williams-played-in-two-super-bowls-then-served-on-the"
+   },
+   "general": {
+    "tok": [
+     "christma",
+     "day",
+     "displaced",
+     "fire",
+     "home",
+     "loveland",
+     "spread"
+    ],
+    "id": "five-displaced-after-christmas-day-fire-spreads-to-two-homes"
+   }
+  }
+ }
+}
