@@ -105,7 +105,7 @@ Edit it right in GitHub: open the file, click the pencil icon, then **Commit cha
 2. Fix the cause in `config.json`: add a town to `other_municipalities`, a name to `cincinnati_anchors`, a word to `exclude`, and so on.
 3. Or skip steps 2–3: under each story in the panel, click **Should be City Hall**, **Not City Hall** or **Not news (junk)**. That opens a ready-made GitHub issue; click **Create** and a workflow adds it to the to-fix list (`pending` in `tests/cases.json`) and closes the issue. Pending cases never block updates. Once the rules are tuned so one passes, it moves into the regular list and becomes part of the safety net.
 
-**The safety net:** before every publish, GitHub runs `scripts/check.py`, which checks every case in `tests/cases.json`. If an edit breaks one, the run stops, the screen keeps its last good version, and GitHub emails you about the failed run. Click into the failed run on the Actions tab to see which case failed and why.
+**The safety net:** before every publish, GitHub runs `scripts/check.py`, which checks every case in `tests/cases.json` and in `tests/cases.d/` (one file per fix, so pull requests don't conflict). If an edit breaks one, the run stops, the screen keeps its last good version, and GitHub emails you about the failed run. Click into the failed run on the Actions tab to see which case failed and why.
 
 ## Review page (no AI needed)
 
