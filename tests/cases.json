@@ -1044,6 +1044,26 @@
    "expect": {
     "kept": false
    }
+  },
+  {
+   "note": "Dec 28, 2026: FOX19's feed carried a house fire in Lorain (west of Cleveland) into the river. Lorain is far away: not local, left off the screen.",
+   "title": "Fire claims the life of 79-year-old Lorain woman",
+   "summary": "Fire claims the life of 79-year-old Lorain women, Fire crews battled “hoarder” conditions to find the victim",
+   "link": "https://www.fox19.com/2026/12/27/fire-claims-life-79-year-old-lorain-woman/",
+   "outlet": "FOX19",
+   "expect": {
+    "kept": false
+   }
+  },
+  {
+   "note": "Dec 28, 2026: FOX19's feed carried a shooting in Dubois County, Indiana (Jasper, about 150 miles west) into the river. Dubois County is outside the Tri-State: not local, left off the screen.",
+   "title": "2 people dead, 1 person critically injured in Dubois County shooting, ISP says",
+   "summary": "The Indiana State Police confirmed they are investigating a shooting with multiple people possibly dead.",
+   "link": "https://www.fox19.com/2026/12/28/2-people-dead-1-person-critically-injured-dubois-county-shooting-isp-says/",
+   "outlet": "FOX19",
+   "expect": {
+    "kept": false
+   }
   }
  ],
  "same_story": [
