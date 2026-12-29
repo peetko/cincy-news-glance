@@ -1,0 +1,16 @@
+{
+ "_readme": "Dec 29, 2026: WVXU's story on the Cincinnati Health Department's Freeze & Feed program (run at Cincinnati Recreation Centers) had no City Hall label: the only City word was in the summary, which counted 2.4 of the 3 points needed.",
+ "headlines": [
+  {
+   "note": "Dec 29, 2026: a Cincinnati Health Department program at four Cincinnati Recreation Centers had no City Hall label; 'Cincinnati Recreation' now counts as Parks & Rec",
+   "title": "'Freeze & Feed' gave out 70,000 meals last year. Officials want to expand",
+   "summary": "The Cincinnati Health Department program distributes free frozen meals at four Cincinnati Recreation Centers. Health officials say it'll take more funding to expand to other neighborhoods struggling with food access.",
+   "link": "https://www.wvxu.org/local-news/2026-12-29/cincy-freeze-feed-free-meals-expansion",
+   "outlet": "WVXU",
+   "expect": {
+    "city": true,
+    "place": "yes"
+   }
+  }
+ ]
+}

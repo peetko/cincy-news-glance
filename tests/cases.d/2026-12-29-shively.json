@@ -1,0 +1,15 @@
+{
+ "_readme": "Dec 29, 2026: FOX19's feed carried a Louisville-area story (Shively, a TARC bus) into the river.",
+ "headlines": [
+  {
+   "note": "Dec 29, 2026: Shively is part of the Louisville area, not the Tri-State: not local, left off the screen",
+   "title": "Teenager charged after altercation with TARC driver in Shively",
+   "summary": "A teenage TARC passenger was charged Monday morning after an altercation with a bus driver.",
+   "link": "https://www.fox19.com/2026/12/28/teenager-charged-after-altercation-with-tarc-driver-shively/",
+   "outlet": "FOX19",
+   "expect": {
+    "kept": false
+   }
+  }
+ ]
+}

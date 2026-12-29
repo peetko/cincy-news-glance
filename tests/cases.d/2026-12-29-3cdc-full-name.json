@@ -1,0 +1,17 @@
+{
+ "_readme": "Dec 29, 2026: Local 12's downtown restaurant project story named 3CDC only by its full name, Cincinnati Center City Development Corp., so it had no City Hall label.",
+ "headlines": [
+  {
+   "note": "Dec 29, 2026: 3CDC spelled out in full ('Cincinnati Center City Development Corp.') didn't count as Planning & Development",
+   "title": "Multiple restaurants planned in Downtown Cincinnati as part of $18M project",
+   "summary": "Cincinnati Center City Development Corp. won a $2.26 million Ohio Historic Preservation Tax Credit Award for the renovation.",
+   "link": "https://local12.com/news/local/multiple-restaurants-planned-downtown-cincinnati-reakirt-building",
+   "outlet": "Local 12",
+   "expect": {
+    "city": true,
+    "label": "Planning & Development",
+    "place": "yes"
+   }
+  }
+ ]
+}
