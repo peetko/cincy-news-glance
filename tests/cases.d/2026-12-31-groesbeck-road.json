@@ -1,0 +1,54 @@
+{
+ "_readme": "Dec 31, 2026: one College Hill shooting on Groesbeck Road showed as three entries, two of them without the City label.",
+ "grouping": [
+  {
+   "note": "Dec 31, 2026: one shooting on Groesbeck Road in College Hill (1 critically hurt Wednesday night, later died) showed as three entries: WLWT/Local 12/WCPO as one City Hall entry, and FOX19's two reports as separate entries without the City label. Every report names Groesbeck Road and 'shooting', but each started as its own first-pass group, so the street was in 5 of the day's groups and counted as too common. Both reports also name College Hill, so they're one story.",
+   "items": [
+    {
+     "title": "1 seriously injured in College Hill shooting, police say",
+     "summary": "Officers responded to reports of a shooting in the 1200 block of Groesbeck Road",
+     "link": "https://www.fox19.com/2026/12/31/1-seriously-injured-college-hill-shooting-police-say/",
+     "outlet": "FOX19",
+     "first_seen": "2026-12-31T01:00:00+00:00"
+    },
+    {
+     "title": "Police: 1 hurt after shooting in College Hill",
+     "summary": "One person suffered life-threatening injuries after a shooting in Cincinnati's College Hill neighborhood on Wednesday night.",
+     "link": "https://www.wlwt.com/article/cincinnati-college-hill-shooting-groesbeck-road-police/74820953",
+     "outlet": "WLWT",
+     "first_seen": "2026-12-31T01:11:00+00:00"
+    },
+    {
+     "title": "Man killed in College Hill shooting",
+     "summary": "According to police, the shooting happened at approximately 6:42 p.m. near Groesbeck Road and Kenneth Avenue.",
+     "link": "https://local12.com/news/local/facing-life-threatening-injuries-after-shooting-college-hill-groesbeck-avenue-shots-fired-shot-victim-suspect-information-police-investigation-cincinnati-ohio",
+     "outlet": "Local 12",
+     "first_seen": "2026-12-31T01:15:41+00:00"
+    },
+    {
+     "title": "Cincinnati police investigate shooting that left one critically injured",
+     "summary": "Cincinnati Police responded to a shooting at approximately 6:42 p.m. Wednesday, Dec. 30, 2026, to a report of a shooting in the 1200 block of Groesbeck Road.",
+     "link": "https://www.wcpo.com/news/groesbeck-road-shooting-leaves-one-with-a-life-threatening-wound",
+     "outlet": "WCPO",
+     "first_seen": "2026-12-31T01:24:15+00:00"
+    },
+    {
+     "title": "Homicide investigation underway after man dies in College Hill shooting",
+     "summary": "Officers responded to reports of a shooting in the 1200 block of Groesbeck Road",
+     "link": "https://www.fox19.com/2026/12/31/homicide-investigation-underway-after-man-dies-college-hill-shooting/",
+     "outlet": "FOX19",
+     "first_seen": "2026-12-31T12:27:07+00:00"
+    }
+   ],
+   "groups": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   ]
+  }
+ ]
+}

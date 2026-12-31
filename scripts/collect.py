@@ -746,6 +746,10 @@ HIGHWAY_OUTCOME = {"struck", "hit", "killed", "fatal", "fatally", "die", "died",
 # two entries; Local 12's "At least one lane open after multi-car incident, fire on I-75" shared only "I-75" and "fire").
 HIGHWAY_WINDOW_HOURS = 12
 HIGHWAY_MAX_GROUPS = 8
+# The same street joins two incident reports only if it's in at most this many of today's first-pass groups (a busy
+# street like Vine Street has several stories a day), or the higher number when both reports name the same place.
+STREET_MAX_GROUPS = 4
+STREET_MAX_GROUPS_SAME_PLACE = 8
 PLACE_WIDE = {"cincinnati", "cincy", "queen city", "tri-state", "tristate", "northern kentucky", "nky", "hamilton county",
               "downtown", "ohio river", "butler county", "warren county", "clermont county", "boone county",
               "kenton county", "campbell county", "brown county", "dearborn county"}
@@ -933,9 +937,14 @@ def _merge_related(clusters, window_hours=18):
         # The same street in two crime reports ("shooting near May Street" / "shot on May Street"), as long
         # as the street isn't in many of today's groups and the two don't name different places
         # (Washington Street in Covington and Washington Street in Newport are different streets).
-        streets = {s for s in px["streets"] & py["streets"] if sdf.get(s, 0) <= 4}
+        # A street in many of today's first-pass groups is usually a busy street with several stories, but when both
+        # reports also name the same neighborhood or town, those groups are usually pieces of one story: crime reports
+        # never join on the first pass, so every outlet's report starts as its own group (Dec 31: one College Hill
+        # shooting on Groesbeck Road was in 5 first-pass groups and showed as three entries, two without the City label).
+        gx, gy = _named_places(x), _named_places(y)
+        street_cap = STREET_MAX_GROUPS_SAME_PLACE if gx & gy else STREET_MAX_GROUPS
+        streets = {s for s in px["streets"] & py["streets"] if sdf.get(s, 0) <= street_cap}
         if streets and shared & STREET_INCIDENT:
-            gx, gy = _named_places(x), _named_places(y)
             if not (gx and gy and not gx & gy):
                 return True
         # The same unusual thing in the same neighborhood, in two incident reports (Nov 23: a man shot "by arrow on
