@@ -535,6 +535,22 @@ issue amendment measure office map county state did across""".split())
 # often share little else ("Charlie Kirk bill advances…" / "…Ten Commandments bill honoring Charlie Kirk";
 # "DeWine signs bill lifting restrictions on short-barrel guns, suppressors" / "DeWine signs SB 214…").
 LEGISLATION_STOCK = set("""move forward heading desk gov""".split())
+# On a bill-signing day those words are no longer rare: the governor signs and vetoes a dozen different bills at once
+# and every outlet writes "DeWine signs bill…" (Dec 31, the outgoing governor's last day to act: "dewine" was in 18
+# of the run's 222 headlines and "bill" in 15, and "Local judges will lose power under bill signed by Gov. Mike DeWine",
+# "Gov. Mike DeWine signs bill approving blackout license plates in Ohio" and "New law in Ohio requires all driving
+# tests be conducted in English" joined the data center bill's coverage as one 12-headline Biggest lead, titled by the
+# judges story). When one of these words is in at least this many of the run's headlines, it's a bill-signing day, and
+# any of them that two headlines share ("signed", "Mike" too) count together as a single specific word, so it takes the
+# bill's subject as well ("traffic cameras" + "DeWine vetoes bill"; "data center" + "DeWine signs bill") to join two
+# headlines. Not zero: the Dispatch's "DeWine vetoes bill that
+# allowed voters to OK local traffic cameras" shares only "cameras" with the other outlets' versions besides these words
+# ("traffic" and "voters" are stock words), and it would have split off. On an ordinary day, with one bill in the news,
+# each still counts.
+LEGISLATION_BUSY = set("""dewine governor bill law lawmaker legislation legislature statehouse sign signed veto vetoe
+vetoed mike""".split())
+LEGISLATION_BUSY_HEADLINES = 6
+BUSY_TODAY = set()
 
 # Words in a large share of this run's headlines (set in cluster()): on a big event day they're
 # everywhere, so sharing one proves nothing. A single big story stays well below this share.
@@ -569,7 +585,10 @@ def same_story(a_tokens, b_tokens):
     # crime words ("Walnut Hills shooting") isn't enough: different incidents, same neighborhood.
     shared_all = a_tokens & b_tokens
     specific = distinctive(shared_all)
-    if len(specific) < 2 and not (specific and shared_all & place_words()):
+    # On a bill-signing day the shared Statehouse words ("DeWine signs bill") count once, together (see LEGISLATION_BUSY).
+    # They never stand in for the specific word next to a shared place: "Ohio" + "DeWine signs bill" isn't one story.
+    statehouse = 1 if shared_all & BUSY_TODAY else 0
+    if len(specific) + statehouse < 2 and not (specific and shared_all & place_words()):
         return False
     shared = len(a_tokens & b_tokens)
     jaccard = shared / len(a_tokens | b_tokens)
@@ -928,7 +947,7 @@ def _merge_related(clusters, window_hours=18):
         px, py = x["_prof"], y["_prof"]
         shared = px["rich"] & py["rich"]
         phrases = {b for b in px["bigrams"] & py["bigrams"] if bdf.get(b, 0) <= 4 and b not in stock}
-        if phrases and len(distinctive(shared)) >= 4:
+        if phrases and len(distinctive(shared)) + (1 if shared & BUSY_TODAY else 0) >= 4:
             return True
         # The same street in two crime reports ("shooting near May Street" / "shot on May Street"), as long
         # as the street isn't in many of today's groups and the two don't name different places
@@ -1054,12 +1073,15 @@ def prefer_own_copies(items):
 
 def cluster(items):
     """Greedy grouping: each headline joins the first story it closely matches; then a looser second pass."""
-    global COMMON_TODAY
+    global COMMON_TODAY, BUSY_TODAY
     df = {}
     for it in items:
         for t in tokens(it["title"]):
             df[t] = df.get(t, 0) + 1
     COMMON_TODAY = {t for t, k in df.items() if k >= 15 and k / max(1, len(items)) > COMMON_SHARE}
+    busy_day = any(df.get(t, 0) >= LEGISLATION_BUSY_HEADLINES for t in LEGISLATION_BUSY)
+    BUSY_TODAY = set(LEGISLATION_BUSY) if busy_day else set()
+    COMMON_TODAY |= BUSY_TODAY
     items = prefer_own_copies(items)
     clusters = []
     for it in sorted(items, key=lambda x: x["published"]):
