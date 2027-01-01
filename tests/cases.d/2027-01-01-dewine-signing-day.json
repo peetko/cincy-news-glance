@@ -1,0 +1,283 @@
+{
+ "_readme": "Jan 1, 2027: on the outgoing governor's last bill-signing day, different bills showed as one 12-headline Biggest lead.",
+ "grouping": [
+  {
+   "note": "Jan 1, 2027 (Dec 31 signings): the Enquirer's 'Local judges will lose power under bill signed by Gov. Mike DeWine' and 'Gov. Mike DeWine signs bill approving blackout license plates in Ohio', and Local 12's 'New law in Ohio requires all driving tests be conducted in English', joined the data center bill's coverage as one Biggest lead titled by the judges story. They shared only 'DeWine signs bill', which was in most of the day's Statehouse headlines. Each bill is its own story; the data center coverage stays together.",
+   "items": [
+    {
+     "title": "Ohio data centers would keep massive tax breaks under bill sent to Gov. Mike DeWine, despite public backlash",
+     "summary": "In a 3 a.m. vote in the General Assembly, Republican lawmakers passed a bill that lets existing data centers maintain their current tax breaks. It reduces future tax breaks but guarantees data center developers will get them. The post Ohio data centers would keep massive tax brea",
+     "link": "https://signalcincinnati.org/2026/12/17/ohio-data-centers-would-keep-massive-tax-breaks-under-bill-sent-to-gov-mike-dewine-despite-public-backlash/",
+     "outlet": "Signal",
+     "first_seen": "2026-12-17T21:57:28+00:00"
+    },
+    {
+     "title": "Two bills headed for Gov. DeWine could make it harder to sue polluters in Ohio",
+     "summary": "Two bills approved in the waning hours of the Ohio General Assembly’s marathon final floor session could thwart efforts to bring polluters to court. Environmental groups are now urging Gov. Mike DeWine to veto the proposals. The bills started out very different from what they wou",
+     "link": "https://ohiocapitaljournal.com/2026/12/28/two-bills-headed-for-gov-dewine-could-make-it-harder-to-sue-polluters-in-ohio/",
+     "outlet": "Ohio Capital Journal",
+     "first_seen": "2026-12-28T16:21:16+00:00"
+    },
+    {
+     "title": "DeWine issues final vetoes before leaving office",
+     "summary": "Gov. Mike DeWine issued some of his final vetoes in office, including a bill that would have changed state testing requirements and another that would have allowed ivermectin to be sold without a prescription.",
+     "link": "https://local12.com/news/local/ohio-governor-gov-mike-dewine-issues-final-vetoes-before-leaving-office-bills-schools-education-ivermectin-senate-bill-sb-113-249",
+     "outlet": "Local 12",
+     "first_seen": "2026-12-30T14:55:51+00:00"
+    },
+    {
+     "title": "DeWine’s final vetoes: DEI ban in public schools, over-the-counter ivermectin and more",
+     "summary": "As his time in office winds down, Ohio Gov. Mike DeWine has begun issuing his final slate of vetoes on a range of bills recently passed by the General Assembly. Lawmakers sent a total of 56 bills to DeWine’s desk following a 20-hour marathon session that began Dec. 16 and ended a",
+     "link": "https://ohiocapitaljournal.com/2026/12/30/dewines-final-vetoes-dei-ban-in-public-schools-over-the-counter-ivermectin-and-more/",
+     "outlet": "Ohio Capital Journal",
+     "first_seen": "2026-12-30T16:11:51+00:00"
+    },
+    {
+     "title": "Ohio Gov. DeWine signs 'Aspen's Law' on penalties for school zone crashes",
+     "summary": "A bill aimed at increasing penalties for school zone crashes is set to officially become law in Ohio.",
+     "link": "https://www.wlwt.com/article/aspens-law-ohio-governor-mike-dewine-school-zone-crashes-bill/74819345",
+     "outlet": "WLWT",
+     "first_seen": "2026-12-31T01:50:00+00:00"
+    },
+    {
+     "title": "DeWine appoints Republican judge who lost reelection in Hamilton County",
+     "summary": "",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQaXNDNUFXQmFaZ2l0cHppczlmQUUySldNSEY3bFBaUkpScGtIaGtjUEJyanE0eTE1djRFVlBjTGw4eDRRZTRyU3BlNTZmMy1rVzEtRDRGQTFIX0Q2OHhXWmF4V1BHbldqMmhFamJEbTNYT1Y5cFU5N3hUOGZmdlhXWlNWODAybjgtWk5sX0wzQVhiWGlTMjd4Qmx3SHNIMVUxS19Zd0dibTJRSnNTb1JBUUgtQnpWR09iRnhWZUNZdEJsLUNhdWNTMnBxTUY1aC1hLVZlUDJ1R3JJbktNRGc?oc=5",
+     "outlet": "Enquirer",
+     "first_seen": "2026-12-31T16:07:00+00:00"
+    },
+    {
+     "title": "DeWine discusses final legislative decisions as Ohio governor in year-end news conference",
+     "summary": "",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPLWFaV1pZYXpocjRBT3Z5NVd4b0IyY2EtM29RVTc1dmRKSmo2cHlGclBWWGhOS3BSYlpZUk1seUpGZVlySkVUUFR2Ykw5a2ducXYzYl9JWTRRaTFnMm1pX0twT2h4NlZoeUJmOXBvU0paYUJ5NXpocGJCbzZHQjkwSjduS25Fa0liNVQ0VFJNbzM2WlNyWjR4MkpIa0lIeVF4WUZsRkd3bVgtLWlCMTBldS1KUWZ5cDBXVGE3Vi1ha0dUZEVKX1BRTzJn?oc=5",
+     "outlet": "10TV",
+     "first_seen": "2026-12-31T17:21:00+00:00"
+    },
+    {
+     "title": "DeWine faces deadline to sign or veto remaining Ohio bills before midnight",
+     "summary": "",
+     "link": "https://news.google.com/rss/articles/CBMingNBVV95cUxOQjg5Q0poTURvY0poUG11Wm5lcjAwRHZab0lNemh0R0Z0TVBkQmJTSDJ0anV5NUw2Q29KRnJ0Q2lLbDVYRmw1bzRMU1U2NGZUZ3doSHdUUXFyR1JwdkMwUnFVN0dKYUJaZ0ZKMm5XWmlWS19ORFNpU0xjMHpHTHZ2U0xRT0hpM0Z5NXF5YXZVSC1rNEpBeF9mX242bmpiVkNNRzJSZUtEZG44RS1penNHakZ0QjBPVXhEam5ybkRGNWNmQVIxd0E5VGFIVjl1eUR0aEhNWkhad1Q1TDE1TVNqOHZVdzRIMi11WDlWcnZWWHJ4NEduYWNXc3JMZzJocGpYUDdMbHVQRkRiRDVGSHJPR2hwSktyczNUZ1otWmJYWFpRU2JHMmhaV3AwOTFQVXRSckxRcUpCNDhEeDdnMUVSendZS0ZERnFxMjBaOGNWVzUxT0lKVXNVX04tOFZPTnhSaHp0czdvUF9sT0FxbzdEcXFaOVNQbnE5N2xJNzg0VGpNc3ZrOVozQW1yWERod3R6Z0ZsUXRrSDRBNlJudmc?oc=5",
+     "outlet": "WSYX",
+     "first_seen": "2026-12-31T18:34:30+00:00"
+    },
+    {
+     "title": "Data center regulations among bills signed by outgoing Ohio Gov. DeWine",
+     "summary": "Ohio Gov. Mike DeWine has signed a massive bill that puts some regulations on data centers, he announced on Thursday.",
+     "link": "https://www.wcpo.com/news/politics/ohio-politics/ohio-gov-dewine-signs-bill-regulating-data-centers",
+     "outlet": "WCPO",
+     "first_seen": "2026-12-31T20:47:21+00:00"
+    },
+    {
+     "title": "Data center regulations among bills signed by outgoing Ohio Gov. DeWine",
+     "summary": "",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRi1QeWtBOG42eHpfdzhfN0l5TEdReUNrR3F4cEtjcjkzNnV0NEg5dy1XaFRwckRZNEt5VVB4cEdKSmRRYTdXT1I0OWFEVUREUURGRnZtQzV3Z2VUVGhCMFV6Xy1VUXVlRDRaY3A5bHZ2SElVZTlLS1dGbmNsdzFtS3VBd0xDWVpWR2lFeWVLRXpZYjRSTW44bnprd3NUbDc3X3RaNy1kZThoaE41TXc?oc=5",
+     "outlet": "News 5 Cleveland WEWS",
+     "first_seen": "2026-12-31T20:47:21+00:00"
+    },
+    {
+     "title": "DeWine issues more vetoes but signs huge data center bill, though 'it's a work in progress'",
+     "summary": "",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPdDd6Z3JnbmZ1RVkyUldRekFzSFNnSm5TNjI2RVZEOGxNRXRBdk4zWHJ5eHFxUFdWTVNIbE1ST2twVDlwMDYwQjRkTWZxNDBsaTkxY1dPVFliY21laXU1c01vdFBPNjhfWTNhWjQzeEVfWXFibFJKRXR5eHB3UlY1XzdxTEZna2JnRUhWc05sS01tS0duY3BJR3pQZ0NDZ1pFaUNHNkM4UXRjN2hOdHF0STJsZkprTE9ZbWtZbXlidTF6ZTd2V0hiOXVwVWZtcUxVclBISkZVRC16SEl4elBZWkw5WQ?oc=5",
+     "outlet": "Statehouse News Bureau",
+     "first_seen": "2026-12-31T20:52:00+00:00"
+    },
+    {
+     "title": "Ohio Gov. DeWine signs major data center regulations",
+     "summary": "",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Md3pzckd1X2hEYy11YnJjOUEweXR3LW81OEhjOTdaNW9fUms5a1hqdTh6SEdpNHJMZUVsR1BESE9VaG9ETHg0UGJIc2QyTDJXYndWTHZQcUlZVkFWeHFnSjc4eWZucXlTa3R1X2hHZllZTUFpUnczY2xpWDR1Y0XSAYQBQVVfeXFMT1YwR1ZXRndER0Q2a2N6SWFVWGJJN013ZTgzQ2xVVDEtRjd2U0lRRTY5X2RhaDJYdDB2bjBCemQyMmt5bmt3TTFvQ2s4TTRrN19MRzAzLXF1WGRyVkp6MGlqbndJSnZUUVc0dE1KQlB1dGt5aS1mNjZwTmU2MTVQbkYzb2tN?oc=5",
+     "outlet": "FOX 8 News",
+     "first_seen": "2026-12-31T21:44:45+00:00"
+    },
+    {
+     "title": "DeWine vetoes landlord provisions in Ohio bill that would have limited local renter protections",
+     "summary": "",
+     "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOOU9ud0s0Y2hUWkpnSmp0aV9OTXZQS0NnY1FDUlpzVEhMUXQyREdzTzg3Slc4Qllja2tycUxULWZoSlcxaFRLdU9ZWjJjMXVPbFVoZWJaQUZneTRoeEFmaUdXaFhrVmdBZ0Qxb3JQT3lrMXhSRnNLQm1uUm8tSFk1NTNoVGFfX3ZPNWhYU01TS0FLUWZLTFRQWk9ZdEo0U2FxaHl5R0hJRF9aMURPUTVBYkotNTdhZlNkaTJtcjFiNzFZUXF2U1U3RkJMSFYybmJQQ09pdmRKTllfRVo3eXBJdUkzNXo1NjlBZ3RVQXJYV19sU1FqMWdJSkdVbU9PdE9HWklN?oc=5",
+     "outlet": "wtol.com",
+     "first_seen": "2026-12-31T21:55:00+00:00"
+    },
+    {
+     "title": "DeWine OKs major data center law. What it means for Ohioans, Big Tech",
+     "summary": "",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQYlVhcldkVWYzNmtSZzVvRWNpZVZwMG9mTmJEYVE3N1I2YU9qbUxqR2p2Ml9xTFAtQUNCRy1ZQnAtSWpscEFDYU9CbDdKVGxwQnBDekR3cEdfbURyX3ZMMXI5SmQ3cjVNd2dkZHhEaExZYTBNQ3Q2S1d5NWtubXNXVVU1VHRwc2NWUnBhYWlNTC15dHZlQ0V3QTdjZ2xNXzQ2cHFsVEVBdzhJSTdmYS0zZXNWRi1uTXV5OERsWmFqNHRhTFdndEZ6d0FrV2J4N1VMWWNj?oc=5",
+     "outlet": "The Columbus Dispatch",
+     "first_seen": "2026-12-31T22:22:00+00:00"
+    },
+    {
+     "title": "Gov. Mike DeWine signs bill approving blackout license plates in Ohio",
+     "summary": "",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZ291LWNMRFZGbFNYMkt5X3E3aGNNNzlDREp6Sk5pV25KTjZJMmZyRV8xN21rWlhlVHowZWZ2TEdxVFdsOXlscHhFSVNscVpBXzg3NjdyTVRSdVp6dXF3OWU5dVNXaHdnRktjZVNMVy12ZG14V25HWWtVWC1FbldUcjdCTTFiRHlESlh5djByWEYtSHZERFE4Z0pZX2xmMzFUbEtYM3IzTzJHbE1fQkJrNXhoVnJ6aXZTNm9fMGZWbVlwRENMVVZTVVJB?oc=5",
+     "outlet": "Enquirer",
+     "first_seen": "2026-12-31T22:26:00+00:00"
+    },
+    {
+     "title": "DeWine signs data center bill, vetoes language eliminating Section 8 protections",
+     "summary": "",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQOUJjbHJWX1VNYnFwWGl1b0FDakJPWjhSTDlvNkxKeVNEbTBZZnBBckpDS0htenBpOGNwYmwxS3hoZ3ZYdGtIUURRZC13Vjd5WmVmOWRQOXhENldoSV9TLUpTVl9Ha2d2WjJvdnAtQVF2Rmg2LTVxX2RGcUp0a28xZ0dmNEs3S1VFNlhUY0gtT3BSbk94MzFaVGtYdmVmbFZhN2JrZ3h4cFBTUm9CLVEtaG5zWDdXLXduNjRfTlV2U3hEVGo0VUV1VFI1dFZ4MXQ1Qllz?oc=5",
+     "outlet": "NewsBreak: Local News & Alerts",
+     "first_seen": "2026-12-31T22:34:06+00:00"
+    },
+    {
+     "title": "New law in Ohio requires all driving tests be conducted in English",
+     "summary": "A sweeping set of changes is coming to Ohio after Gov. Mike DeWine signed several bills into law on Thursday.",
+     "link": "https://local12.com/news/local/new-law-ohio-requires-all-driving-test-be-conducted-english-columbus-lame-duck-session-governor-mike-dewine-bill-bills-laws-legal-testing-drivers-drive-cars-traffic-vehicles",
+     "outlet": "Local 12",
+     "first_seen": "2027-01-01T02:17:23+00:00"
+    },
+    {
+     "title": "Gov. DeWine signs bill imposing new rules on Ohio data centers",
+     "summary": "Ohio Gov. Mike DeWine signed a law limiting data center tax breaks and requiring companies to cover electricity and utility costs.",
+     "link": "https://local12.com/news/local/gov-mike-dewine-signs-bill-ohio-data-centers-imposing-new-rules-cincinnati-capped-percentage-consumer-alerts-legislature-latest-laws-statewide",
+     "outlet": "Local 12",
+     "first_seen": "2027-01-01T06:24:49+00:00"
+    },
+    {
+     "title": "Local judges will lose power under bill signed by Gov. Mike DeWine",
+     "summary": "",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMU9udERfVWVkNkYtc21JYXVnV1RTQ19wczVxUzFRTThfaGpvVUo5cEl0aXc2QUdoNUI5NEIzaTNvZmw2eXgtT29ZT3g1VXVaa0t2Q2VNa0s3dFRCakFXTVlwRnJNQjFqc3kwa29BUFFQaWJnSTZWMF9mVWFmSTBzWWNRLWJTZ0U3WTJQVGJXd2RfZ2kwdVNZbHFlNFdWbHRXRVItakFsblFDSDMyNTNVSFMxVXlia2lrQ1RwUUVXMnVKQmg2QTRIbzIzbm5ndVJHb3ZLcVpOUzQ?oc=5",
+     "outlet": "Enquirer",
+     "first_seen": "2027-01-01T13:41:00+00:00"
+    }
+   ],
+   "apart": [
+    [
+     0,
+     18
+    ],
+    [
+     8,
+     18
+    ],
+    [
+     9,
+     18
+    ],
+    [
+     10,
+     18
+    ],
+    [
+     11,
+     18
+    ],
+    [
+     13,
+     18
+    ],
+    [
+     15,
+     18
+    ],
+    [
+     17,
+     18
+    ],
+    [
+     0,
+     14
+    ],
+    [
+     8,
+     14
+    ],
+    [
+     9,
+     14
+    ],
+    [
+     10,
+     14
+    ],
+    [
+     11,
+     14
+    ],
+    [
+     13,
+     14
+    ],
+    [
+     14,
+     15
+    ],
+    [
+     14,
+     17
+    ],
+    [
+     0,
+     16
+    ],
+    [
+     8,
+     16
+    ],
+    [
+     9,
+     16
+    ],
+    [
+     10,
+     16
+    ],
+    [
+     11,
+     16
+    ],
+    [
+     13,
+     16
+    ],
+    [
+     15,
+     16
+    ],
+    [
+     16,
+     17
+    ],
+    [
+     14,
+     18
+    ],
+    [
+     16,
+     18
+    ],
+    [
+     14,
+     16
+    ]
+   ],
+   "together": [
+    [
+     0,
+     8
+    ],
+    [
+     0,
+     9
+    ],
+    [
+     0,
+     10
+    ],
+    [
+     0,
+     11
+    ],
+    [
+     0,
+     13
+    ],
+    [
+     0,
+     15
+    ],
+    [
+     0,
+     17
+    ]
+   ]
+  }
+ ]
+}
