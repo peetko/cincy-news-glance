@@ -1,0 +1,2776 @@
+{
+ "generated_at": "2027-01-02T00:45:26.439328+00:00",
+ "site_version": "ae611a2c730e",
+ "weather": {
+  "ok": true,
+  "date": "2027-01-01",
+  "high": 47,
+  "low": 33,
+  "climate": {
+   "ok": true,
+   "date": "2027-01-01",
+   "normal_high": 40,
+   "normal_low": 25,
+   "record_high": 69,
+   "record_high_years": [
+    "1876"
+   ],
+   "record_low": -4,
+   "record_low_years": [
+    "1968"
+   ],
+   "since": "1873"
+  },
+  "as_of": "2027-01-02T00:45:26.439328+00:00",
+  "temp": 44,
+  "short": "Cloudy",
+  "is_day": false,
+  "change": {
+   "text": "No big changes in the next 24 hours",
+   "level": "none",
+   "details": []
+  },
+  "alerts": []
+ },
+ "meetings": {
+  "ok": false,
+  "day": null,
+  "is_today": null,
+  "meetings": null
+ },
+ "games": [
+  {
+   "team": "Bengals",
+   "stadium": "paycor",
+   "colors": [
+    "#FB4F14",
+    "#000000"
+   ],
+   "home": true,
+   "opponent": "Ravens",
+   "start": "2027-01-01T01:15Z",
+   "state": "post",
+   "detail": "Final/OT",
+   "score": [
+    "37",
+    "30"
+   ],
+   "result": "W",
+   "odds": null
+  }
+ ],
+ "timer_token_expires": "2027-03-31",
+ "pending_cases": 0,
+ "developing": null,
+ "lead": {
+  "city": "cpd-38-year-old-man-killed-in-south-fairmount-shooting",
+  "general": "gov-dewine-signs-sweeping-data-center-regulation-bill-into-l",
+  "why": {
+   "city": "kept previous lead (challenger 3.03 < 1.25\u00d7 2.64)",
+   "general": "same lead as last run"
+  }
+ },
+ "counts": {
+  "stories": 30,
+  "city": 3,
+  "city_national": 0
+ },
+ "stories": [
+  {
+   "id": "gov-dewine-signs-sweeping-data-center-regulation-bill-into-l",
+   "title": "Gov. DeWine signs sweeping data center regulation bill into law",
+   "link": "https://www.wlwt.com/article/gov-dewine-signs-sweeping-data-center-regulation-bill-into-law/74826856",
+   "outlet": "WLWT",
+   "summary": "Ohio Gov. Mike DeWine has signed a sweeping data center regulation bill into law. The legislation aims to address a wide range of data center issues, including by banning public officials from signing non-disclosure agreements and requiring large data centers to pay for their own",
+   "outlets": [
+    "Local 12",
+    "Signal",
+    "WCPO",
+    "WLWT"
+   ],
+   "links": {
+    "Local 12": "https://local12.com/news/local/dewine-signs-ohio-data-center-bill-limiting-some-tax-incentives-ending-breaks-governor-regulations-taxes-taxpayers-electricity-bill-hb-176-cincinnati-ohio",
+    "Signal": "https://signalcincinnati.org/2026/12/17/ohio-data-centers-would-keep-massive-tax-breaks-under-bill-sent-to-gov-mike-dewine-despite-public-backlash/",
+    "WCPO": "https://www.wcpo.com/news/politics/ohio-politics/ohio-gov-dewine-signs-bill-regulating-data-centers",
+    "WLWT": "https://www.wlwt.com/article/gov-dewine-signs-sweeping-data-center-regulation-bill-into-law/74826856"
+   },
+   "outlet_count": 4,
+   "first_seen": "2026-12-17T21:57:28+00:00",
+   "updated": "2027-01-01T23:12:40+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "yes",
+   "is_big": true,
+   "is_new": false,
+   "developing": false,
+   "score": 8.501,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "yes",
+    "place_evidence": "cincinnati",
+    "local": true,
+    "ohio": true,
+    "breaking_word": null,
+    "newsrooms_for_alert": [
+     "Local 12",
+     "Signal",
+     "WCPO",
+     "WLWT"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "Signal",
+      "Ohio data centers would keep massive tax breaks under bill sent to Gov. Mike DeWine, despite public backlash"
+     ],
+     [
+      "WCPO",
+      "Data center regulations among bills signed by outgoing Ohio Gov. DeWine"
+     ],
+     [
+      "Local 12",
+      "Gov. DeWine signs bill imposing new rules on Ohio data centers"
+     ],
+     [
+      "WLWT",
+      "Gov. DeWine signs sweeping data center regulation bill into law"
+     ],
+     [
+      "Local 12",
+      "New law in Ohio requires all driving tests be conducted in English"
+     ],
+     [
+      "Local 12",
+      "Here's what changes data centers in Ohio will see after new law is signed"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "trihealth-reports-cybersecurity-incident-involving-unauthori",
+   "title": "TriHealth reports cybersecurity incident involving unauthorized computer access",
+   "link": "https://www.wcpo.com/news/local-news/hamilton-county/cincinnati/trihealth-reports-cybersecurity-incident-involving-unauthorized-computer-access",
+   "outlet": "WCPO",
+   "summary": "TriHealth said a recent \"cybersecurity incident\" involved unauthorized access to its computer systems, prompting an investigation.",
+   "outlets": [
+    "Local 12",
+    "WCPO"
+   ],
+   "links": {
+    "Local 12": "https://local12.com/news/local/trihealth-investigates-cybersecurity-incident-involving-unauthorized-access-to-systems-hack-hacking-files-customers-consumers-medical-medicine-cyber-security-cincinnati-ohio",
+    "WCPO": "https://www.wcpo.com/news/local-news/hamilton-county/cincinnati/trihealth-reports-cybersecurity-incident-involving-unauthorized-computer-access"
+   },
+   "outlet_count": 2,
+   "first_seen": "2027-01-01T01:07:03+00:00",
+   "updated": "2027-01-01T23:51:13+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "yes",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 5.161,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "yes",
+    "place_evidence": "cincinnati",
+    "local": true,
+    "ohio": false,
+    "breaking_word": null,
+    "newsrooms_for_alert": [
+     "Local 12",
+     "WCPO"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "Local 12",
+      "TriHealth investigates cybersecurity incident involving unauthorized access to systems"
+     ],
+     [
+      "WCPO",
+      "TriHealth reports cybersecurity incident involving unauthorized computer access"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "cybersecurity-experts-weigh-in-after-trihealth-warns-patient",
+   "title": "Cybersecurity experts weigh in after TriHealth warns patients of recent data breach",
+   "link": "https://www.wlwt.com/article/cybersecurity-experts-weigh-in-after-trihealth-warns-of-data-breach/74828002",
+   "outlet": "WLWT",
+   "summary": "TriHealth patients are waiting to learn whether their personal information was exposed after the health system reported an unauthorized intrusion into its computer systems Monday.",
+   "outlets": [
+    "FOX19",
+    "WLWT"
+   ],
+   "links": {
+    "FOX19": "https://www.fox19.com/2026/12/31/trihealth-hit-with-cybersecurity-breach-patient-care-operations-unaffected/",
+    "WLWT": "https://www.wlwt.com/article/cybersecurity-experts-weigh-in-after-trihealth-warns-of-data-breach/74828002"
+   },
+   "outlet_count": 2,
+   "first_seen": "2026-12-31T23:51:01+00:00",
+   "updated": "2027-01-01T23:31:00+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "maybe",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 4.879,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "maybe",
+    "place_evidence": null,
+    "local": true,
+    "ohio": false,
+    "breaking_word": null,
+    "newsrooms_for_alert": [
+     "FOX19",
+     "WLWT"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "FOX19",
+      "TriHealth hit with cybersecurity breach, patient care and operations unaffected"
+     ],
+     [
+      "WLWT",
+      "TriHealth warns patients of data breach; unclear if personal information compromised"
+     ],
+     [
+      "WLWT",
+      "Cybersecurity experts weigh in after TriHealth warns patients of recent data breach"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "tri-state-welcomes-first-babies-of-2027",
+   "title": "Tri-State welcomes first babies of 2027",
+   "link": "https://www.fox19.com/2027/01/01/tri-state-welcomes-first-babies-2027/",
+   "outlet": "FOX19",
+   "summary": "The first babies born in 2027 are here",
+   "outlets": [
+    "FOX19",
+    "Local 12"
+   ],
+   "links": {
+    "FOX19": "https://www.fox19.com/2027/01/01/tri-state-welcomes-first-babies-2027/",
+    "Local 12": "https://local12.com/news/local/first-babies-born-2027-hospitals-christ-university-cincinnati-bethesda-st-elizabeth-onesie"
+   },
+   "outlet_count": 2,
+   "first_seen": "2027-01-01T16:58:00+00:00",
+   "updated": "2027-01-01T20:31:06+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "yes",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 2.96,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "yes",
+    "place_evidence": "Cincinnati",
+    "local": true,
+    "ohio": false,
+    "breaking_word": null,
+    "newsrooms_for_alert": [
+     "FOX19",
+     "Local 12"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "Local 12",
+      "First babies born in 2027 at Tri-State hospitals"
+     ],
+     [
+      "FOX19",
+      "Tri-State welcomes first babies of 2027"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "new-kentucky-law-raises-age-limit-for-paid-fantasy-sports",
+   "title": "New Kentucky law raises age limit for paid fantasy sports",
+   "link": "https://www.fox19.com/2027/01/01/new-kentucky-law-raises-age-limit-paid-fantasy-sports/",
+   "outlet": "FOX19",
+   "summary": "House Bill 757 makes the minimum age to legally play paid fantasy sports 21",
+   "outlets": [
+    "FOX19"
+   ],
+   "links": {
+    "FOX19": "https://www.fox19.com/2027/01/01/new-kentucky-law-raises-age-limit-paid-fantasy-sports/"
+   },
+   "outlet_count": 1,
+   "first_seen": "2027-01-01T23:41:23+00:00",
+   "updated": "2027-01-01T23:41:23+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "maybe",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 2.929,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "maybe",
+    "place_evidence": null,
+    "local": true,
+    "ohio": false,
+    "breaking_word": null,
+    "newsrooms_for_alert": [
+     "FOX19"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "FOX19",
+      "New Kentucky law raises age limit for paid fantasy sports"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "jd-vance-attends-bengals-new-year-s-eve-game-against-ravens",
+   "title": "JD Vance attends Bengals' New Year's Eve game against Ravens",
+   "link": "https://www.wlwt.com/article/jd-vance-spotted-in-attendance-at-bengals-new-years-eve-game/74827273",
+   "outlet": "WLWT",
+   "summary": "Tens of thousands of fans flocked to see the Bengals play in primetime against the Baltimore Ravens on Thursday night at Paycor Stadium. Among them was one of the team's most well-known supporters: Vice President JD Vance.",
+   "outlets": [
+    "FOX19",
+    "Local 12",
+    "WCPO",
+    "WLWT"
+   ],
+   "links": {
+    "FOX19": "https://www.fox19.com/2027/01/01/bengals-vs-ravens-game-updates/",
+    "Local 12": "https://local12.com/news/local/vance-posts-photo-from-nye-bengals-game-jd-paycor-ravens-family-sons-who-dey",
+    "WCPO": "https://www.wcpo.com/news/local-news/i-do-before-who-dey-couple-weds-at-bengals-ravens-tailgate",
+    "WLWT": "https://www.wlwt.com/article/jd-vance-spotted-in-attendance-at-bengals-new-years-eve-game/74827273"
+   },
+   "outlet_count": 4,
+   "first_seen": "2026-12-30T21:03:03+00:00",
+   "updated": "2027-01-01T20:58:19+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "yes",
+   "is_big": true,
+   "is_new": false,
+   "developing": false,
+   "score": 2.927,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "yes",
+    "place_evidence": "The Banks",
+    "local": true,
+    "ohio": false,
+    "breaking_word": null,
+    "newsrooms_for_alert": [
+     "FOX19",
+     "Local 12",
+     "WCPO",
+     "WLWT"
+    ],
+    "remembered": true,
+    "downweighted": true,
+    "versions": [
+     [
+      "WCPO",
+      "Bengals primetime game, free concert expected to bring crowds to The Banks on New Year's Eve"
+     ],
+     [
+      "FOX19",
+      "Bengals vs Ravens: Game updates"
+     ],
+     [
+      "WLWT",
+      "JD Vance attends Bengals' New Year's Eve game against Ravens"
+     ],
+     [
+      "Local 12",
+      "'Who Dey nation as your witness': Kentucky couple says 'I do' ahead of Bengals game"
+     ],
+     [
+      "WCPO",
+      "'I do' before 'Who Dey': Couple weds at Bengals tailgate"
+     ],
+     [
+      "Local 12",
+      "Vance posts photo from NYE Bengals game"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "ohio-parole-board-unanimously-recommends-against-clemency-fo",
+   "title": "Ohio parole board unanimously recommends against clemency for man who killed Butler County father",
+   "link": "https://www.wlwt.com/article/parole-board-recommends-against-clemency-for-man-who-killed-father/74827434",
+   "outlet": "WLWT",
+   "summary": "The Ohio Parole Board has unanimously recommended against clemency for a man sentenced to death for killing a Liberty Township father nearly 18 years ago.",
+   "outlets": [
+    "WLWT"
+   ],
+   "links": {
+    "WLWT": "https://www.wlwt.com/article/parole-board-recommends-against-clemency-for-man-who-killed-father/74827434"
+   },
+   "outlet_count": 1,
+   "first_seen": "2027-01-01T23:17:00+00:00",
+   "updated": "2027-01-01T23:32:00+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "other",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 2.854,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "other",
+    "place_evidence": "Butler County",
+    "local": true,
+    "ohio": true,
+    "breaking_word": null,
+    "newsrooms_for_alert": [
+     "WLWT"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "WLWT",
+      "Ohio parole board unanimously recommends against clemency for man who killed Butler County father"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "hundreds-gather-at-seton-to-remember-beloved-mentor-officer",
+   "title": "Hundreds gather at Seton to remember beloved mentor, Officer Jim Robb",
+   "link": "https://www.fox19.com/2027/01/01/hundreds-gather-seton-remember-beloved-mentor-officer-jim-robb/",
+   "outlet": "FOX19",
+   "summary": "Officer Jim Robb died of ALS Dec. 27 at 67.",
+   "outlets": [
+    "FOX19"
+   ],
+   "links": {
+    "FOX19": "https://www.fox19.com/2027/01/01/hundreds-gather-seton-remember-beloved-mentor-officer-jim-robb/"
+   },
+   "outlet_count": 1,
+   "first_seen": "2027-01-01T23:28:36+00:00",
+   "updated": "2027-01-01T23:28:36+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "maybe",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 2.827,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "maybe",
+    "place_evidence": null,
+    "local": true,
+    "ohio": false,
+    "breaking_word": null,
+    "newsrooms_for_alert": [
+     "FOX19"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "FOX19",
+      "Hundreds gather at Seton to remember beloved mentor, Officer Jim Robb"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "restaurant-holds-benefit-after-nky-man-lost-home-in-christma",
+   "title": "Restaurant holds benefit after NKY man lost home in Christmas Day fire",
+   "link": "https://www.fox19.com/2027/01/01/restaurant-holds-benefit-after-nky-man-lost-home-christmas-day-fire/",
+   "outlet": "FOX19",
+   "summary": "The man lost nearly everything in the fire, escaping with a few clothes from the dryer",
+   "outlets": [
+    "FOX19"
+   ],
+   "links": {
+    "FOX19": "https://www.fox19.com/2027/01/01/restaurant-holds-benefit-after-nky-man-lost-home-christmas-day-fire/"
+   },
+   "outlet_count": 1,
+   "first_seen": "2027-01-01T22:57:29+00:00",
+   "updated": "2027-01-01T22:57:29+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "maybe",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 2.593,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "maybe",
+    "place_evidence": null,
+    "local": true,
+    "ohio": false,
+    "breaking_word": "fire",
+    "newsrooms_for_alert": [
+     "FOX19"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "FOX19",
+      "Restaurant holds benefit after NKY man lost home in Christmas Day fire"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "indiana-changes-how-children-under-16-can-use-social-media-n",
+   "title": "Indiana changes how children under 16 can use social media; new law faces court challenge",
+   "link": "https://local12.com/news/local/indiana-changes-how-children-under-16-can-use-social-media-new-law-faces-court-challenge-teens-teenagers-internet-online-facebook-twitter-x-instagram-tiktok-parental-permission-parents-safety-controls-first-amendment-lawsuit",
+   "outlet": "Local 12",
+   "summary": "A new Indiana law taking effect on Friday will change how children under 16 use some social media platforms.",
+   "outlets": [
+    "Local 12",
+    "WLWT"
+   ],
+   "links": {
+    "Local 12": "https://local12.com/news/local/indiana-changes-how-children-under-16-can-use-social-media-new-law-faces-court-challenge-teens-teenagers-internet-online-facebook-twitter-x-instagram-tiktok-parental-permission-parents-safety-controls-first-amendment-lawsuit",
+    "WLWT": "https://www.wlwt.com/article/indiana-new-child-social-media-laws-january-1-2027/74816667"
+   },
+   "outlet_count": 2,
+   "first_seen": "2026-12-30T12:56:00+00:00",
+   "updated": "2027-01-01T19:38:29+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "maybe",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 2.558,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "maybe",
+    "place_evidence": null,
+    "local": true,
+    "ohio": false,
+    "breaking_word": null,
+    "newsrooms_for_alert": [
+     "Local 12",
+     "WLWT"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "WLWT",
+      "Indiana to roll out new child social media law on January 1"
+     ],
+     [
+      "Local 12",
+      "Indiana changes how children under 16 can use social media; new law faces court challenge"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "cincinnati-police-new-year-s-day-shooting-leaves-man-dead-on",
+   "title": "Cincinnati police: New Year's Day shooting leaves man dead on Esmonde Street",
+   "link": "https://www.wcpo.com/news/local-news/hamilton-county/cincinnati/cincinnati-police-new-years-day-shooting-leaves-man-dead-on-esmonde-street",
+   "outlet": "WCPO",
+   "summary": "A man was shot and killed in the early hours of New Year's Day, according to the Cincinnati Police Department.",
+   "outlets": [
+    "Local 12",
+    "WCPO"
+   ],
+   "links": {
+    "Local 12": "https://local12.com/news/local/man-shot-killed-hours-new-year-cincinnati-neighborhood-south-fairmount-esmonde-homicide-suspects-kyle-lester",
+    "WCPO": "https://www.wcpo.com/news/local-news/hamilton-county/cincinnati/cincinnati-police-new-years-day-shooting-leaves-man-dead-on-esmonde-street"
+   },
+   "outlet_count": 2,
+   "first_seen": "2027-01-01T16:46:11+00:00",
+   "updated": "2027-01-01T19:34:09+00:00",
+   "is_city": true,
+   "national": false,
+   "city_reasons": [
+    "Police"
+   ],
+   "city_score": 3.0,
+   "place": "yes",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 2.527,
+   "city_rank": 3.032,
+   "why": {
+    "matches": [
+     {
+      "group": "Police",
+      "term": "Cincinnati police",
+      "where": "headline",
+      "outlet": "WCPO",
+      "points": 3.0
+     }
+    ],
+    "place": "yes",
+    "place_evidence": "Cincinnati",
+    "local": true,
+    "ohio": false,
+    "breaking_word": "shooting",
+    "newsrooms_for_alert": [
+     "Local 12",
+     "WCPO"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "Local 12",
+      "Man shot and killed hours into the new year in Cincinnati neighborhood"
+     ],
+     [
+      "WCPO",
+      "Cincinnati police: New Year's Day shooting leaves man dead on Esmonde Street"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "renewed-opposition-as-clermont-county-housing-proposal-retur",
+   "title": "Renewed opposition as Clermont County housing proposal returns with new zoning bid",
+   "link": "https://local12.com/news/local/renewed-opposition-clermont-county-housing-proposal-returns-with-new-zoning-bid-agriculture-batavia-residential-residents-homes-home-building-construction-cincinnati-ohio",
+   "outlet": "Local 12",
+   "summary": "A proposed housing development south of downtown Batavia is back on the table more than a year after voters rejected an earlier version of the project and the zoning designation behind it.The more than 140-acre property",
+   "outlets": [
+    "Local 12"
+   ],
+   "links": {
+    "Local 12": "https://local12.com/news/local/renewed-opposition-clermont-county-housing-proposal-returns-with-new-zoning-bid-agriculture-batavia-residential-residents-homes-home-building-construction-cincinnati-ohio"
+   },
+   "outlet_count": 1,
+   "first_seen": "2027-01-01T22:40:43+00:00",
+   "updated": "2027-01-01T22:40:43+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "other",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 2.475,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "other",
+    "place_evidence": "Clermont County",
+    "local": true,
+    "ohio": false,
+    "breaking_word": null,
+    "newsrooms_for_alert": [
+     "Local 12"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "Local 12",
+      "Renewed opposition as Clermont County housing proposal returns with new zoning bid"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "the-local-stories-readers-couldn-t-stop-clicking-on-the-loca",
+   "title": "The local stories readers couldn\u2019t stop clicking on the Local 12 website in 2026",
+   "link": "https://local12.com/news/local/-cincinnati-news-year-in-review-most-read-stories-2026-fiona-bengals-crime",
+   "outlet": "Local 12",
+   "summary": "From a beloved Cincinnati Zoo hippo to unusual local discoveries, major court cases and homes that drew plenty of online attention, these stories were among the local coverage readers spent time with in 2026.",
+   "outlets": [
+    "Local 12"
+   ],
+   "links": {
+    "Local 12": "https://local12.com/news/local/-cincinnati-news-year-in-review-most-read-stories-2026-fiona-bengals-crime"
+   },
+   "outlet_count": 1,
+   "first_seen": "2027-01-01T22:23:21+00:00",
+   "updated": "2027-01-01T22:23:21+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "yes",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 2.359,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "yes",
+    "place_evidence": "Cincinnati",
+    "local": true,
+    "ohio": false,
+    "breaking_word": null,
+    "newsrooms_for_alert": [
+     "Local 12"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "Local 12",
+      "The local stories readers couldn\u2019t stop clicking on the Local 12 website in 2026"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "deputies-rescue-sea-lion-stranded-on-roadway-after-storm",
+   "title": "Deputies rescue sea lion stranded on roadway after storm",
+   "link": "https://local12.com/news/offbeat/deputies-rescue-sea-lion-stranded-on-roadway-after-storm",
+   "outlet": "Local 12",
+   "summary": "Southern California is dealing with heavy rain, flooding, and tornado threats as severe weather impacts the region.",
+   "outlets": [
+    "Local 12"
+   ],
+   "links": {
+    "Local 12": "https://local12.com/news/offbeat/deputies-rescue-sea-lion-stranded-on-roadway-after-storm"
+   },
+   "outlet_count": 1,
+   "first_seen": "2027-01-01T22:09:06+00:00",
+   "updated": "2027-01-01T22:09:06+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "maybe",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 2.267,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "maybe",
+    "place_evidence": null,
+    "local": true,
+    "ohio": false,
+    "breaking_word": "tornado",
+    "newsrooms_for_alert": [
+     "Local 12"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "Local 12",
+      "Deputies rescue sea lion stranded on roadway after storm"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "cpd-38-year-old-man-killed-in-south-fairmount-shooting",
+   "title": "CPD: 38-year-old man killed in South Fairmount shooting",
+   "link": "https://www.wlwt.com/article/cpd-38-year-old-man-killed-in-south-fairmount-shooting/74827134",
+   "outlet": "WLWT",
+   "summary": "Cincinnati police say that a 38-year-old man is dead after a shooting broke out in South Fairmount in the early hours of New Year's Day.",
+   "outlets": [
+    "FOX19",
+    "WLWT"
+   ],
+   "links": {
+    "FOX19": "https://www.fox19.com/2027/01/01/38-year-old-man-fatally-shot-south-fairmount-police-say/",
+    "WLWT": "https://www.wlwt.com/article/cpd-38-year-old-man-killed-in-south-fairmount-shooting/74827134"
+   },
+   "outlet_count": 2,
+   "first_seen": "2027-01-01T16:42:27+00:00",
+   "updated": "2027-01-01T18:44:00+00:00",
+   "is_city": true,
+   "national": false,
+   "city_reasons": [
+    "Police"
+   ],
+   "city_score": 3.0,
+   "place": "yes",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 2.198,
+   "city_rank": 2.638,
+   "why": {
+    "matches": [
+     {
+      "group": "Police",
+      "term": "CPD",
+      "where": "headline",
+      "outlet": "WLWT",
+      "points": 3.0
+     }
+    ],
+    "place": "yes",
+    "place_evidence": "Fairmount",
+    "local": true,
+    "ohio": false,
+    "breaking_word": "shooting",
+    "newsrooms_for_alert": [
+     "FOX19",
+     "WLWT"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "FOX19",
+      "38-year-old man fatally shot in South Fairmount, police say"
+     ],
+     [
+      "WLWT",
+      "CPD: 38-year-old man killed in South Fairmount shooting"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "ohio-will-soon-require-public-schools-to-show-controversial",
+   "title": "Ohio will soon require public schools to show controversial 'fetal development' video",
+   "link": "https://local12.com/news/local/ohio-will-soon-require-public-schools-show-controversial-fetal-development-video-controversy-baby-olivia-act-abortion-abort-medical-medicine-classroom-science",
+   "outlet": "Local 12",
+   "summary": "A new Ohio law will soon require public school students to watch a fetal development video that critics and some health experts say is misleading and politically motivated.",
+   "outlets": [
+    "Local 12"
+   ],
+   "links": {
+    "Local 12": "https://local12.com/news/local/ohio-will-soon-require-public-schools-show-controversial-fetal-development-video-controversy-baby-olivia-act-abortion-abort-medical-medicine-classroom-science"
+   },
+   "outlet_count": 1,
+   "first_seen": "2027-01-01T21:30:00+00:00",
+   "updated": "2027-01-01T21:30:00+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "maybe",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 2.034,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "maybe",
+    "place_evidence": null,
+    "local": true,
+    "ohio": true,
+    "breaking_word": null,
+    "newsrooms_for_alert": [
+     "Local 12"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "Local 12",
+      "Ohio will soon require public schools to show controversial 'fetal development' video"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "hoxworth-offers-special-gift-to-anyone-who-donates-blood-in",
+   "title": "Hoxworth offers special gift to anyone who donates blood in January",
+   "link": "https://local12.com/news/local/hoxworth-offers-special-gift-to-anyone-who-donates-blood-in-january",
+   "outlet": "Local 12",
+   "summary": "People planning to donate blood in the new year can get a special gift from Hoxworth.",
+   "outlets": [
+    "Local 12"
+   ],
+   "links": {
+    "Local 12": "https://local12.com/news/local/hoxworth-offers-special-gift-to-anyone-who-donates-blood-in-january"
+   },
+   "outlet_count": 1,
+   "first_seen": "2027-01-01T20:38:25+00:00",
+   "updated": "2027-01-01T20:38:25+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "maybe",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 1.762,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "maybe",
+    "place_evidence": null,
+    "local": true,
+    "ohio": false,
+    "breaking_word": null,
+    "newsrooms_for_alert": [
+     "Local 12"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "Local 12",
+      "Hoxworth offers special gift to anyone who donates blood in January"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "glow-wild-adult-only-event-lights-up-cincinnati-nature-cente",
+   "title": "Glow Wild: Adult-only event lights up Cincinnati Nature Center for nighttime experience",
+   "link": "https://local12.com/news/local/glow-wild-adult-only-event-lights-up-cincinnati-nature-center-nighttime-experience-trail-trails-outdoors-drinks-beer-liquor-bar-food-installations-displays-art-artists-blink-tickets",
+   "outlet": "Local 12",
+   "summary": "A mile of illuminated trails, live music, and art installations are set to transform the Cincinnati Nature Center into a light-filled nigtimme experience on Saturday.",
+   "outlets": [
+    "Local 12"
+   ],
+   "links": {
+    "Local 12": "https://local12.com/news/local/glow-wild-adult-only-event-lights-up-cincinnati-nature-center-nighttime-experience-trail-trails-outdoors-drinks-beer-liquor-bar-food-installations-displays-art-artists-blink-tickets"
+   },
+   "outlet_count": 1,
+   "first_seen": "2027-01-01T20:11:29+00:00",
+   "updated": "2027-01-01T20:11:29+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "yes",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 1.635,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "yes",
+    "place_evidence": "Cincinnati",
+    "local": true,
+    "ohio": false,
+    "breaking_word": null,
+    "newsrooms_for_alert": [
+     "Local 12"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "Local 12",
+      "Glow Wild: Adult-only event lights up Cincinnati Nature Center for nighttime experience"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "a-wedding-in-white-and-black-stripes-bengals-superfans-get",
+   "title": "\ufeffA wedding in white and black stripes: Bengals superfans get married at New Year's Eve tailgate",
+   "link": "https://www.wlwt.com/article/two-bengals-superfans-get-married-at-new-years-eve-tailgate/74827770",
+   "outlet": "WLWT",
+   "summary": "You may be a Bengals superfan. But are you enough of a superfan to want to get married at a pregame tailgate? For two die-hard members of Who Dey Nation, the answer was \"I do\" as they were surrounded by family, friends, and fans alike on Thursday.",
+   "outlets": [
+    "WLWT"
+   ],
+   "links": {
+    "WLWT": "https://www.wlwt.com/article/two-bengals-superfans-get-married-at-new-years-eve-tailgate/74827770"
+   },
+   "outlet_count": 1,
+   "first_seen": "2027-01-01T22:54:00+00:00",
+   "updated": "2027-01-01T23:57:00+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "maybe",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 1.53,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "maybe",
+    "place_evidence": null,
+    "local": true,
+    "ohio": false,
+    "breaking_word": null,
+    "newsrooms_for_alert": [
+     "WLWT"
+    ],
+    "remembered": true,
+    "downweighted": true,
+    "versions": [
+     [
+      "WLWT",
+      "\ufeffA wedding in white and black stripes: Bengals superfans get married at New Year's Eve tailgate"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "fire-shuts-down-tri-state-animal-shelter",
+   "title": "Fire shuts down Tri-State animal shelter",
+   "link": "https://local12.com/news/local/fire-shuts-down-animal-shelter-humane-association-of-warren-county-fosters-dogs-cats-repairs-donations",
+   "outlet": "Local 12",
+   "summary": "A small fire at the Humane Association of Warren County left the shelter with limited power and costly repairs.",
+   "outlets": [
+    "Local 12"
+   ],
+   "links": {
+    "Local 12": "https://local12.com/news/local/fire-shuts-down-animal-shelter-humane-association-of-warren-county-fosters-dogs-cats-repairs-donations"
+   },
+   "outlet_count": 1,
+   "first_seen": "2027-01-01T19:30:08+00:00",
+   "updated": "2027-01-01T19:30:08+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "other",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 1.458,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "other",
+    "place_evidence": "Warren County",
+    "local": true,
+    "ohio": false,
+    "breaking_word": "Fire",
+    "newsrooms_for_alert": [
+     "Local 12"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "Local 12",
+      "Fire shuts down Tri-State animal shelter"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "police-2-hospitalized-after-crash-occurs-in-liberty-township",
+   "title": "Police: 2 hospitalized after crash occurs in Liberty Township on New Year's Eve",
+   "link": "https://www.wlwt.com/article/2-hospitalized-after-crash-occurs-in-liberty-township-on-nye/74827052",
+   "outlet": "WLWT",
+   "summary": "Butler County police say that two people were hospitalized following a crash that occurred on New Year's Eve.",
+   "outlets": [
+    "WLWT"
+   ],
+   "links": {
+    "WLWT": "https://www.wlwt.com/article/2-hospitalized-after-crash-occurs-in-liberty-township-on-nye/74827052"
+   },
+   "outlet_count": 1,
+   "first_seen": "2027-01-01T16:42:00+00:00",
+   "updated": "2027-01-01T17:32:00+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "other",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 1.05,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "other",
+    "place_evidence": "Liberty Township",
+    "local": true,
+    "ohio": false,
+    "breaking_word": "crash",
+    "newsrooms_for_alert": [
+     "WLWT"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "WLWT",
+      "Police: 2 hospitalized after crash occurs in Liberty Township on New Year's Eve"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "joe-burrow-s-new-year-s-resolution-for-2027-try-to-be-more-o",
+   "title": "Joe Burrow's New Year's resolution for 2027? 'Try to be more of a normal human sometimes'",
+   "link": "https://www.wlwt.com/article/joe-burrow-new-years-resolution-for-2027-try-to-be-more-of-a-normal-human-sometimes/74827532",
+   "outlet": "WLWT",
+   "summary": "Joe Burrow has a surprising New Year's resolution for 2027 that may cut into a key aspect of his personality that has long endeared him to Bengals fans.",
+   "outlets": [
+    "WLWT"
+   ],
+   "links": {
+    "WLWT": "https://www.wlwt.com/article/joe-burrow-new-years-resolution-for-2027-try-to-be-more-of-a-normal-human-sometimes/74827532"
+   },
+   "outlet_count": 1,
+   "first_seen": "2026-12-30T18:05:00+00:00",
+   "updated": "2027-01-01T21:22:00+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "maybe",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 0.995,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "maybe",
+    "place_evidence": null,
+    "local": true,
+    "ohio": false,
+    "breaking_word": null,
+    "newsrooms_for_alert": [
+     "WLWT"
+    ],
+    "remembered": true,
+    "downweighted": true,
+    "versions": [
+     [
+      "WLWT",
+      "Joe Burrow's New Year's resolution for 2027? 'Try to be more of a normal human sometimes'"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "it-s-official-chunky-chunky-hippo-is-back",
+   "title": "It\u2019s official: Chunky Chunky Hippo is back",
+   "link": "https://www.fox19.com/2027/01/01/its-official-chunky-chunky-hippo-is-back/",
+   "outlet": "FOX19",
+   "summary": "Chunky Chunky Hippo is officially back",
+   "outlets": [
+    "FOX19"
+   ],
+   "links": {
+    "FOX19": "https://www.fox19.com/2027/01/01/its-official-chunky-chunky-hippo-is-back/"
+   },
+   "outlet_count": 1,
+   "first_seen": "2027-01-01T16:55:12+00:00",
+   "updated": "2027-01-01T16:55:12+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "maybe",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 0.948,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "maybe",
+    "place_evidence": null,
+    "local": true,
+    "ohio": false,
+    "breaking_word": null,
+    "newsrooms_for_alert": [
+     "FOX19"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "FOX19",
+      "It\u2019s official: Chunky Chunky Hippo is back"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "cincinnati-man-arrested-after-dogs-allegedly-found-near-deat",
+   "title": "Cincinnati man arrested after dogs allegedly found near death",
+   "link": "https://local12.com/news/local/cincinnati-man-arrested-after-dogs-allegedly-found-near-death-mt-airy-bristolhill-cameron-meineke-urine-cages-nails",
+   "outlet": "Local 12",
+   "summary": "A Mt. Airy man, Cameron Meineke, 50, faces 18 animal cruelty counts after dogs were allegedly found in dark, cramped crates, urine-soaked and near death.",
+   "outlets": [
+    "Local 12"
+   ],
+   "links": {
+    "Local 12": "https://local12.com/news/local/cincinnati-man-arrested-after-dogs-allegedly-found-near-death-mt-airy-bristolhill-cameron-meineke-urine-cages-nails"
+   },
+   "outlet_count": 1,
+   "first_seen": "2027-01-01T16:07:09+00:00",
+   "updated": "2027-01-01T16:07:09+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "yes",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 0.829,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "yes",
+    "place_evidence": "Cincinnati",
+    "local": true,
+    "ohio": false,
+    "breaking_word": null,
+    "newsrooms_for_alert": [
+     "Local 12"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "Local 12",
+      "Cincinnati man arrested after dogs allegedly found near death"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "cpd-1-injured-after-car-overturns-during-crash-in-downtown-c",
+   "title": "CPD: 1 injured after car overturns during crash in downtown Cincinnati",
+   "link": "https://www.wlwt.com/article/1-person-injured-after-car-overturns-during-downtown-crash/74826837",
+   "outlet": "WLWT",
+   "summary": "Police say that one person is injured after a crash occurred in downtown Cincinnati in the early hours of New Year's Day.",
+   "outlets": [
+    "WLWT"
+   ],
+   "links": {
+    "WLWT": "https://www.wlwt.com/article/1-person-injured-after-car-overturns-during-downtown-crash/74826837"
+   },
+   "outlet_count": 1,
+   "first_seen": "2027-01-01T15:33:00+00:00",
+   "updated": "2027-01-01T15:33:00+00:00",
+   "is_city": true,
+   "national": false,
+   "city_reasons": [
+    "Police"
+   ],
+   "city_score": 3.0,
+   "place": "yes",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 0.754,
+   "city_rank": 1.293,
+   "why": {
+    "matches": [
+     {
+      "group": "Police",
+      "term": "CPD",
+      "where": "headline",
+      "outlet": "WLWT",
+      "points": 3.0
+     }
+    ],
+    "place": "yes",
+    "place_evidence": "CPD",
+    "local": true,
+    "ohio": false,
+    "breaking_word": "crash",
+    "newsrooms_for_alert": [
+     "WLWT"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "WLWT",
+      "CPD: 1 injured after car overturns during crash in downtown Cincinnati"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "local-cafe-offers-a-second-chance-and-fresh-start-by-hiring",
+   "title": "Local cafe offers a second chance and fresh start by hiring people in recovery",
+   "link": "https://local12.com/news/local/cafe-offers-second-chance-fresh-start-hiring-people-recovery-cincinnati-westwood-potter-cafe-house-crookshank-sobriety-felon-criminal-record",
+   "outlet": "Local 12",
+   "summary": "As the new year begins, a Westwood restaurant is offering what its owners call a second chance and a fresh start, not only for themselves, but for the people they employ.",
+   "outlets": [
+    "Local 12"
+   ],
+   "links": {
+    "Local 12": "https://local12.com/news/local/cafe-offers-second-chance-fresh-start-hiring-people-recovery-cincinnati-westwood-potter-cafe-house-crookshank-sobriety-felon-criminal-record"
+   },
+   "outlet_count": 1,
+   "first_seen": "2027-01-01T15:26:29+00:00",
+   "updated": "2027-01-01T15:26:29+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "yes",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 0.741,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "yes",
+    "place_evidence": "Westwood",
+    "local": true,
+    "ohio": false,
+    "breaking_word": null,
+    "newsrooms_for_alert": [
+     "Local 12"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "Local 12",
+      "Local cafe offers a second chance and fresh start by hiring people in recovery"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "party-hard-for-new-year-s-eve-how-drinking-can-lead-to-a-mor",
+   "title": "Party hard for New Year's Eve? How drinking can lead to a morning after OVI",
+   "link": "https://www.wlwt.com/article/how-drinking-can-lead-to-a-morning-after-ovi-on-new-years-day/74826555",
+   "outlet": "WLWT",
+   "summary": "If you rang in the new year with a long night and several glasses of champagne, it may not be safe to drive even the morning after, a legal expert warns.",
+   "outlets": [
+    "WLWT"
+   ],
+   "links": {
+    "WLWT": "https://www.wlwt.com/article/how-drinking-can-lead-to-a-morning-after-ovi-on-new-years-day/74826555"
+   },
+   "outlet_count": 1,
+   "first_seen": "2027-01-01T14:46:00+00:00",
+   "updated": "2027-01-01T15:25:00+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "maybe",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 0.738,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "maybe",
+    "place_evidence": null,
+    "local": true,
+    "ohio": false,
+    "breaking_word": null,
+    "newsrooms_for_alert": [
+     "WLWT"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "WLWT",
+      "Party hard for New Year's Eve? How drinking can lead to a morning after OVI"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "great-parks-offers-holiday-lights-recycling-at-six-locations",
+   "title": "Great Parks offers holiday lights recycling at six locations",
+   "link": "https://local12.com/news/local/great-parks-offers-holiday-lights-recycling-at-six-locations",
+   "outlet": "Local 12",
+   "summary": "Hamilton County's Great Parks offers its holiday lights recycling program through Feb. 2, with drop-offs at six parks. Officials warn lights can jam curbside systems.",
+   "outlets": [
+    "Local 12"
+   ],
+   "links": {
+    "Local 12": "https://local12.com/news/local/great-parks-offers-holiday-lights-recycling-at-six-locations"
+   },
+   "outlet_count": 1,
+   "first_seen": "2027-01-01T15:07:52+00:00",
+   "updated": "2027-01-01T15:07:52+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "maybe",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 0.704,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "maybe",
+    "place_evidence": null,
+    "local": true,
+    "ohio": false,
+    "breaking_word": null,
+    "newsrooms_for_alert": [
+     "Local 12"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "Local 12",
+      "Great Parks offers holiday lights recycling at six locations"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "bengals-fans-ring-in-new-year-s-eve-with-football-festivitie",
+   "title": "Bengals fans ring in New Year's Eve with football, festivities in downtown Cincinnati",
+   "link": "https://www.wlwt.com/article/bengals-fans-ring-in-new-years-eve-with-football-festivities/74825939",
+   "outlet": "WLWT",
+   "summary": "Thousands of Bengals fans headed to downtown Cincinnati on New Year's Eve, celebrating the final hours of 2026 with live music, tailgates and a primetime matchup against the Baltimore Ravens.",
+   "outlets": [
+    "FOX19",
+    "WLWT"
+   ],
+   "links": {
+    "FOX19": "https://www.fox19.com/2027/01/01/bengals-fans-celebrate-love-with-vow-renewals-ahead-new-years-eve-kickoff/",
+    "WLWT": "https://www.wlwt.com/article/bengals-fans-ring-in-new-years-eve-with-football-festivities/74825939"
+   },
+   "outlet_count": 2,
+   "first_seen": "2027-01-01T02:29:40+00:00",
+   "updated": "2027-01-01T14:51:00+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "yes",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 0.575,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "yes",
+    "place_evidence": "Cincinnati",
+    "local": true,
+    "ohio": false,
+    "breaking_word": null,
+    "newsrooms_for_alert": [
+     "FOX19",
+     "WLWT"
+    ],
+    "remembered": true,
+    "downweighted": true,
+    "versions": [
+     [
+      "FOX19",
+      "Bengals fans celebrate love with vow renewals ahead of New Year\u2019s Eve kickoff"
+     ],
+     [
+      "WLWT",
+      "Bengals fans ring in New Year's Eve with football, festivities in downtown Cincinnati"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "good-news-from-greater-cincinnati-you-may-have-missed-in-202",
+   "title": "Good news from Greater Cincinnati you may have missed in 2026",
+   "link": "https://www.wvxu.org/local-news/2027-01-01/good-news-from-greater-cincinnati-you-may-have-missed-in-2026",
+   "outlet": "WVXU",
+   "summary": "From environmental conservation to public art and culture, here are some lighthearted, heartwarming, and inspiring stories from the WVXU news team.",
+   "outlets": [
+    "WVXU"
+   ],
+   "links": {
+    "WVXU": "https://www.wvxu.org/local-news/2027-01-01/good-news-from-greater-cincinnati-you-may-have-missed-in-2026"
+   },
+   "outlet_count": 1,
+   "first_seen": "2027-01-01T10:00:00+00:00",
+   "updated": "2027-01-01T10:00:00+00:00",
+   "is_city": false,
+   "national": false,
+   "city_reasons": [],
+   "city_score": 0,
+   "place": "yes",
+   "is_big": false,
+   "is_new": false,
+   "developing": false,
+   "score": 0.299,
+   "city_rank": 0.0,
+   "why": {
+    "matches": [],
+    "place": "yes",
+    "place_evidence": "cincinnati",
+    "local": true,
+    "ohio": false,
+    "breaking_word": null,
+    "newsrooms_for_alert": [
+     "WVXU"
+    ],
+    "remembered": true,
+    "downweighted": false,
+    "versions": [
+     [
+      "WVXU",
+      "Good news from Greater Cincinnati you may have missed in 2026"
+     ]
+    ]
+   }
+  }
+ ],
+ "sources_status": [
+  {
+   "source": "Enquirer",
+   "ok": false,
+   "items": 0,
+   "junk_dropped": 0,
+   "junk_examples": [],
+   "used": null,
+   "used_fallback": false,
+   "errors": [
+    "HTTPError: https://news.google.com/rss/search?q=site:cincinnati.com/story+when:1d&hl=en-US&gl=US&ceid=US:en",
+    "HTTPError: https://news.google.com/rss/search?q=site:cincinnati.com+-obituary+-obituaries+when:1d&hl=en-US&gl=US&ceid=US:en"
+   ],
+   "fail_streak": 1
+  },
+  {
+   "source": "WCPO",
+   "ok": true,
+   "items": 30,
+   "junk_dropped": 0,
+   "junk_examples": [],
+   "used": "https://www.wcpo.com/news/local-news.rss",
+   "used_fallback": false,
+   "errors": [],
+   "fail_streak": 0
+  },
+  {
+   "source": "WLWT",
+   "ok": true,
+   "items": 20,
+   "junk_dropped": 0,
+   "junk_examples": [],
+   "used": "https://www.wlwt.com/local-news-rss",
+   "used_fallback": false,
+   "errors": [],
+   "fail_streak": 0
+  },
+  {
+   "source": "FOX19",
+   "ok": true,
+   "items": 20,
+   "junk_dropped": 0,
+   "junk_examples": [],
+   "used": "https://www.fox19.com/arc/outboundfeeds/rss/category/news/?outputType=xml",
+   "used_fallback": false,
+   "errors": [],
+   "fail_streak": 0
+  },
+  {
+   "source": "Local 12",
+   "ok": true,
+   "items": 46,
+   "junk_dropped": 0,
+   "junk_examples": [],
+   "used": "https://local12.com/news/local.rss",
+   "used_fallback": false,
+   "errors": [],
+   "fail_streak": 0
+  },
+  {
+   "source": "WVXU",
+   "ok": true,
+   "items": 10,
+   "junk_dropped": 0,
+   "junk_examples": [],
+   "used": "https://www.wvxu.org/local-news.rss",
+   "used_fallback": false,
+   "errors": [],
+   "fail_streak": 0
+  },
+  {
+   "source": "Signal",
+   "ok": true,
+   "items": 10,
+   "junk_dropped": 0,
+   "junk_examples": [],
+   "used": "https://signalcincinnati.org/feed/",
+   "used_fallback": false,
+   "errors": [],
+   "fail_streak": 0
+  },
+  {
+   "source": "City Hall sweep",
+   "ok": false,
+   "items": 0,
+   "junk_dropped": 0,
+   "junk_examples": [],
+   "used": null,
+   "used_fallback": false,
+   "errors": [
+    "HTTPError: https://news.google.com/rss/search?q=Cincinnati+(%22city+council%22+OR+%22city+hall%22+OR+%22city+manager%22+OR+mayor)+when:1d&hl=en-US&gl=US&ceid=US:en"
+   ],
+   "fail_streak": 1
+  },
+  {
+   "source": "City of Cincinnati",
+   "ok": false,
+   "items": 0,
+   "junk_dropped": 0,
+   "junk_examples": [],
+   "used": null,
+   "used_fallback": false,
+   "errors": [
+    "HTTPError: https://news.google.com/rss/search?q=site:cincinnati-oh.gov/cityofcincinnati/news+when:3d&hl=en-US&gl=US&ceid=US:en"
+   ],
+   "fail_streak": 1
+  },
+  {
+   "source": "Ohio Capital Journal",
+   "ok": true,
+   "items": 15,
+   "junk_dropped": 0,
+   "junk_examples": [],
+   "used": "https://ohiocapitaljournal.com/feed/",
+   "used_fallback": false,
+   "errors": [],
+   "fail_streak": 0
+  },
+  {
+   "source": "Ohio legislation sweep",
+   "ok": false,
+   "items": 0,
+   "junk_dropped": 0,
+   "junk_examples": [],
+   "used": null,
+   "used_fallback": false,
+   "errors": [
+    "HTTPError: https://news.google.com/rss/search?q=Ohio+(lawmakers+OR+Statehouse+OR+%22House+Bill%22+OR+%22Senate+Bill%22)+(cities+OR+%22local+governments%22+OR+municipalities+OR+%22home+rule%22)+when:2d&hl=en-US&gl=US&ceid=US:en"
+   ],
+   "fail_streak": 1
+  },
+  {
+   "source": "Federal local-gov sweep",
+   "ok": false,
+   "items": 0,
+   "junk_dropped": 0,
+   "junk_examples": [],
+   "used": null,
+   "used_fallback": false,
+   "errors": [
+    "HTTPError: https://news.google.com/rss/search?q=(%22U.S.+Congress%22+OR+%22federal+funding%22+OR+%22federal+grants%22+OR+HUD+OR+FEMA+OR+%22Trump+administration%22)+(%22local+governments%22+OR+%22U.S.+cities%22+OR+mayors)+when:1d&hl=en-US&gl=US&ceid=US:en"
+   ],
+   "fail_streak": 4
+  },
+  {
+   "source": "City meetings (Legistar)",
+   "ok": false,
+   "items": 0,
+   "used": null,
+   "error": "cincinnatioh: HTTP 403: Access Denied Access Denied You don't have permission to access \"http://webapi.legistar. | cincinnati: HTTP 403: Access Denied Access Denied You don't have permission to access \"http://webapi.legistar.",
+   "fail_streak": 1091
+  },
+  {
+   "source": "Game days (ESPN)",
+   "ok": true,
+   "items": 1,
+   "error": null,
+   "fail_streak": 0
+  }
+ ],
+ "memory": {
+  "fail_streak": {
+   "Enquirer": 1,
+   "WCPO": 0,
+   "WLWT": 0,
+   "FOX19": 0,
+   "Local 12": 0,
+   "WVXU": 0,
+   "Signal": 0,
+   "City Hall sweep": 1,
+   "City of Cincinnati": 1,
+   "Ohio Capital Journal": 0,
+   "Ohio legislation sweep": 1,
+   "Federal local-gov sweep": 4,
+   "City meetings (Legistar)": 1091,
+   "Game days (ESPN)": 0
+  },
+  "seen": [
+   {
+    "tok": [
+     "bill",
+     "center",
+     "data",
+     "dewine",
+     "gov",
+     "law",
+     "regulation",
+     "sign",
+     "sweeping"
+    ],
+    "first_seen": "2026-12-17T21:57:28+00:00",
+    "title": "Gov. DeWine signs sweeping data center regulation bill into law"
+   },
+   {
+    "tok": [
+     "access",
+     "computer",
+     "cybersecurity",
+     "incident",
+     "involving",
+     "trihealth",
+     "unauthorized"
+    ],
+    "first_seen": "2027-01-01T01:07:03+00:00",
+    "title": "TriHealth reports cybersecurity incident involving unauthorized computer access"
+   },
+   {
+    "tok": [
+     "breach",
+     "cybersecurity",
+     "data",
+     "expert",
+     "patient",
+     "recent",
+     "trihealth",
+     "warn",
+     "weigh"
+    ],
+    "first_seen": "2026-12-31T23:51:01+00:00",
+    "title": "Cybersecurity experts weigh in after TriHealth warns patients of recent data breach"
+   },
+   {
+    "tok": [
+     "2027",
+     "baby",
+     "state",
+     "tri",
+     "welcome"
+    ],
+    "first_seen": "2027-01-01T16:58:00+00:00",
+    "title": "Tri-State welcomes first babies of 2027"
+   },
+   {
+    "tok": [
+     "age",
+     "fantasy",
+     "law",
+     "limit",
+     "paid",
+     "raise",
+     "sport"
+    ],
+    "first_seen": "2027-01-01T23:41:23+00:00",
+    "title": "New Kentucky law raises age limit for paid fantasy sports"
+   },
+   {
+    "tok": [
+     "attend",
+     "bengal",
+     "eve",
+     "game",
+     "raven",
+     "vance",
+     "year'"
+    ],
+    "first_seen": "2026-12-30T21:03:03+00:00",
+    "title": "JD Vance attends Bengals' New Year's Eve game against Ravens"
+   },
+   {
+    "tok": [
+     "board",
+     "butler",
+     "clemency",
+     "county",
+     "father",
+     "killed",
+     "man",
+     "parole",
+     "recommend",
+     "unanimously"
+    ],
+    "first_seen": "2027-01-01T23:17:00+00:00",
+    "title": "Ohio parole board unanimously recommends against clemency for man who killed Butler County father"
+   },
+   {
+    "tok": [
+     "beloved",
+     "gather",
+     "hundred",
+     "jim",
+     "mentor",
+     "officer",
+     "remember",
+     "robb",
+     "seton"
+    ],
+    "first_seen": "2027-01-01T23:28:36+00:00",
+    "title": "Hundreds gather at Seton to remember beloved mentor, Officer Jim Robb"
+   },
+   {
+    "tok": [
+     "benefit",
+     "christma",
+     "day",
+     "fire",
+     "hold",
+     "home",
+     "lost",
+     "man",
+     "nky",
+     "restaurant"
+    ],
+    "first_seen": "2027-01-01T22:57:29+00:00",
+    "title": "Restaurant holds benefit after NKY man lost home in Christmas Day fire"
+   },
+   {
+    "tok": [
+     "16",
+     "challenge",
+     "change",
+     "children",
+     "court",
+     "face",
+     "indiana",
+     "law",
+     "media",
+     "social",
+     "use"
+    ],
+    "first_seen": "2026-12-30T12:56:00+00:00",
+    "title": "Indiana changes how children under 16 can use social media; new law faces court challenge"
+   },
+   {
+    "tok": [
+     "day",
+     "dead",
+     "esmonde",
+     "leave",
+     "man",
+     "police",
+     "shooting",
+     "street",
+     "year'"
+    ],
+    "first_seen": "2027-01-01T16:46:11+00:00",
+    "title": "Cincinnati police: New Year's Day shooting leaves man dead on Esmonde Street"
+   },
+   {
+    "tok": [
+     "bid",
+     "clermont",
+     "county",
+     "housing",
+     "opposition",
+     "proposal",
+     "renewed",
+     "return",
+     "zoning"
+    ],
+    "first_seen": "2027-01-01T22:40:43+00:00",
+    "title": "Renewed opposition as Clermont County housing proposal returns with new zoning bid"
+   },
+   {
+    "tok": [
+     "12",
+     "2026",
+     "clicking",
+     "couldn",
+     "reader",
+     "stop",
+     "story",
+     "website"
+    ],
+    "first_seen": "2027-01-01T22:23:21+00:00",
+    "title": "The local stories readers couldn\u2019t stop clicking on the Local 12 website in 2026"
+   },
+   {
+    "tok": [
+     "deputy",
+     "lion",
+     "rescue",
+     "roadway",
+     "sea",
+     "storm",
+     "stranded"
+    ],
+    "first_seen": "2027-01-01T22:09:06+00:00",
+    "title": "Deputies rescue sea lion stranded on roadway after storm"
+   },
+   {
+    "tok": [
+     "38",
+     "cpd",
+     "fairmount",
+     "killed",
+     "man",
+     "old",
+     "shooting",
+     "south",
+     "year"
+    ],
+    "first_seen": "2027-01-01T16:42:27+00:00",
+    "title": "CPD: 38-year-old man killed in South Fairmount shooting"
+   },
+   {
+    "tok": [
+     "controversial",
+     "development",
+     "fetal",
+     "public",
+     "require",
+     "school",
+     "show",
+     "soon"
+    ],
+    "first_seen": "2027-01-01T21:30:00+00:00",
+    "title": "Ohio will soon require public schools to show controversial 'fetal development' video"
+   },
+   {
+    "tok": [
+     "anyone",
+     "blood",
+     "donate",
+     "gift",
+     "hoxworth",
+     "january",
+     "offer",
+     "special"
+    ],
+    "first_seen": "2027-01-01T20:38:25+00:00",
+    "title": "Hoxworth offers special gift to anyone who donates blood in January"
+   },
+   {
+    "tok": [
+     "adult",
+     "center",
+     "event",
+     "experience",
+     "glow",
+     "light",
+     "nature",
+     "nighttime",
+     "only",
+     "wild"
+    ],
+    "first_seen": "2027-01-01T20:11:29+00:00",
+    "title": "Glow Wild: Adult-only event lights up Cincinnati Nature Center for nighttime experience"
+   },
+   {
+    "tok": [
+     "bengal",
+     "black",
+     "eve",
+     "get",
+     "married",
+     "stripe",
+     "superfan",
+     "tailgate",
+     "wedding",
+     "white",
+     "year'"
+    ],
+    "first_seen": "2027-01-01T22:54:00+00:00",
+    "title": "\ufeffA wedding in white and black stripes: Bengals superfans get married at New Year's Eve tailgate"
+   },
+   {
+    "tok": [
+     "animal",
+     "fire",
+     "shelter",
+     "shut",
+     "state",
+     "tri"
+    ],
+    "first_seen": "2027-01-01T19:30:08+00:00",
+    "title": "Fire shuts down Tri-State animal shelter"
+   },
+   {
+    "tok": [
+     "crash",
+     "eve",
+     "hospitalized",
+     "liberty",
+     "occur",
+     "police",
+     "township",
+     "year'"
+    ],
+    "first_seen": "2027-01-01T16:42:00+00:00",
+    "title": "Police: 2 hospitalized after crash occurs in Liberty Township on New Year's Eve"
+   },
+   {
+    "tok": [
+     "2027",
+     "burrow'",
+     "human",
+     "joe",
+     "normal",
+     "resolution",
+     "sometime",
+     "try",
+     "year'"
+    ],
+    "first_seen": "2026-12-30T18:05:00+00:00",
+    "title": "Joe Burrow's New Year's resolution for 2027? 'Try to be more of a normal human sometimes'"
+   },
+   {
+    "tok": [
+     "back",
+     "chunky",
+     "hippo",
+     "official"
+    ],
+    "first_seen": "2027-01-01T16:55:12+00:00",
+    "title": "It\u2019s official: Chunky Chunky Hippo is back"
+   },
+   {
+    "tok": [
+     "allegedly",
+     "arrested",
+     "death",
+     "dog",
+     "found",
+     "man",
+     "near"
+    ],
+    "first_seen": "2027-01-01T16:07:09+00:00",
+    "title": "Cincinnati man arrested after dogs allegedly found near death"
+   },
+   {
+    "tok": [
+     "car",
+     "cpd",
+     "crash",
+     "downtown",
+     "during",
+     "injured",
+     "overturn"
+    ],
+    "first_seen": "2027-01-01T15:33:00+00:00",
+    "title": "CPD: 1 injured after car overturns during crash in downtown Cincinnati"
+   },
+   {
+    "tok": [
+     "cafe",
+     "chance",
+     "fresh",
+     "hiring",
+     "offer",
+     "people",
+     "recovery",
+     "second",
+     "start"
+    ],
+    "first_seen": "2027-01-01T15:26:29+00:00",
+    "title": "Local cafe offers a second chance and fresh start by hiring people in recovery"
+   },
+   {
+    "tok": [
+     "drinking",
+     "eve",
+     "hard",
+     "lead",
+     "morning",
+     "ovi",
+     "party",
+     "year'"
+    ],
+    "first_seen": "2027-01-01T14:46:00+00:00",
+    "title": "Party hard for New Year's Eve? How drinking can lead to a morning after OVI"
+   },
+   {
+    "tok": [
+     "great",
+     "holiday",
+     "light",
+     "location",
+     "offer",
+     "park",
+     "recycling"
+    ],
+    "first_seen": "2027-01-01T15:07:52+00:00",
+    "title": "Great Parks offers holiday lights recycling at six locations"
+   },
+   {
+    "tok": [
+     "bengal",
+     "downtown",
+     "eve",
+     "fan",
+     "festivity",
+     "football",
+     "ring",
+     "year'"
+    ],
+    "first_seen": "2027-01-01T02:29:40+00:00",
+    "title": "Bengals fans ring in New Year's Eve with football, festivities in downtown Cincinnati"
+   },
+   {
+    "tok": [
+     "2026",
+     "good",
+     "greater",
+     "have",
+     "missed"
+    ],
+    "first_seen": "2027-01-01T10:00:00+00:00",
+    "title": "Good news from Greater Cincinnati you may have missed in 2026"
+   },
+   {
+    "tok": [
+     "000",
+     "2027",
+     "50",
+     "bank",
+     "crowd",
+     "rang",
+     "see"
+    ],
+    "first_seen": "2027-01-01T21:40:00+00:00",
+    "title": "Up to 50,000 rang in 2027 at The Banks in Cincinnati. See the crowds"
+   },
+   {
+    "tok": [
+     "bearcat",
+     "cunningham",
+     "holder",
+     "john",
+     "make",
+     "promise",
+     "season",
+     "ticket"
+    ],
+    "first_seen": "2027-01-02T00:33:00+00:00",
+    "title": "John Cunningham makes new promises to Bearcats season ticket holders"
+   },
+   {
+    "tok": [
+     "38",
+     "day",
+     "identify",
+     "killed",
+     "man",
+     "police",
+     "shooting",
+     "year'"
+    ],
+    "first_seen": "2027-01-01T16:46:00+00:00",
+    "title": "Cincinnati police identify man, 38, killed in New Year's Day shooting"
+   },
+   {
+    "tok": [
+     "bengal",
+     "burrow",
+     "call",
+     "incredible",
+     "joe",
+     "player",
+     "raven",
+     "roquan",
+     "smith"
+    ],
+    "first_seen": "2027-01-01T18:48:00+00:00",
+    "title": "Bengals' Joe Burrow calls Ravens LB Roquan Smith 'incredible player'"
+   },
+   {
+    "tok": [
+     "afc",
+     "bengal",
+     "clinch",
+     "north",
+     "raven",
+     "wild",
+     "win"
+    ],
+    "first_seen": "2027-01-01T04:39:24+00:00",
+    "title": "Bengals clinch AFC North with wild OT win over Ravens"
+   },
+   {
+    "tok": [
+     "10",
+     "2027",
+     "area",
+     "center",
+     "fitness",
+     "gym",
+     "try",
+     "year"
+    ],
+    "first_seen": "2027-01-01T05:30:00+00:00",
+    "title": "New year, new gym? 10 Cincinnati-area fitness centers to try in 2027"
+   },
+   {
+    "tok": [
+     "18",
+     "bengal",
+     "brown",
+     "rest",
+     "starter"
+    ],
+    "first_seen": "2027-01-01T06:54:00+00:00",
+    "title": "Will the Bengals rest starters against the Browns in Week 18?"
+   },
+   {
+    "tok": [
+     "await",
+     "bengal",
+     "fan",
+     "moment",
+     "reality",
+     "william"
+    ],
+    "first_seen": "2027-01-01T07:28:00+00:00",
+    "title": "Live in the moment, Cincinnati Bengals fans. Reality awaits | Williams"
+   },
+   {
+    "tok": [
+     "bengal",
+     "burrow",
+     "celebratory",
+     "cigar",
+     "joe",
+     "locker",
+     "room",
+     "smoke"
+    ],
+    "first_seen": "2027-01-01T08:04:00+00:00",
+    "title": "Joe Burrow, Bengals smoke celebratory cigars in locker room"
+   },
+   {
+    "tok": [
+     "bengal",
+     "former",
+     "miami",
+     "nfl",
+     "raven",
+     "redhawk",
+     "score"
+    ],
+    "first_seen": "2026-12-31T21:58:00+00:00",
+    "title": "Former Miami RedHawks' WR scores first NFL TD for Ravens vs Bengals"
+   },
+   {
+    "tok": [
+     "bengal",
+     "during",
+     "evan",
+     "game",
+     "history",
+     "make",
+     "mcpherson",
+     "nfl",
+     "raven"
+    ],
+    "first_seen": "2027-01-01T08:01:17+00:00",
+    "title": "Evan McPherson makes NFL history during Bengals-Ravens game"
+   },
+   {
+    "tok": [
+     "hour",
+     "killed",
+     "man",
+     "neighborhood",
+     "shot",
+     "year"
+    ],
+    "first_seen": "2027-01-01T16:46:11+00:00",
+    "title": "Man shot and killed hours into the new year in Cincinnati neighborhood"
+   },
+   {
+    "tok": [
+     "bengal",
+     "cow",
+     "fumble",
+     "herbstreit",
+     "holy",
+     "kirk",
+     "late",
+     "recovery",
+     "stunned"
+    ],
+    "first_seen": "2027-01-01T08:01:17+00:00",
+    "title": "'Holy cow!' Kirk Herbstreit stunned by Bengals' late fumble recovery"
+   },
+   {
+    "tok": [
+     "andrei",
+     "bengal",
+     "catch",
+     "give",
+     "iosiva",
+     "lead",
+     "overtime",
+     "raven"
+    ],
+    "first_seen": "2027-01-01T08:01:17+00:00",
+    "title": "Andrei Iosivas gives Bengals' overtime lead vs Ravens with TD catch"
+   },
+   {
+    "tok": [
+     "armed",
+     "investigating",
+     "large",
+     "madisonville",
+     "police",
+     "robbery",
+     "suspect",
+     "udf"
+    ],
+    "first_seen": "2026-12-31T15:38:00+00:00",
+    "title": "Cincinnati police investigating armed robbery at UDF in Madisonville; suspect still at large"
+   },
+   {
+    "tok": [
+     "bengal",
+     "majestic",
+     "share",
+     "stripe",
+     "white"
+    ],
+    "first_seen": "2027-01-01T08:01:17+00:00",
+    "title": "Bengals share majestic photo of White Bengal Stripe"
+   },
+   {
+    "tok": [
+     "bengal",
+     "catche",
+     "chase",
+     "former",
+     "ja'marr",
+     "passe",
+     "total",
+     "wr'"
+    ],
+    "first_seen": "2027-01-01T02:42:37+00:00",
+    "title": "Ja'Marr Chase passes former WR's total for TD catches as a Bengal"
+   },
+   {
+    "tok": [
+     "assesse",
+     "bengal",
+     "defense",
+     "herbstreit",
+     "kirk",
+     "poor",
+     "space",
+     "tackling"
+    ],
+    "first_seen": "2027-01-01T07:10:38+00:00",
+    "title": "Kirk Herbstreit assesses Bengals' defense, poor tackling in space"
+   },
+   {
+    "tok": [
+     "17",
+     "bengal",
+     "bryan",
+     "cook",
+     "injured",
+     "nfl",
+     "raven"
+    ],
+    "first_seen": "2027-01-01T07:10:38+00:00",
+    "title": "Bengals DB Bryan Cook injured vs Ravens in NFL Week 17"
+   },
+   {
+    "tok": [
+     "again",
+     "bengal",
+     "came",
+     "dexter",
+     "lawrence",
+     "mattered",
+     "through"
+    ],
+    "first_seen": "2027-01-01T06:44:00+00:00",
+    "title": "Dexter Lawrence came through for Bengals again when it mattered most"
+   },
+   {
+    "tok": [
+     "12",
+     "16",
+     "bearcat",
+     "big",
+     "plate",
+     "step",
+     "tech",
+     "texa"
+    ],
+    "first_seen": "2027-01-01T05:30:00+00:00",
+    "title": "Cincinnati Bearcats step up to Big 12 plate vs. No. 16 Texas Tech"
+   },
+   {
+    "tok": [
+     "12",
+     "asking",
+     "boy",
+     "help",
+     "locating",
+     "missing",
+     "old",
+     "police",
+     "year"
+    ],
+    "first_seen": "2026-12-31T22:38:00+00:00",
+    "title": "Cincinnati police asking for help locating missing 12-year-old boy"
+   },
+   {
+    "tok": [
+     "hall",
+     "musketeer",
+     "open",
+     "pirate",
+     "prediction",
+     "seton",
+     "xavier",
+     "year"
+    ],
+    "first_seen": "2027-01-01T05:30:00+00:00",
+    "title": "Predictions as Xavier Musketeers open New Year vs. Seton Hall Pirates"
+   },
+   {
+    "tok": [
+     "breached",
+     "computer",
+     "cyberattack",
+     "system",
+     "trihealth'"
+    ],
+    "first_seen": "2026-12-31T23:10:00+00:00",
+    "title": "TriHealth's computer systems breached in cyberattack"
+   },
+   {
+    "tok": [
+     "across",
+     "cancer",
+     "county",
+     "expand",
+     "founded",
+     "hamilton",
+     "police",
+     "program",
+     "support"
+    ],
+    "first_seen": "2026-12-31T21:40:44+00:00",
+    "title": "Cincinnati police-founded cancer support program expands across Hamilton County"
+   },
+   {
+    "tok": [
+     "area",
+     "case",
+     "delivery",
+     "iphone",
+     "louisville",
+     "mason",
+     "question",
+     "raise",
+     "security",
+     "separate",
+     "theft"
+    ],
+    "first_seen": "2026-12-31T23:17:00+00:00",
+    "title": "Separate iPhone theft cases in Mason, Louisville area raise questions about delivery security"
+   },
+   {
+    "tok": [
+     "delay",
+     "federal",
+     "grant",
+     "human",
+     "service",
+     "threaten",
+     "trafficking"
+    ],
+    "first_seen": "2026-12-31T23:44:06+00:00",
+    "title": "Federal grant delays threaten Kentucky human trafficking services"
+   },
+   {
+    "tok": [
+     "camp",
+     "community",
+     "devastating",
+     "fire",
+     "kern",
+     "step"
+    ],
+    "first_seen": "2026-12-31T23:18:48+00:00",
+    "title": "Community steps up after devastating Camp Kern fire"
+   },
+   {
+    "tok": [
+     "animal",
+     "community",
+     "county",
+     "fire",
+     "foster",
+     "shelter",
+     "step",
+     "warren"
+    ],
+    "first_seen": "2026-12-31T23:03:09+00:00",
+    "title": "Community steps up to foster animals after Warren County shelter fire"
+   },
+   {
+    "tok": [
+     "160",
+     "2023",
+     "agreement",
+     "derailment",
+     "east",
+     "million",
+     "norfolk",
+     "palestine",
+     "secure",
+     "southern",
+     "train"
+    ],
+    "first_seen": "2026-12-31T22:36:37+00:00",
+    "title": "Ohio Secures $160 Million Agreement With Norfolk Southern Over 2023 East Palestine Train Derailment"
+   },
+   {
+    "tok": [
+     "18",
+     "allegedly",
+     "arrested",
+     "jcp",
+     "mass",
+     "old",
+     "planning",
+     "school",
+     "shooting",
+     "ups",
+     "year"
+    ],
+    "first_seen": "2026-12-31T22:21:48+00:00",
+    "title": "18-year-old arrested after allegedly planning mass shooting at JCPS school, UPS"
+   },
+   {
+    "tok": [
+     "alleged",
+     "financially",
+     "founder",
+     "fund",
+     "lease",
+     "misuse",
+     "non",
+     "profit",
+     "sue",
+     "unfair"
+    ],
+    "first_seen": "2026-12-31T22:12:54+00:00",
+    "title": "Ohio AG sues founder of Cincinnati non-profit for alleged 'misuse of funds and financially unfair leases'"
+   },
+   {
+    "tok": [
+     "demand",
+     "donation",
+     "fight",
+     "foodbank",
+     "keep",
+     "kitchen",
+     "seasonal",
+     "slow",
+     "soup"
+    ],
+    "first_seen": "2026-12-31T21:31:02+00:00",
+    "title": "Foodbanks, soup kitchens fight to keep up with seasonal demand as donations slow"
+   },
+   {
+    "tok": [
+     "aim",
+     "blueprint",
+     "boost",
+     "burrow",
+     "care",
+     "health",
+     "mental",
+     "school",
+     "student"
+    ],
+    "first_seen": "2026-12-31T21:03:29+00:00",
+    "title": "Burrow Blueprint aims to boost student mental health care in schools"
+   },
+   {
+    "tok": [
+     "71",
+     "close",
+     "crash",
+     "interstate",
+     "lane",
+     "lateral",
+     "near",
+     "norwood",
+     "southbound"
+    ],
+    "first_seen": "2026-12-31T20:24:00+00:00",
+    "title": "Crash closes southbound lanes of Interstate 71 near Norwood Lateral"
+   },
+   {
+    "tok": [
+     "day",
+     "headline",
+     "story",
+     "top"
+    ],
+    "first_seen": "2026-12-31T17:24:50+00:00",
+    "title": "The Headlines: Top stories of the day"
+   },
+   {
+    "tok": [
+     "bengal",
+     "better",
+     "burrow",
+     "handle",
+     "he'",
+     "joe",
+     "learned",
+     "loss"
+    ],
+    "first_seen": "2026-12-31T21:28:00+00:00",
+    "title": "Bengals QB Joe Burrow says he's learned to handle a loss better"
+   },
+   {
+    "tok": [
+     "break",
+     "main",
+     "montgomery",
+     "occur",
+     "restricted",
+     "road",
+     "symme",
+     "township",
+     "traffic",
+     "water"
+    ],
+    "first_seen": "2026-12-31T16:50:00+00:00",
+    "title": "Traffic restricted after water main break occurs \ufeffon Montgomery Road in Symmes Township"
+   },
+   {
+    "tok": [
+     "defensive",
+     "disappear",
+     "georgetown",
+     "heartbreaker",
+     "identity",
+     "xavier'"
+    ],
+    "first_seen": "2026-12-31T14:28:00+00:00",
+    "title": "Xavier's defensive identity disappears in Georgetown heartbreaker"
+   },
+   {
+    "tok": [
+     "crash",
+     "die",
+     "driver",
+     "following",
+     "suburban"
+    ],
+    "first_seen": "2026-12-31T14:07:34+00:00",
+    "title": "Driver dies following crash in suburban Cincinnati"
+   },
+   {
+    "tok": [
+     "eve",
+     "lyric",
+     "song",
+     "year'"
+    ],
+    "first_seen": "2026-12-31T13:05:39+00:00",
+    "title": "What is the New Year's Eve song and what are the lyrics?"
+   },
+   {
+    "tok": [
+     "become",
+     "bengal",
+     "hospitalized",
+     "infected",
+     "injury",
+     "starter",
+     "wife"
+    ],
+    "first_seen": "2026-12-31T13:37:17+00:00",
+    "title": "Bengals starter hospitalized after injury becomes infected, wife says"
+   }
+  ],
+  "lead": {
+   "city": {
+    "tok": [
+     "38",
+     "cpd",
+     "fairmount",
+     "killed",
+     "man",
+     "old",
+     "shooting",
+     "south",
+     "year"
+    ],
+    "id": "cpd-38-year-old-man-killed-in-south-fairmount-shooting"
+   },
+   "general": {
+    "tok": [
+     "bill",
+     "center",
+     "data",
+     "dewine",
+     "gov",
+     "law",
+     "regulation",
+     "sign",
+     "sweeping"
+    ],
+    "id": "gov-dewine-signs-sweeping-data-center-regulation-bill-into-l"
+   }
+  }
+ }
+}
